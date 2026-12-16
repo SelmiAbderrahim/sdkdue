@@ -1,0 +1,323 @@
+{
+	"nav": {
+		"dashboard": "Dashboard",
+		"openMenu": "Open menu",
+		"signOut": "Sign out",
+		"language": "Language",
+		"apiKeys": "API keys",
+		"accountGroup": "Account",
+		"notifications": "Notifications",
+		"help": "Help",
+		"preferences": "Preferences",
+		"navigation": "Navigation",
+		"skip": "Skip to content",
+		"home": "Home",
+		"website": "SDKDue website",
+		"newTab": "(opens in a new tab)",
+		"filters": "Filters",
+		"leaveWithoutSaving": "Leave without saving?",
+		"discard": "You have unsaved changes. Close without saving, or keep editing?",
+		"dataTable": "Data table",
+		"formErrors": "Check the following fields.",
+		"requiredField": "This field is required.",
+		"invalidField": "Enter a valid value.",
+		"fieldRange": "Enter a value between {{min}} and {{max}}.",
+		"timezone": "Account time zone",
+		"timezoneHint": "Search for an IANA time zone. The time zone is saved on your account and applies on every device and in your emails.",
+		"timezoneInvalid": "Choose a valid IANA time zone, for example Africa/Tunis.",
+		"scrollTable": "Scroll horizontally to see all columns.",
+		"leaveDescription": "Changes on this page are not saved yet. Leave to discard them, or keep editing.",
+		"expandSidebar": "Expand sidebar",
+		"collapseSidebar": "Collapse sidebar",
+		"workspaceGroup": "Workspace",
+		"portfolio": "Portfolio",
+		"channels": "Channels",
+		"import": "Import CSV",
+		"developerAccounts": "Developer accounts",
+		"reminders": "Reminders",
+		"apiDocs": "API docs",
+		"settingsGroup": "Settings",
+		"developersGroup": "Developers"
+	},
+	"theme": {
+		"switchToDark": "Switch to dark mode",
+		"switchToLight": "Switch to light mode"
+	},
+	"actions": {
+		"cancel": "Cancel",
+		"save": "Save",
+		"delete": "Delete",
+		"close": "Close",
+		"retry": "Retry",
+		"confirm": "Confirm",
+		"discard": "Discard changes",
+		"confirmName": "Type {{name}} to confirm",
+		"edit": "Edit",
+		"undo": "Undo",
+		"keepEditing": "Keep editing"
+	},
+	"states": {
+		"loading": "Loading…",
+		"error": "Something went wrong",
+		"unreachable": "Could not reach SDKDue. Check your connection and try again.",
+		"serverProblem": "SDKDue had a problem processing this request. Nothing was changed. Try again.",
+		"serverProblemReference": "SDKDue could not process this request. Reference: {{requestId}}."
+	},
+	"bulkSelection": {
+		"selected_one": "{{count}} selected item",
+		"selected_other": "{{count}} selected items",
+		"deleting": "Deleting...",
+		"itemTypes": {
+			"user": "user",
+			"users": "users",
+			"channel": "channel",
+			"channels": "channels",
+			"account": "account",
+			"accounts": "accounts",
+			"user_one": "user",
+			"user_other": "users",
+			"channel_one": "channel",
+			"channel_other": "channels",
+			"account_one": "account",
+			"account_other": "accounts"
+		},
+		"confirmDelete": {
+			"title": "Delete {{count}} {{type}}?",
+			"warning": "This action cannot be undone.",
+			"itemsLabel": "You are about to delete:",
+			"moreItems": "+{{count}} more",
+			"inputLabel": "Type “{{confirmation}}” to confirm:",
+			"cancel": "Cancel",
+			"confirm": "Delete {{count}} {{type}}",
+			"moreItems_one": "+{{count}} more",
+			"moreItems_other": "+{{count}} more",
+			"title_one": "Delete {{count}} {{type}}?",
+			"title_other": "Delete {{count}} {{type}}?",
+			"confirm_one": "Delete {{count}} {{type}}",
+			"confirm_other": "Delete {{count}} {{type}}",
+			"listLabel": "Items to delete ({{count}})"
+		},
+		"warnings": {
+			"someItemsHaveConstraints": "{{count}} {{type}} have constraints that may require manual cleanup.",
+			"someItemsHaveConstraints_one": "{{count}} {{type}} has constraints that may require manual cleanup.",
+			"someItemsHaveConstraints_other": "{{count}} {{type}} have constraints that may require manual cleanup."
+		}
+	},
+	"support": {
+		"entryLabel": "Contact support",
+		"dialogTitle": "Contact support",
+		"dialogDescription": "Send us a message and we'll get back to you.",
+		"contextDisclosure": "Your account email is included with your category and message.",
+		"categoryLabel": "Category",
+		"category": {
+			"technical": "Technical",
+			"account": "Account",
+			"other": "Other"
+		},
+		"messageLabel": "Message",
+		"send": "Send message",
+		"sending": "Sending…",
+		"toastDelivered": "Your message was sent",
+		"toastError": "Could not send your message. Please try again.",
+		"placeholder": {
+			"technical": "Example: A reminder email does not reach my inbox.",
+			"account": "Example: I want to change the email address of my account.",
+			"other": "Tell us what you need and what you expected to happen."
+		}
+	},
+	"session": {
+		"unavailable": "Unable to verify your session",
+		"retryDescription": "The session request failed. Retry to continue at this address. No sign-out was requested.",
+		"signInAgain": "Sign in to continue to your requested page. Your previous session may have expired or ended.",
+		"signOutFailed": "Could not sign out. Your session is still open; try again"
+	},
+	"notFound": {
+		"title": "Page not found",
+		"home": "Back to home",
+		"retry": "This page could not load. Retry, or return home.",
+		"dashboard": "Back to Portfolio",
+		"description": "This page may have moved, or the address may be incorrect.",
+		"help": "Go to help"
+	},
+	"formValidation": {
+		"required": "This field is required.",
+		"email": "Enter a valid email address, for example alerts@example.com.",
+		"url": "Enter a complete URL, for example https://example.com/webhook.",
+		"summary": "Review all fields below.",
+		"filterDescription": "Adjust filters, then show the results.",
+		"optional": "(optional)",
+		"fixed": "fixed"
+	},
+	"controls": {
+		"choose": "Choose an option",
+		"search": "Search options",
+		"noResults": "No matching options",
+		"chooseDate": "Choose a date",
+		"clearDate": "Clear date",
+		"nextMonth": "Next month",
+		"previousMonth": "Previous month",
+		"month": "Month",
+		"year": "Year",
+		"typeDate": "Or type a date",
+		"useDate": "Use date",
+		"typedDateFormat": "Enter a valid date as YYYY-MM-DD.",
+		"typedDateBefore": "Choose {{date}} or later.",
+		"typedDateAfter": "Choose {{date}} or earlier."
+	},
+	"format": {
+		"selectedItem_one": "{{formattedCount}} selected item",
+		"selectedItem_other": "{{formattedCount}} selected items",
+		"second_one": "{{formattedCount}} second",
+		"second_other": "{{formattedCount}} seconds",
+		"minute_one": "{{formattedCount}} minute",
+		"minute_other": "{{formattedCount}} minutes",
+		"hour_one": "{{formattedCount}} hour",
+		"hour_other": "{{formattedCount}} hours",
+		"day_one": "{{formattedCount}} day",
+		"day_other": "{{formattedCount}} days"
+	},
+	"preferences": {
+		"accountMenu": "Account menu",
+		"description": "Language and time zone, the Guide me button and your account.",
+		"languageHint": "The language is kept in this browser and remembered on your account, so your emails use it too.",
+		"useBrowserTimezone": "Use browser time zone",
+		"saveError": "Could not save preferences. Your changes are still here.",
+		"guide": {
+			"label": "Show the Guide me button",
+			"hint": "A button in the bottom corner of the dashboard that walks you through a task on the real screen. It is not shown on Help, and it hides while a window is open or items are selected.",
+			"error": "Could not save. Try again."
+		},
+		"deleteAccount": {
+			"heading": "Delete account",
+			"hint": "Deletes your account, every listing and its history, channels, reminders, exports and API keys. This cannot be undone.",
+			"open": "Delete account…",
+			"title": "Delete your account?",
+			"description": "Everything your account holds is deleted at once and cannot be restored.",
+			"password": "Your password",
+			"passwordRequired": "Enter your password to confirm.",
+			"confirm": "Delete account",
+			"failed": "The account could not be deleted. Try again."
+		},
+		"immediate": {
+			"heading": "Applies at once",
+			"hint": "These settings are kept as soon as you change them. They are not part of Save."
+		},
+		"dangerZone": "Danger zone",
+		"saved": {
+			"heading": "Saved with Save",
+			"hint": "Language and time zone are kept when you select Save."
+		}
+	},
+	"seo": {
+		"ogImageAlt": "SDKDue, Google Play target API deadline tracking"
+	},
+	"guideLauncher": {
+		"label": "Guide me",
+		"open": "Guide me: step-by-step help for a task"
+	},
+	"help": {
+		"supportTitle": "Contact support",
+		"supportBody": "Use Contact support to send us a question or report a problem."
+	},
+	"copyValue": {
+		"show": "Show",
+		"hide": "Hide",
+		"copy": "Copy",
+		"copied": "Copied",
+		"failed": "Could not copy. Select the text and copy it yourself."
+	},
+	"deadlineStatus": {
+		"compliant": "Compliant",
+		"due": "Due",
+		"overdue": "Overdue",
+		"extended": "Extended",
+		"update_blocked": "Update blocked",
+		"exempt": "Exempt",
+		"unverified": "Unverified"
+	},
+	"deadlineStatusHint": {
+		"compliant": "Meets every published rule.",
+		"due": "A published rule that takes effect later is not met yet.",
+		"overdue": "Below the level existing apps need: new users on newer Android versions no longer see it.",
+		"extended": "Below the minimum, covered by an approved extension that is still running.",
+		"update_blocked": "Still visible to new users, but Google Play will reject its next update.",
+		"exempt": "Confirmed as a private app for internal distribution only.",
+		"unverified": "Information is missing or not confirmed, so no deadline can be computed."
+	},
+	"formFactor": {
+		"phone_tablet": "Phones and tablets",
+		"wear_os": "Wear OS",
+		"android_tv": "Android TV",
+		"automotive": "Android Automotive OS",
+		"xr": "Android XR"
+	},
+	"deadline": {
+		"daysLeft_one": "{{count}} day left",
+		"daysLeft_other": "{{count}} days left",
+		"daysPast_one": "{{count}} day ago",
+		"daysPast_other": "{{count}} days ago",
+		"today": "Today",
+		"rule": "Rule {{cycle}}, version {{version}}",
+		"noRule": "No published rule for this form factor",
+		"noNextCycle": "Google has not published the next cycle yet. SDKDue shows no level or date until it does.",
+		"provisional": "Next cycle {{cycle}}: provisional. Google has not published its level or date.",
+		"upcoming": "Next published rule: API {{level}} from {{date}}.",
+		"customerConfirmed": "Relies on your confirmation",
+		"unknownTarget": "Unknown",
+		"reason": {
+			"exemption_confirmed": "The exemption is confirmed.",
+			"exemption_unconfirmed": "An exemption is claimed but nobody has confirmed it.",
+			"no_target": "No form factor has been added to this listing.",
+			"target_unknown": "The target API of the latest production bundle is not entered.",
+			"extension_unconfirmed": "An approved extension is entered but not confirmed, or has no end date.",
+			"no_rule": "Google has published no rule for this form factor.",
+			"below_existing_minimum": "The target API is below what existing apps need.",
+			"extension_requested": "An extension was requested; it does not count until it is approved.",
+			"extension_denied": "The extension request was denied.",
+			"extension_ended": "The approved extension has ended.",
+			"extension_running": "An approved extension is running.",
+			"below_update_minimum": "The target API is below what new apps and updates need.",
+			"below_upcoming_minimum": "The target API is below a published rule that takes effect later.",
+			"meets_all_rules": "The target API meets every published rule.",
+			"extension_out_of_range": "The approved extension ends outside the window Google allows for this rule, so it does not count."
+		},
+		"nextStep": {
+			"compliant": "Nothing to do. Keep the target API up to date with each release.",
+			"due": "Raise the target API and ship an update before the date.",
+			"overdue": "Raise the target API and ship an update now.",
+			"extended": "Raise the target API and ship an update before the extension ends.",
+			"update_blocked": "Raise the target API before your next release: Google Play rejects updates below the required level.",
+			"exempt": "Nothing to do while the app stays private to one organisation. Review the exemption if that changes.",
+			"unverified": "Fill in what is missing: the target API, a form factor, or the confirmation of a claimed exemption or extension. Without a published rule there is nothing to enter yet."
+		},
+		"needsConfirmation_one": "{{count}} item needs confirmation",
+		"needsConfirmation_other": "{{count}} items need confirmation",
+		"countsAs": "Counts as {{status}} until confirmed.",
+		"ruleCycle": "Rule {{cycle}}",
+		"nextStepOverdue": {
+			"open": "Raise the target API and ship an update now, or request an extension in Play Console while its window is open and record it here.",
+			"closed": "Raise the target API and ship an update now. The extension window for this rule ended on {{date}}.",
+			"helpOpen": "Raise the target API and ship an update now. Under a rule whose extension window is still open, you can also request an extension in Play Console and record it here.",
+			"helpClosed": "Raise the target API and ship an update now. The last extension window of a published rule ended on {{date}}."
+		},
+		"nextStepUnverified": {
+			"target_unknown": "Enter the target API of the latest production bundle.",
+			"no_target": "Add a form factor with the target API of its latest production bundle.",
+			"exemption_unconfirmed": "Confirm the exemption in Edit listing, or remove it if the app is not exempt.",
+			"extension_unconfirmed": "Confirm the approved extension and enter the date it runs until, or remove it.",
+			"extension_out_of_range": "Correct the extension's end date so it falls inside Google's window, or remove the extension.",
+			"no_rule": "Nothing to enter: Google has published no rule for this form factor yet."
+		}
+	},
+	"helpTopics": {
+		"statuses": "How statuses work",
+		"rules": "Rules and sources",
+		"csv": "CSV columns",
+		"ci": "Push from CI",
+		"reminders": "How reminders work",
+		"extensions": "Extensions",
+		"evidence": "Upgrade evidence",
+		"exemptions": "Exemptions"
+	},
+	"sourceCode": "Source code"
+}

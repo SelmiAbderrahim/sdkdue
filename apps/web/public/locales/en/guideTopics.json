@@ -1,0 +1,339 @@
+{
+	"add-your-first-listing": {
+		"metaTitle": "Add your first Google Play listing | SDKDue",
+		"metaDescription": "Add an app to SDKDue: give it a title and package name, enter the target API of each form factor, and see its deadline status in the portfolio.",
+		"intro": "A listing is one app on Google Play. Give SDKDue its package name and the target API of each form factor it ships to, and it works out the governing date and the status of each one.",
+		"before": "You need the app's package name and the target API its last production bundle declares (targetSdkVersion).",
+		"steps": {
+			"open": {
+				"title": "Open the add dialog",
+				"text": "On the portfolio, select <ui>portfolio:actions.add</ui>. On an empty portfolio the same button is in the middle of the page."
+			},
+			"details": {
+				"title": "Name the app",
+				"text": "Fill in <ui>portfolio:form.title</ui> and <ui>portfolio:form.packageName</ui>, the application ID as Google Play shows it, such as com.example.app. Client, owner and developer account are optional."
+			},
+			"form-factors": {
+				"title": "Enter the target API",
+				"text": "For each form factor the app ships to, enter the <ui>portfolio:form.targetSdk</ui> of its last production bundle. Add a form factor with <ui>portfolio:form.addFormFactor</ui> and remove one the app does not ship to."
+			},
+			"add": {
+				"title": "Add the listing",
+				"text": "Select <ui>portfolio:form.add</ui>. SDKDue checks the target API against the Google Play rules in force at once."
+			},
+			"result": {
+				"title": "Read its status",
+				"text": "The listing appears in the portfolio with its status, the governing date and the days left. A listing without a target API shows as <ui>common:deadlineStatus.unverified</ui>."
+			}
+		},
+		"live": {
+			"title": "Type the app's name in <ui>portfolio:form.title</ui>.",
+			"package": "Type the package name in <ui>portfolio:form.packageName</ui>, such as com.example.app.",
+			"open-present": "Your portfolio is empty: select <ui>portfolio:actions.add</ui> to add the first listing.",
+			"open-absent": "Select <ui>portfolio:actions.add</ui> at the top of the portfolio."
+		},
+		"liveTitle": {
+			"package": "Enter the package name"
+		},
+		"trouble": "The package name is refused. Check that it has at least two parts separated by dots, each starting with a letter. If the message says the list is full, the account has reached its listing limit: delete a listing you no longer need.",
+		"result": "Your listing is in the portfolio, with a status and a governing date for each form factor."
+	},
+	"import-a-portfolio-from-csv": {
+		"metaTitle": "Import Google Play listings from a CSV file | SDKDue",
+		"metaDescription": "Import many Google Play listings into SDKDue from one CSV file: start from the template, preview every row without saving anything, then apply it.",
+		"intro": "The import adds or updates many listings from one CSV file. Each row describes one form factor of one listing. The preview saves nothing, so you can check every row before you apply it.",
+		"before": "You need a UTF-8 CSV file with a header row, or the template filled in. The import page states its row and size limits.",
+		"steps": {
+			"open": {
+				"title": "Open the import",
+				"text": "In the navigation, select <ui>common:nav.import</ui>. The portfolio's <ui>portfolio:actions.import</ui> button opens the same page."
+			},
+			"template": {
+				"title": "Start from the template",
+				"text": "Select <ui>imports:template.download</ui> for a file with every column and one example row. The help page <ui>common:helpTopics.csv</ui> explains each column."
+			},
+			"file": {
+				"title": "Add your file",
+				"text": "Select <ui>imports:file.upload</ui>, or paste the text in <ui>imports:file.pasteLabel</ui>."
+			},
+			"preview": {
+				"title": "Preview the rows",
+				"text": "Select <ui>imports:preview.action</ui>. The preview counts the listings it would create, update or skip and lists every row with its errors. Nothing is saved yet."
+			},
+			"apply": {
+				"title": "Apply the import",
+				"text": "Select the apply button below the preview: it says how many rows it writes. Rows with errors are skipped. A preview expires after a while, and a portfolio that changed since the preview asks for a new one."
+			},
+			"result": {
+				"title": "Read the result",
+				"text": "<ui>imports:result.heading</ui> counts what was created and updated and names any new developer account. Select <ui>imports:result.open</ui> to see the listings."
+			}
+		},
+		"live": {
+			"review": "Check the counts and the rows. A row with an error is skipped: fix it in your file and preview again."
+		},
+		"liveTitle": {
+			"review": "Check the preview"
+		},
+		"trouble": "A row is refused, or no apply button is offered. Each row's error names the column: fix the file and select <ui>imports:preview.again</ui>. Without an apply button, every row has an error or the new listings would pass the account's listing limit.",
+		"result": "Your listings are in the portfolio, each with a status worked out from its target API."
+	},
+	"read-a-deadline-status": {
+		"metaTitle": "Read a Google Play target API deadline status | SDKDue",
+		"metaDescription": "What each SDKDue status means, from overdue to compliant: read the status counts, a listing's governing date and rule, and each form factor's target.",
+		"intro": "Each form factor of a listing gets one status, worked out from the target API of its latest production bundle and the Google Play rules in force. A listing shows its most urgent one.",
+		"before": "You need at least one listing in the portfolio.",
+		"steps": {
+			"counts": {
+				"title": "Read the counts",
+				"text": "At the top of <ui>common:nav.portfolio</ui>, one count per status runs from the most urgent to the least: <ui>common:deadlineStatus.overdue</ui>, <ui>common:deadlineStatus.due</ui>, <ui>common:deadlineStatus.update_blocked</ui> and on to <ui>common:deadlineStatus.compliant</ui>. Select a count to show only those listings."
+			},
+			"column": {
+				"title": "Read a row",
+				"text": "The <ui>portfolio:table.status</ui> column shows each listing's status. Next to it, the date column gives the governing date, the days left and the rule it comes from."
+			},
+			"open": {
+				"title": "Open a listing",
+				"text": "Select a listing's name to open its page."
+			},
+			"header": {
+				"title": "Read the headline",
+				"text": "Under the name, the headline says which form factor sets the status and why, with the governing date and the rule version it comes from."
+			},
+			"targets": {
+				"title": "Read each form factor",
+				"text": "<ui>listing:overview.targetsTitle</ui> shows each form factor's own status, its target API against the level the rule requires, and the next cycle when Google has announced one."
+			},
+			"help": {
+				"title": "Read how statuses work",
+				"text": "Select <ui>common:helpTopics.statuses</ui> for every status, what it means and what to do about it."
+			}
+		},
+		"live": {
+			"portfolio": "Select <ui>common:nav.portfolio</ui> in the navigation.",
+			"empty": "Your portfolio has no listing yet, so there is no status to read. Add a listing or import a CSV file first."
+		},
+		"liveTitle": {
+			"portfolio": "Open the portfolio",
+			"empty": "Nothing to read yet"
+		},
+		"trouble": "A listing shows <ui>common:deadlineStatus.unverified</ui>. SDKDue lacks its target API: edit the listing and enter it. Exempt and extended rely on your confirmation, and the page says so.",
+		"result": "You can tell which listings need work first, and why."
+	},
+	"record-an-extension": {
+		"metaTitle": "Record a Play Console target API extension | SDKDue",
+		"metaDescription": "Record the extension you requested in Play Console: choose the rule it extends, its state and end date, confirm it, and SDKDue moves the deadline.",
+		"intro": "Google Play lets you request more time to meet a target API rule, in Play Console. SDKDue cannot see Play Console, so you record each request here. An approved extension moves the governing date to its end once you confirm it.",
+		"before": "You need the listing in the portfolio and, from Play Console, the extension's state and the day an approved one ends.",
+		"steps": {
+			"open": {
+				"title": "Open the listing",
+				"text": "In <ui>common:nav.portfolio</ui>, select the listing's name."
+			},
+			"tab": {
+				"title": "Open Extensions",
+				"text": "Select the <ui>listing:tabs.extensions</ui> tab. It lists each form factor with the extensions recorded for it."
+			},
+			"add": {
+				"title": "Start a record",
+				"text": "Select <ui>listing:extensions.add</ui> on the form factor the extension is for."
+			},
+			"details": {
+				"title": "Describe the extension",
+				"text": "Choose the <ui>listing:extensions.form.rule</ui> and the <ui>listing:extensions.form.state</ui>. For an approved extension, enter <ui>listing:extensions.form.until</ui> as Play Console shows it."
+			},
+			"confirm": {
+				"title": "Confirm it",
+				"text": "Tick <ui>listing:extensions.form.confirmed</ui>. An approved extension counts only once confirmed, and SDKDue records who confirmed it and when."
+			},
+			"save": {
+				"title": "Save the record",
+				"text": "Select <ui>listing:extensions.form.submit</ui>. The status and the governing date follow at once."
+			}
+		},
+		"live": {
+			"empty": "Your portfolio has no listing yet. Add a listing first, then record its extension.",
+			"rule": "Choose the <ui>listing:extensions.form.rule</ui>. The list holds the published rules of this form factor.",
+			"state": "Choose the <ui>listing:extensions.form.state</ui> that Play Console shows.",
+			"until": "Enter <ui>listing:extensions.form.until</ui>, the last day of the approved extension."
+		},
+		"liveTitle": {
+			"empty": "Nothing to record yet",
+			"rule": "Choose the rule",
+			"state": "Choose the state",
+			"until": "Enter the end date"
+		},
+		"trouble": "The status does not change after you save. Check that the extension is approved, confirmed and has its end date. If the window says there is no rule to extend, this form factor has no published rule yet.",
+		"result": "The extension is recorded. Once approved and confirmed, the governing date moves to its end and the listing shows as extended."
+	},
+	"add-upgrade-evidence": {
+		"metaTitle": "Add evidence of a target API upgrade | SDKDue",
+		"metaDescription": "Keep proof that an app's target API was raised: add a pull request, release note or build link to a listing, with a note and the API level it shows.",
+		"intro": "Evidence is a link or a note that shows a target API was raised: a pull request, a release note, a build or a Play Console page. The exception register shows the latest evidence next to each status, for a client or an auditor.",
+		"before": "You need the listing in the portfolio and an https link or a short note.",
+		"steps": {
+			"open": {
+				"title": "Open the listing",
+				"text": "In <ui>common:nav.portfolio</ui>, select the listing's name."
+			},
+			"tab": {
+				"title": "Open Evidence",
+				"text": "Select the <ui>listing:tabs.evidence</ui> tab."
+			},
+			"add": {
+				"title": "Start a record",
+				"text": "Select <ui>listing:evidence.add</ui>."
+			},
+			"details": {
+				"title": "Describe the evidence",
+				"text": "Choose its <ui>listing:evidence.form.kind</ui>, then enter a <ui>listing:evidence.form.url</ui> (https only), a <ui>listing:evidence.form.note</ui>, or both. If it shows a level, enter it in <ui>listing:evidence.form.targetSdk</ui>."
+			},
+			"save": {
+				"title": "Save the record",
+				"text": "Select <ui>listing:evidence.form.submit</ui> at the bottom of the window. The record shows the day it was added. SDKDue stores the link as text and never opens it."
+			}
+		},
+		"live": {
+			"empty": "Your portfolio has no listing yet. Add a listing first, then its evidence.",
+			"kind": "Choose the <ui>listing:evidence.form.kind</ui> of proof.",
+			"link": "Paste a <ui>listing:evidence.form.url</ui> that starts with https, or write a <ui>listing:evidence.form.note</ui> instead.",
+			"level": "If the evidence shows the new target API, enter it in <ui>listing:evidence.form.targetSdk</ui>."
+		},
+		"liveTitle": {
+			"empty": "Nothing to add to yet",
+			"kind": "Choose the kind",
+			"link": "Add a link or a note",
+			"level": "Enter the level it shows"
+		},
+		"trouble": "The link is refused. Check that it starts with https://. A record needs a link, a note or both.",
+		"result": "The evidence is on the listing and in the next register you export."
+	},
+	"set-reminder-stages-and-a-channel": {
+		"metaTitle": "Set reminder stages and a reminder channel | SDKDue",
+		"metaDescription": "Choose how many days before each deadline SDKDue reminds you, turn reminders on, and add a channel: email, Slack, Discord, Telegram or a webhook.",
+		"intro": "Reminders go out a set number of days before each listing's governing date and on the date itself, in the morning of your account time zone. While a listing stays overdue after its date, they come again at the interval you choose. One message per channel lists every listing that reached a stage. They go to your account email and to the channels you add.",
+		"before": "You need at least one listing with a governing date for a reminder to be sent.",
+		"steps": {
+			"open": {
+				"title": "Open the reminder settings",
+				"text": "In the navigation, select <ui>common:nav.reminders</ui>."
+			},
+			"switch": {
+				"title": "Turn reminders on",
+				"text": "Make sure <ui>settings:reminders.enabled</ui> is on. Below it, the page says when reminders are sent in your time zone."
+			},
+			"stages": {
+				"title": "Choose the stages",
+				"text": "Under <ui>settings:reminders.stages.legend</ui>, each stage is a number of days before the date. Enter a number in <ui>settings:reminders.stages.addLabel</ui> and select <ui>settings:reminders.stages.add</ui>, or remove a stage with its cross. <ui>settings:reminders.stages.restore</ui> brings back the defaults."
+			},
+			"save": {
+				"title": "Save the plan",
+				"text": "Select <ui>common:actions.save</ui> at the bottom of the page. It is offered once something has changed."
+			},
+			"channels": {
+				"title": "Open the channels",
+				"text": "Select <ui>common:nav.channels</ui> in the navigation, or <ui>settings:reminders.channels</ui> on the reminder page."
+			},
+			"add": {
+				"title": "Add a channel",
+				"text": "Select <ui>channels:add</ui>."
+			},
+			"details": {
+				"title": "Describe the channel",
+				"text": "Choose its <ui>channels:form.type</ui>, give it a <ui>channels:form.name</ui>, and fill in where it sends: email addresses, a Slack or Discord webhook address, a Telegram bot token and chat, or a webhook URL."
+			},
+			"create": {
+				"title": "Create the channel",
+				"text": "Select <ui>channels:form.add</ui>. A webhook channel then shows its signing secret once: copy it before you close the window."
+			}
+		},
+		"live": {
+			"type": "Choose the <ui>channels:form.type</ui>.",
+			"name": "Give the channel a <ui>channels:form.name</ui> you will recognise, then fill in where it sends."
+		},
+		"liveTitle": {
+			"type": "Choose the type",
+			"name": "Name the channel"
+		},
+		"trouble": "No reminder arrives. Check that <ui>settings:reminders.enabled</ui> is on and that a listing's governing date is at one of your stages. On a channel, select <ui>channels:test.button</ui> to check that it receives messages.",
+		"result": "Reminders go out at your stages, to your account email and to the channel you added."
+	},
+	"push-from-ci-with-an-api-key": {
+		"metaTitle": "Push each release from CI with an API key | SDKDue",
+		"metaDescription": "Create an SDKDue API key with full access, keep it as a secret of your build system, and report the target API and version code of each release.",
+		"intro": "Your build pipeline can tell SDKDue the target API and version code of each production release, so statuses and reminders follow your releases without anyone typing them in.",
+		"before": "You need access to your build system's secrets.",
+		"steps": {
+			"open": {
+				"title": "Open the API keys",
+				"text": "In the navigation, select <ui>common:nav.apiKeys</ui>."
+			},
+			"create": {
+				"title": "Create the key",
+				"text": "Select <ui>apiKeys:create.button</ui>, fill in <ui>apiKeys:create.nameLabel</ui>, choose <ui>apiKeys:permissions.full</ui> under <ui>apiKeys:permissions.scope</ui>, then select <ui>apiKeys:create.submit</ui>."
+			},
+			"copy": {
+				"title": "Copy the key now",
+				"text": "Select <ui>apiKeys:create.copy</ui> and store the key as a secret of your build system, then select <ui>apiKeys:create.done</ui>. It is shown only once."
+			},
+			"pipeline": {
+				"title": "Add the pipeline step",
+				"text": "Select <ui>apiKeys:docsLink</ui>. Under <ui>apiKeys:docs.ci.heading</ui>, copy the step into your pipeline after the job that uploads the bundle to Google Play, and fill in its variables."
+			}
+		},
+		"live": {
+			"name": "Type a name in <ui>apiKeys:create.nameLabel</ui> that says where the key is used, such as your pipeline's name.",
+			"scope": "Choose <ui>apiKeys:permissions.full</ui>: the pipeline writes each release.",
+			"submit": "Select <ui>apiKeys:create.submit</ui>.",
+			"docs": "Select <ui>apiKeys:docsLink</ui>."
+		},
+		"liveTitle": {
+			"name": "Name the key",
+			"scope": "Allow writing",
+			"submit": "Create it",
+			"docs": "Open the API documentation"
+		},
+		"trouble": "The pipeline gets 401 or 403. A 401 means the key is missing, revoked or expired. A 403 means the key may only read: create one with <ui>apiKeys:permissions.full</ui>.",
+		"result": "Each release now updates its listing's target API and version code, and the status follows."
+	},
+	"export-the-exception-register": {
+		"metaTitle": "Export the target API exception register | SDKDue",
+		"metaDescription": "Export a client-ready register of the Google Play targets that are not compliant: why, by when, who owns the fix and the latest evidence, in CSV or PDF.",
+		"intro": "The exception register lists every target of the current view that is not compliant: why, by when, who owns the fix and the latest evidence, with the rule set it was checked against. It exports as CSV or as a PDF document.",
+		"before": "You need listings in the portfolio.",
+		"steps": {
+			"filter": {
+				"title": "Choose what goes in",
+				"text": "On <ui>common:nav.portfolio</ui>, use <ui>portfolio:actions.filters</ui> and the status counts to show the listings the register should cover. Client, developer account, form factor and status carry over."
+			},
+			"open": {
+				"title": "Open the export",
+				"text": "Select <ui>portfolio:actions.export</ui>."
+			},
+			"format": {
+				"title": "Choose the format",
+				"text": "Under <ui>portfolio:register.format.label</ui>, choose <ui>portfolio:register.format.csv</ui> for a spreadsheet or <ui>portfolio:register.format.pdf</ui> for a document to send."
+			},
+			"prepared-for": {
+				"title": "Say who it is for",
+				"text": "If you like, enter <ui>portfolio:register.preparedFor</ui>, such as the client's name. <ui>portfolio:register.filtersLabel</ui> lists the filters the register uses."
+			},
+			"download": {
+				"title": "Download it",
+				"text": "Select <ui>portfolio:register.export.csv</ui> or <ui>portfolio:register.export.pdf</ui>. The file downloads at once."
+			}
+		},
+		"live": {
+			"portfolio": "Select <ui>common:nav.portfolio</ui> in the navigation.",
+			"empty": "Your portfolio has no listing yet, so the register would be empty. Add or import listings first.",
+			"filters": "<ui>portfolio:register.filtersLabel</ui> lists the filters the register uses. Search, owner and the archived view do not narrow it."
+		},
+		"liveTitle": {
+			"portfolio": "Open the portfolio",
+			"empty": "Nothing to export yet",
+			"filters": "Check the filters"
+		},
+		"trouble": "The register misses listings. Clear the filters before you open the export.",
+		"result": "The register is downloaded, with the filters it used and the rule set behind each status."
+	}
+}

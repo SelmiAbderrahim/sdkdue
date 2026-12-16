@@ -1,0 +1,203 @@
+{
+	"live": {
+		"stepCount": "Step {{n}} of {{total}}",
+		"announce": "Step {{n}} of {{total}}. {{title}}",
+		"readFull": "Read the full guide",
+		"newTab": "(opens in a new tab)",
+		"stop": "Stop the guide",
+		"alreadyDone_one": "{{count}} step was already done.",
+		"alreadyDone_other": "{{count}} steps were already done.",
+		"commitWait": "Only you can do this step. The guide moves on once it is done.",
+		"back": "Back",
+		"skip": "Skip this step",
+		"later": "I'll do it later",
+		"doIt": "Do it for me",
+		"next": "Next",
+		"finish": "Finish",
+		"via": "Open {{opener}}, then {{control}}.",
+		"awayText": "This step is on another screen.",
+		"awayMissing": "What this step needs did not appear on this screen.",
+		"takeMe": "Take me there",
+		"backToStep": "Back to step {{m}}",
+		"doneTitle": "Done",
+		"doneLabel": "Guide finished: {{title}}",
+		"close": "Close",
+		"stoppedToast": "Guide stopped: {{title}}",
+		"continueFrom": "Continue from step {{n}}",
+		"paused": "The guide is paused while this window is open. It comes back when the window closes.",
+		"viaOnly": "Open {{opener}}.",
+		"awayLoop": "The guide went back and forth between two steps. Go back to the earlier step, or stop the guide.",
+		"awayMissingPart": "{{part}} did not appear on this screen.",
+		"awayScreen": "This step is on another screen: {{screen}}.",
+		"reviewPast": "Show me those steps",
+		"opened": "Opened",
+		"pausedLabel": "Guide paused: {{title}}",
+		"pausedTitle": "Not finished yet",
+		"pausedCount": "Steps done: {{done}} of {{total}}.",
+		"pausedRest": "What you saved stays saved. The steps left are still to do.",
+		"pausedNothing": "Nothing was sent or saved. The steps left are still to do.",
+		"doneNextShort": "Next guide",
+		"navIcon": "In the collapsed navigation, it is the lit icon."
+	},
+	"picker": {
+		"title": "What do you want to do?",
+		"description": "Choose a task and the guide shows you each step on the page.",
+		"search": "Search guides",
+		"suggested": "Suggested for you now",
+		"all": "All guides",
+		"results": "Matching guides",
+		"empty": "No guide matches “{{q}}”.",
+		"readAll": "Read every guide",
+		"steps_one": "{{count}} step",
+		"steps_other": "{{count}} steps",
+		"inProgress": "In progress · Continue from step {{n}}",
+		"doneSteps_one": "{{count}} step · Done",
+		"doneSteps_other": "{{count}} steps · Done",
+		"restart": "Restart",
+		"stoppedAt": "In progress · stopped at step {{n}}",
+		"startAgain": "Start again"
+	},
+	"groups": {
+		"start": "Get started",
+		"portfolio": "Your portfolio",
+		"reminders": "Reminders",
+		"developers": "Developers"
+	},
+	"keywords": {
+		"listing": "listing",
+		"first": "first",
+		"package": "package name",
+		"create": "create",
+		"csv": "CSV",
+		"import": "import",
+		"bulk": "bulk",
+		"spreadsheet": "spreadsheet",
+		"status": "status",
+		"deadline": "deadline",
+		"overdue": "overdue",
+		"target-api": "target API",
+		"extension": "extension",
+		"play-console": "Play Console",
+		"approved": "approved",
+		"evidence": "evidence",
+		"pull-request": "pull request",
+		"audit": "audit",
+		"reminder": "reminder",
+		"email": "email",
+		"slack": "Slack",
+		"channel": "channel",
+		"api-key": "API key",
+		"ci": "CI",
+		"pipeline": "pipeline",
+		"token": "token",
+		"register": "register",
+		"export": "export",
+		"pdf": "PDF",
+		"client": "client"
+	},
+	"topics": {
+		"add-your-first-listing": {
+			"title": "Add your first listing",
+			"summary": "Add an app with its package name and the target API of each form factor, and read its first status.",
+			"keywords": "add, new, app, package name, form factor, target SDK, targetSdkVersion"
+		},
+		"import-a-portfolio-from-csv": {
+			"title": "Import a portfolio from CSV",
+			"summary": "Add or update many listings from one CSV file, with a preview that saves nothing until you apply it.",
+			"keywords": "CSV, import, upload, template, bulk, many apps, spreadsheet"
+		},
+		"read-a-deadline-status": {
+			"title": "Read a deadline status",
+			"summary": "What overdue, due, update blocked, extended, unverified, compliant and exempt mean, and where each date comes from.",
+			"keywords": "status, overdue, due, compliant, exempt, unverified, governing date, rule"
+		},
+		"record-an-extension": {
+			"title": "Record an extension",
+			"summary": "Record an extension requested in Play Console, confirm it, and let the governing date move to its end.",
+			"keywords": "extension, more time, Play Console, approved, requested, denied"
+		},
+		"add-upgrade-evidence": {
+			"title": "Add upgrade evidence",
+			"summary": "Keep a link or a note that proves a target API was raised, for the register and for an audit.",
+			"keywords": "evidence, proof, pull request, release note, build, link"
+		},
+		"set-reminder-stages-and-a-channel": {
+			"title": "Set reminder stages and a channel",
+			"summary": "Choose how many days before each deadline you are reminded, and send reminders to email, Slack or another channel.",
+			"keywords": "reminder, notification, alert, days before, email, Slack, Discord, Telegram, webhook"
+		},
+		"push-from-ci-with-an-api-key": {
+			"title": "Push from CI with an API key",
+			"summary": "Create an API key with full access and report each release's target API from your build pipeline.",
+			"keywords": "API key, CI, pipeline, build, GitHub Actions, curl, automation"
+		},
+		"export-the-exception-register": {
+			"title": "Export the exception register",
+			"summary": "Download the register of targets that are not compliant, as CSV or PDF, for a client or an auditor.",
+			"keywords": "register, export, report, PDF, CSV, download, client, auditor"
+		}
+	},
+	"search": {
+		"unsupported": {
+			"playconsole": {
+				"terms": "play console sync, sync play console, connect play console, google play api, play developer api",
+				"text": "SDKDue cannot read Play Console: no Google API reports extensions or target API warnings. Record an extension yourself, or report each release from your build pipeline."
+			},
+			"google": {
+				"terms": "google sign in, sign in with google, google login, google account, sso, oauth",
+				"text": "SDKDue has no Google sign-in: accounts sign in with an email address and a password."
+			},
+			"team": {
+				"terms": "team, teams, team member, teammate, colleague, users, role, roles, permissions for users",
+				"text": "An SDKDue account has one user: there are no teams or roles. To show a client or a colleague where things stand, export the exception register."
+			},
+			"sms": {
+				"terms": "sms, text message, phone call, call me, whatsapp",
+				"text": "SDKDue sends no text messages or calls. Reminders go to email, Slack, Discord, Telegram or a webhook."
+			},
+			"twofactor": {
+				"terms": "2fa, two factor, two-factor, mfa, authenticator, otp",
+				"text": "SDKDue has no two-factor setting: accounts sign in with an email address and a password."
+			}
+		},
+		"ignore": "how, do, does, did, i, can, could, to, a, an, the, my, me, what, where, which, is, are, want, would, like, please, in, on, of, for, with, way, you, your, we, our, it",
+		"closest": "Closest guides",
+		"nearest": "Open: {{title}}",
+		"emptyHint": "Try fewer words or another word for the same thing."
+	},
+	"page": {
+		"home": "Home",
+		"breadcrumbLabel": "Breadcrumb",
+		"breadcrumb": "How-to guide",
+		"index": {
+			"metaTitle": "How-to guide: every SDKDue task, step by step | SDKDue",
+			"metaDescription": "Step-by-step guides for SDKDue: add listings, import a portfolio, read deadline statuses, record extensions, set reminders and export the register.",
+			"eyebrow": "How-to guide",
+			"h1": "Every SDKDue task, step by step",
+			"intro": "Short guides for the work SDKDue does with you. Each one lists the steps, what you see on screen and what to do when something does not work. In the app, Guide me walks you through the same steps.",
+			"filter": "Find a guide",
+			"filterHint": "Type a word, such as listing, extension, reminder or API key.",
+			"groups": "Guide groups",
+			"noMatch": "No guide matches “{{query}}”.",
+			"browse": "Browse the groups"
+		},
+		"topic": {
+			"before": "Before you start",
+			"steps": "Steps",
+			"next": "What happens next",
+			"readNext": "Read next: {{title}}",
+			"trouble": "If something does not work",
+			"related": "Related guides",
+			"actions": "In the app",
+			"showMe": "Show me in the app",
+			"openPage": "Open {{page}} in the app",
+			"openApp": "Open SDKDue",
+			"noAccount": "No account yet?",
+			"createOne": "Create one",
+			"updated": "Updated {{date}}",
+			"shotCaption": "Step {{step}}: {{title}}.",
+			"fullSize": "Open the full-size picture",
+			"shotAlt": "SDKDue at step {{step}}, “{{title}}”, with the control to use outlined."
+		}
+	}
+}

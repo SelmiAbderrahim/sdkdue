@@ -1,0 +1,60 @@
+# Default project name; the Makefile passes the same or a more specific -p.
+name: sdkdue-qa
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: qa
+      POSTGRES_PASSWORD: disposable-qa-only
+      POSTGRES_DB: sdkdue_qa_test
+    tmpfs: [/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U qa -d sdkdue_qa_test]
+      interval: 1s
+      retries: 40
+  server:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.server
+    entrypoint: [sh, -ec, 'pnpm --filter @sdkdue/db migrate; pnpm --filter @sdkdue/server exec tsx qa-seed.ts; exec pnpm --filter @sdkdue/server exec tsx src/index.ts']
+    environment:
+      DATABASE_URL: postgres://qa:disposable-qa-only@postgres:5432/sdkdue_qa_test
+      ENCRYPTION_KEY: 0000000000000000000000000000000000000000000000000000000000000000
+      BETTER_AUTH_SECRET: disposable-qa-signing-secret-1234567890
+      PUBLIC_WEB_URL: http://web
+      BETTER_AUTH_URL: http://web
+      REQUIRE_EMAIL_VERIFICATION: 'false'
+      QA_ISOLATED: 'true'
+      QA_PASSWORD: disposable-qa-account-only-123456
+    volumes:
+      - ../tests/qa/seed.ts:/app/apps/server/qa-seed.ts:ro
+    depends_on:
+      postgres: {condition: service_healthy}
+  web:
+    image: ${QA_PREFIX:-sdkdue-qa}-web
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.web
+      target: '${QA_WEB_TARGET:-runtime}'
+      args:
+        VITE_APP_URL: http://web
+    depends_on: [server]
+  browser:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.browser
+    command: [node, /e2e/qa/browser.mjs]
+    depends_on: [web]
+    environment:
+      QA_SCOPE: '${QA_SCOPE:-all}'
+      QA_GUIDE_TOPICS: '${QA_GUIDE_TOPICS:-}'
+      QA_GUIDE_LANGUAGES: '${QA_GUIDE_LANGUAGES:-}'
+      QA_GUIDE_PART: '${QA_GUIDE_PART:-}'
+      QA_PASSWORD: disposable-qa-account-only-123456
+    volumes:
+      - ../tests/qa:/e2e/qa:ro
+      - ../artifacts/qa:/evidence
+    shm_size: 1gb
+networks:
+  default:
+    internal: true

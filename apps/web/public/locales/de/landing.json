@@ -1,0 +1,134 @@
+{
+	"meta": {
+		"title": "Fristen für das Ziel-API-Level bei Google Play | SDKDue",
+		"description": "Verfolgen Sie das Ziel-API-Level jeder App und jedes Formfaktors bei Google Play, erhalten Sie gestufte Erinnerungen und exportieren Sie ein Ausnahmeregister."
+	},
+	"hero": {
+		"eyebrow": "Ziel-API-Level bei Google Play",
+		"title": "Die Ziel-API-Frist jedes Play-Eintrags in einem Register",
+		"description": "Agenturen und Publisher mit vielen Apps verlieren über Dutzende Play-Einträge, Entwicklerkonten und Formfaktoren hinweg den Überblick über Ziel-API-Level. SDKDue führt sie in einem Register, prüft jeden Eintrag gegen die aktuelle Regel von Google und erinnert Sie, bevor ein Eintrag zurückfällt.",
+		"check": "Apps jetzt prüfen",
+		"signUp": "Kostenloses Konto erstellen",
+		"dashboard": "Dashboard öffnen"
+	},
+	"ruleNow": {
+		"eyebrow": "Derzeit in Kraft",
+		"title": "Die Regel, wie sie derzeit gilt",
+		"lede": "Google Play legt für jeden Formfaktor ein Mindest-Ziel-API-Level fest und hebt es jedes Jahr an. Einträge unter dem Level für bestehende Apps sind für neue Nutzer auf neueren Android-Versionen bereits ausgeblendet, und Updates unter dem Level für neue Apps werden abgelehnt.",
+		"checkedOn": "Regeln geprüft am {{date}}.",
+		"more": "Anforderungen für jeden Formfaktor"
+	},
+	"how": {
+		"eyebrow": "So funktioniert es",
+		"title": "Ein Register statt einer Tabelle pro Kunde",
+		"lede": "SDKDue baut und veröffentlicht nichts. Es hält die Fakten an einem Ort fest und sagt Ihnen rechtzeitig, welcher Eintrag Arbeit braucht.",
+		"portfolio": {
+			"title": "Ein Portfolio aller Einträge",
+			"body": "Jeder Eintrag mit Paketname, Kunde, Entwicklerkonto, verantwortlicher Person und der Ziel-API seines neuesten Produktions-Bundles, je Formfaktor. Erfassen Sie ihn von Hand, importieren Sie eine CSV-Datei oder senden Sie die Daten aus Ihrer CI."
+		},
+		"reminders": {
+			"title": "Gestufte Erinnerungen",
+			"body": "Vor jedem wichtigen Datum listet eine Nachricht pro Kanal alle Einträge auf, die eine Stufe erreicht haben, nach Kunde gruppiert. Nichts wird doppelt gesendet, und den Zeitplan legen Sie fest."
+		},
+		"register": {
+			"title": "Ein Ausnahmeregister",
+			"body": "Jeder nicht konforme Eintrag mit erforderlichem Level, Datum, verantwortlicher Person, Verlängerung und Nachweisen, als Datei, die Sie einem Kunden übergeben können. Es nennt den Regelsatz und das Datum seiner Prüfung."
+		}
+	},
+	"sample": {
+		"eyebrow": "Beispiel",
+		"title": "So sieht das Register aus",
+		"lede": "Ein dargestelltes Beispiel mit erfundenen Einträgen. Jeder Status, jedes erforderliche Level und jedes Datum wird heute aus den veröffentlichten Regeln berechnet, so wie die App Ihre Einträge berechnet.",
+		"badge": "Erfundene Daten",
+		"caption": "Beispiel eines Ausnahmeregisters: erfundene Einträge, Status aus den veröffentlichten Regeln berechnet",
+		"client": "Kunde {{name}}",
+		"columns": {
+			"listing": "Eintrag",
+			"client": "Kunde",
+			"formFactor": "Formfaktor",
+			"target": "Ziel-API",
+			"required": "Erforderliche API",
+			"status": "Status",
+			"date": "Datum"
+		}
+	},
+	"audience": {
+		"eyebrow": "Für wen",
+		"title": "Für alle, die für viele Apps verantwortlich sind",
+		"agencies": {
+			"title": "Release-Verantwortliche in Agenturen",
+			"body": "Sie liefern Apps für mehrere Kunden, jeden mit eigenem Entwicklerkonto. Sie müssen wissen, welche Einträge eines Kunden zurückfallen, bevor der Kunde es von Google erfährt."
+		},
+		"publishers": {
+			"title": "Publisher mit vielen Apps",
+			"body": "Sie betreuen zehn oder mehr Einträge über Entwicklerkonten und Formfaktoren hinweg: Smartphones und Tablets, Wear OS, Android TV, Android Automotive OS und Android XR. Sie brauchen eine Liste dessen, was sich bewegen muss, und wer dafür verantwortlich ist."
+		}
+	},
+	"check": {
+		"title": "Prüfen Sie Ihre Apps in weniger als einer Minute",
+		"body": "Geben Sie einige Apps mit Formfaktor und Ziel-API-Level ein. Die Antwort erscheint sofort in Ihrem Browser: ohne Konto, und nichts von Ihren Eingaben wird übertragen.",
+		"cta": "Fristenprüfung öffnen"
+	},
+	"faq": {
+		"title": "Häufige Fragen",
+		"items": {
+			"whatItDoes": {
+				"q": "Was macht SDKDue, und was macht es nicht?",
+				"a": "Es führt ein Register Ihrer Play-Einträge und ihrer Ziel-API-Level je Formfaktor, berechnet für jeden den Status nach der geltenden Regel, sendet gestufte Erinnerungen und exportiert ein Ausnahmeregister. Es baut, veröffentlicht oder ändert Ihre Apps nicht und ändert nichts an den Entscheidungen von Google."
+			},
+			"ruleData": {
+				"q": "Woher stammen die Regeldaten?",
+				"a": "Von den Seiten von Google: dem Android-Entwicklerleitfaden zu Ziel-API-Leveln und den Hilfeartikeln der Play Console. Jede Regel nennt ihre Quelle und das Datum ihrer Prüfung, und der Regelsatz wird von Hand überprüft, wenn Google ihn ändert. SDKDue zeigt nie ein Level oder Datum, das Google nicht veröffentlicht hat."
+			},
+			"googleAccess": {
+				"q": "Verbindet sich SDKDue mit meinem Google-Play-Konto?",
+				"a": "Nein. SDKDue fragt nie nach Zugriff auf die Play Console oder ein Google-Konto. Sie geben Ziel-API-Level von Hand ein, importieren sie aus einer CSV-Datei oder senden sie nach jedem Release aus Ihrer CI über die SDKDue-API mit einem API-Schlüssel."
+			},
+			"extensions": {
+				"q": "Berücksichtigt SDKDue Verlängerungen und Ausnahmen?",
+				"a": "Es erfasst sie. Verlängerungen werden in der Play Console über die Richtlinienwarnung beantragt, und keine Google-API stellt sie bereit. Deshalb geben Sie Antrag, Genehmigung und Enddatum ein und bestätigen sie. Eine bestätigte Ausnahme für eine App, die nur einer Organisation zur Verfügung steht, wird als ausgenommen angezeigt. SDKDue beantragt nie eine Verlängerung für Sie."
+			},
+			"affiliation": {
+				"q": "Ist SDKDue mit Google verbunden?",
+				"a": "Nein. SDKDue ist ein unabhängiges Werkzeug. Es ist weder mit Google verbunden noch wird es von Google unterstützt oder gesponsert, und es kann nichts daran ändern, was Google Play über Ihre Apps entscheidet."
+			}
+		}
+	},
+	"final": {
+		"title": "Wissen, welche Einträge vor dem nächsten Stichtag Arbeit brauchen",
+		"body": "Erfassen Sie jeden Eintrag, jeden Formfaktor und jede verantwortliche Person in einem Register, oder testen Sie zuerst die Fristenprüfung ohne Konto.",
+		"signUp": "Kostenloses Konto erstellen",
+		"check": "Apps prüfen"
+	},
+	"nav": {
+		"start": "Kostenlos starten",
+		"deadlineCheck": "Fristenprüfung",
+		"requirements": "Anforderungen",
+		"signIn": "Anmelden",
+		"openMenu": "Menü öffnen",
+		"closeMenu": "Menü schließen",
+		"language": "Sprache",
+		"home": "SDKDue-Startseite",
+		"guide": "Anleitungen"
+	},
+	"footer": {
+		"productHeading": "Produkt",
+		"requirementsHeading": "Anforderungen",
+		"legalHeading": "Rechtliches",
+		"product": {
+			"deadlineCheck": "Fristenprüfung",
+			"requirements": "Anforderungen nach Formfaktor",
+			"guide": "Anleitungen"
+		},
+		"legal": {
+			"terms": "Nutzungsbedingungen",
+			"privacy": "Datenschutzerklärung",
+			"cookies": "Cookie-Richtlinie",
+			"contact": "Kontakt"
+		},
+		"tagline": "Ziel-API-Fristen für App-Portfolios bei Google Play.",
+		"nonAffiliation": "SDKDue ist weder mit Google verbunden noch wird es von Google unterstützt oder gesponsert. Google Play und Android sind Marken von Google LLC.",
+		"confirmation": "App-Angaben, Ziel-SDK-Werte und der Status von Verlängerungen beruhen auf dem, was Sie eingeben und bestätigen. SDKDue liest Ihre Play Console nicht aus.",
+		"copyright": "© {{year}} SDKDue"
+	}
+}

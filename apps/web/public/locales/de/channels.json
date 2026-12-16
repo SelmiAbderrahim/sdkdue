@@ -1,0 +1,73 @@
+{
+	"title": "Kanäle",
+	"description": "Wohin SDKDue Ihre Benachrichtigungen sendet.",
+	"add": "Kanal hinzufügen",
+	"empty": "Noch keine weiteren Kanäle.",
+	"loadError": "Die Kanäle konnten nicht geladen werden. Versuchen Sie es erneut, um die Liste wiederherzustellen.",
+	"types": {
+		"email": "E-Mail",
+		"slack": "Slack",
+		"discord": "Discord",
+		"telegram": "Telegram",
+		"webhook": "Webhook"
+	},
+	"off": "Aus",
+	"enabled": "Aktiviert",
+	"enabledFor": "{{name}} aktivieren",
+	"accountAddress": "Sendet an die E-Mail-Adresse Ihres Kontos.",
+	"confirmed": "Bestätigt",
+	"pending": "Wartet auf Bestätigung",
+	"test": {
+		"button": "Test senden",
+		"sent": "Testnachricht gesendet",
+		"logged": "Der E-Mail-Versand ist gerade nicht verfügbar, daher wurde die Testnachricht nicht zugestellt. Versuchen Sie es später erneut",
+		"failed": {
+			"blocked": "Der Test wurde nicht gesendet: Das Ziel ist nicht zulässig.",
+			"rejected": "Das Ziel hat den Test abgelehnt (Status {{status}}).",
+			"unreachable": "Das Ziel war nicht erreichbar.",
+			"config": "Der Test wurde nicht gesendet: Prüfen Sie die Einstellungen dieses Kanals."
+		}
+	},
+	"toast": {
+		"created": "Kanal hinzugefügt",
+		"updated": "Kanal gespeichert",
+		"removed": "Kanal entfernt",
+		"saveError": "Der Kanal konnte nicht gespeichert werden. Versuchen Sie es erneut",
+		"testError": "Der Test konnte nicht gesendet werden. Versuchen Sie es erneut.",
+		"removeError": "Der Kanal konnte nicht entfernt werden. Versuchen Sie es erneut."
+	},
+	"remove": {
+		"title": "Kanal entfernen?",
+		"description": "SDKDue sendet dann nichts mehr an {{name}}.",
+		"action": "Entfernen"
+	},
+	"form": {
+		"addTitle": "Kanal hinzufügen",
+		"editTitle": "Kanal bearbeiten",
+		"description": "Ziele werden verschlüsselt gespeichert und nicht erneut angezeigt.",
+		"type": "Typ",
+		"name": "Name",
+		"recipients": "Zusätzliche Empfänger",
+		"recipientsHelp": "Eine Adresse pro Zeile. Leer lassen, um an Ihre Kontoadresse zu senden. Jede neue Adresse erhält eine Bestätigungsanfrage.",
+		"tooMany_one": "Geben Sie höchstens {{count}} Adresse ein.",
+		"tooMany_other": "Geben Sie höchstens {{count}} Adressen ein.",
+		"webhookUrl": "Webhook-URL",
+		"botToken": "Bot-Token",
+		"chatId": "Chat-ID",
+		"url": "URL",
+		"keepHint": "Lassen Sie ein Feld leer, um den gespeicherten Wert zu behalten.",
+		"save": "Speichern",
+		"add": "Kanal hinzufügen"
+	},
+	"secret": {
+		"title": "Signaturgeheimnis",
+		"description": "Kopieren Sie es jetzt. Sie können es nicht erneut anzeigen.",
+		"label": "Signaturgeheimnis",
+		"done": "Fertig"
+	},
+	"builtIn": {
+		"title": "E-Mail-Adresse Ihres Kontos",
+		"active": "Aktiv",
+		"note": "Jede Erinnerung geht an diese Adresse. Sie ist eingebaut, es gibt nichts einzurichten oder zu entfernen."
+	}
+}

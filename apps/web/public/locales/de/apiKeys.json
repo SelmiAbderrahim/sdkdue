@@ -1,0 +1,196 @@
+{
+	"title": "API-Schlüssel",
+	"loadError": "API-Schlüssel konnten nicht geladen werden. Versuchen Sie es erneut, um die Liste wiederherzustellen.",
+	"description": "Erstellen und verwalten Sie API-Schlüssel für die SDKDue-REST-API.",
+	"create": {
+		"button": "API-Schlüssel erstellen",
+		"title": "API-Schlüssel erstellen",
+		"description": "Geben Sie Ihrem Schlüssel einen Namen. Das Geheimnis wird nur einmal angezeigt — bewahren Sie es sicher auf.",
+		"nameLabel": "Name",
+		"namePlaceholder": "Beispiel: CI-Pipeline",
+		"submit": "Schlüssel erstellen",
+		"creating": "Wird erstellt…",
+		"cancel": "Abbrechen",
+		"secretLabel": "Ihr API-Schlüssel",
+		"secretHint": "Kopieren Sie ihn jetzt. Sie können ihn nicht erneut anzeigen.",
+		"copy": "Kopieren",
+		"copied": "Kopiert",
+		"done": "Fertig",
+		"error": "API-Schlüssel konnte nicht erstellt werden",
+		"privilegeFull": "Dieser Schlüssel erhält über die API vollen Zugriff (Lesen und Schreiben) auf Ihr Konto. Behandeln Sie ihn wie ein Passwort.",
+		"reveal": "Schlüssel anzeigen",
+		"hide": "Schlüssel verbergen",
+		"closeConfirm": "Sie haben diesen Schlüssel nicht kopiert. Beim Schließen wird er endgültig vergessen. Trotzdem schließen?",
+		"closeTitle": "Schließen, ohne den Schlüssel zu kopieren?",
+		"privilegeRead": "Dieser Schlüssel ist schreibgeschützt: Er kann Ihre Kontodaten über die API lesen, aber nichts ändern.",
+		"copyFailed": "Kopieren nicht möglich. Markieren Sie den Schlüssel und kopieren Sie ihn selbst"
+	},
+	"list": {
+		"name": "Name",
+		"prefix": "Schlüssel",
+		"created": "Erstellt",
+		"lastUsed": "Zuletzt verwendet",
+		"never": "Nie",
+		"actions": "Aktionen",
+		"empty": "Noch keine API-Schlüssel."
+	},
+	"revoke": {
+		"button": "Widerrufen",
+		"title": "API-Schlüssel widerrufen",
+		"description": "Das Widerrufen von „{{name}}“ unterbricht sofort jede Integration, die ihn verwendet. Dies kann nicht rückgängig gemacht werden.",
+		"confirmLabel": "Geben Sie REVOKE ein, um zu bestätigen",
+		"confirmWord": "REVOKE",
+		"submit": "Schlüssel widerrufen",
+		"revoking": "Wird widerrufen…",
+		"cancel": "Abbrechen",
+		"success": "API-Schlüssel widerrufen",
+		"error": "API-Schlüssel konnte nicht widerrufen werden"
+	},
+	"permissions": {
+		"scope": "Berechtigungen",
+		"read": "Nur lesen",
+		"full": "Vollzugriff (Lesen und Schreiben)",
+		"expiry": "Ablaufdatum (UTC)",
+		"expiryHint": "Leer lassen für unbegrenzte Gültigkeit. Der Schlüssel läuft an diesem Datum um 23:59:59 UTC ab.",
+		"expiryInvalid": "Wählen Sie ein Datum nach dem heutigen Tag (UTC).",
+		"expires": "Läuft am {{date}} ab",
+		"noExpiry": "Kein Ablaufdatum",
+		"expiryLocal": "In Ihrer Zeitzone funktioniert der Schlüssel bis {{local}} ({{zone}}), das ist {{utc}} UTC."
+	},
+	"revoked": "Widerrufen",
+	"revokedOn": "Widerrufen am {{date}}",
+	"expired": "Abgelaufen",
+	"remove": "Aus Liste entfernen",
+	"removeError": "Dieser widerrufene Schlüssel konnte nicht entfernt werden. Versuchen Sie es erneut.",
+	"docsLink": "API-Dokumentation",
+	"docs": {
+		"title": "API-Dokumentation",
+		"description": "Senden Sie die Ziel-API jedes Releases aus Ihrer Build-Pipeline und lesen Sie Ihr Portfolio über HTTPS.",
+		"keysLink": "API-Schlüssel verwalten",
+		"base": {
+			"heading": "Basis-URL und Authentifizierung",
+			"baseUrl": "Basis-URL",
+			"authLabel": "Authorization-Header",
+			"auth": "Senden Sie bei jeder Anfrage einen API-Schlüssel. Schlüssel werden auf der Seite „API-Schlüssel“ erstellt und einmal angezeigt.",
+			"scopes": "Ein schreibgeschützter Schlüssel kann jede GET-Route aufrufen. Zum Erfassen einer Ziel-API braucht es einen Schlüssel mit Vollzugriff.",
+			"envelope": "Jede Antwort ist JSON. Eine erfolgreiche Antwort enthält ihr Ergebnis unter data.",
+			"language": "Fehlermeldungen folgen dem Accept-Language-Header: Englisch, Arabisch, Französisch, Deutsch oder Spanisch.",
+			"rateLimit": "Jeder Schlüssel hat ein Anfragelimit pro Minute. Darüber hinaus antwortet die API mit 429 und einem Retry-After-Header."
+		},
+		"ci": {
+			"heading": "Ein Release aus Ihrer Build-Pipeline senden",
+			"body": "Fügen Sie diesen Schritt nach dem Job ein, der das Bundle zu Google Play hochlädt. Er erfasst die Ziel-API und den Versionscode, die das Produktions-Bundle angibt, sodass Status und Erinnerungen dem Release folgen.",
+			"snippetLabel": "Schritt der Build-Pipeline (curl)",
+			"variables": {
+				"SDKDUE_API_KEY": "Ein API-Schlüssel mit Vollzugriff, als Secret Ihres Build-Systems gespeichert.",
+				"PACKAGE_NAME": "Der Paketname der App, wie bei Google Play.",
+				"TARGET_SDK": "Das Ziel-API-Level des veröffentlichten Bundles.",
+				"VERSION_CODE": "Der Versionscode dieses Bundles."
+			},
+			"formFactor": "Ersetzen Sie {{value}} durch den Formfaktor des Bundles. Zulässige Werte:",
+			"result": "Ein neuer Paketname legt den Eintrag an, innerhalb des Eintragslimits des Kontos. Die Antwort ist 201, wenn der Eintrag angelegt wurde, sonst 200."
+		},
+		"routesHeading": "Routen",
+		"routes": {
+			"ping": "Prüft, ob der Schlüssel funktioniert.",
+			"listings": "Listet Ihre aktiven Einträge mit ihren Ziel-APIs und Status. Filter lassen sich kombinieren.",
+			"listing": "Gibt einen Eintrag zurück, gefunden über seinen Paketnamen.",
+			"target": "Erfasst, was das letzte Produktions-Bundle eines Formfaktors angibt. Weggelassene Felder behalten ihren gespeicherten Wert. Ein neuer Paketname legt den Eintrag an.",
+			"policyRules": "Listet die geltenden Ziel-API-Regeln von Google Play und einen etwaigen vorläufigen nächsten Zyklus, jeweils mit Quelle und Version.",
+			"register": "Gibt das Ausnahmeregister zurück: jeden Formfaktor, der nicht konform ist, mit dem Regelsatz, nach dem er bewertet wurde."
+		},
+		"access": {
+			"read": "Jeder Schlüssel, schreibgeschützt oder mit Vollzugriff.",
+			"full": "Braucht einen Schlüssel mit Vollzugriff."
+		},
+		"paramsCaption": "Parameter von {{path}}",
+		"param": "Parametername",
+		"in": "Übergabe",
+		"meaning": "Bedeutung",
+		"field": "Feld",
+		"response": "Antwort",
+		"location": {
+			"query": "Query-String",
+			"path": "Pfad",
+			"body": "JSON-Body"
+		},
+		"params": {
+			"status": "Nur Einträge mit diesem Status.",
+			"formFactor": "Nur dieser Formfaktor.",
+			"client": "Nur dieser Kunde.",
+			"developerAccountId": "Nur dieses Entwicklerkonto.",
+			"limit": "Wie viele Einträge zurückgegeben werden, von 1 bis 100. Standard ist 50.",
+			"offset": "Wie viele Einträge übersprungen werden. Standard ist 0.",
+			"packageName": "Der Paketname des Eintrags.",
+			"formFactorPath": "Der Formfaktor des Bundles.",
+			"targetSdk": "Das Ziel-API-Level, das das Bundle angibt.",
+			"versionCode": "Der Versionscode des Bundles.",
+			"versionName": "Der Versionsname des Bundles.",
+			"bundleDate": "Der Tag, an dem das Bundle in Produktion ging, als YYYY-MM-DD. Ein Tag, der noch nirgends begonnen hat (nach dem heutigen Datum in UTC+14), wird abgelehnt.",
+			"title": "Der Name des Eintrags. Wird nur verwendet, wenn der Eintrag noch nicht existiert."
+		},
+		"fields": {
+			"heading": "Felder eines Eintrags",
+			"body": "Jede Route, die einen Eintrag zurückgibt, schreibt ihn mit diesen Feldern. Daten sind Kalendertage im Format YYYY-MM-DD.",
+			"listing": "Eintrag",
+			"target": "Jedes Element von targets",
+			"values": "Mögliche Werte",
+			"listingFields": {
+				"packageName": "Der Paketname der App.",
+				"title": "Der Name des Eintrags.",
+				"client": "Der Kunde oder null.",
+				"owner": "Die verantwortliche Person oder null.",
+				"developerAccount": "Das Entwicklerkonto oder null.",
+				"archived": "Ob der Eintrag archiviert ist.",
+				"status": "Der Status des Eintrags: sein schlechtestes Ziel, wobei ein Ziel, das bis zur Bestätigung einer Angabe als überfällig zählt, als überfällig gilt.",
+				"targets": "Ein Element pro Formfaktor.",
+				"needsConfirmation": "Wie viele Ziele unbestätigt sind und eine Bestätigung brauchen."
+			},
+			"targetFields": {
+				"formFactor": "Der Formfaktor.",
+				"targetSdk": "Das Ziel-API-Level des letzten Produktions-Bundles oder null, wenn unbekannt.",
+				"versionCode": "Der Versionscode des Bundles oder null.",
+				"versionName": "Der Versionsname des Bundles oder null.",
+				"bundleDate": "Der Tag, an dem das Bundle in Produktion ging, oder null.",
+				"source": "Woher die Werte stammen.",
+				"updatedAt": "Wann die Werte zuletzt erfasst wurden.",
+				"status": "Der Status dieses Formfaktors.",
+				"reason": "Warum er diesen Status hat.",
+				"requiredSdk": "Die Stufe, auf die neue Apps und Updates abzielen müssen, oder null.",
+				"existingMinSdk": "Die Stufe, auf die bestehende Apps abzielen müssen, um für neue Nutzer sichtbar zu bleiben, oder null.",
+				"governingDate": "Das maßgebliche Datum des Status oder null.",
+				"days": "Tage bis zum maßgeblichen Datum; negativ, sobald es verstrichen ist.",
+				"rule": "Zyklus und Version der verwendeten Regel oder null.",
+				"countsAs": "Bei einem unbestätigten Ziel: der Status, als der es zählt, bis seine Angabe bestätigt ist; sonst null."
+			}
+		},
+		"errors": {
+			"heading": "Fehler",
+			"body": "Ein Fehler antwortet mit einem HTTP-Status und einem JSON-Body in dieser Form; details ist nur bei Validierungsfehlern vorhanden und nennt jedes abgelehnte Feld.",
+			"shapeLabel": "Fehlerantwort",
+			"status": "Status",
+			"code": "Fehlercode",
+			"meaning": "Bedeutung",
+			"codes": {
+				"unauthorized": "Es wurde kein Schlüssel gesendet, oder der Schlüssel ist ungültig, abgelaufen oder widerrufen.",
+				"forbidden": "Der Schlüssel erlaubt diese Route nicht.",
+				"not_found": "Kein Eintrag hat diesen Paketnamen, oder die Adresse gibt es nicht.",
+				"limit_reached": "Das Eintragslimit des Kontos ist erreicht.",
+				"validation_error": "Ein Parameter oder der Body ist ungültig.",
+				"rate_limited": "Zu viele Anfragen. Warten Sie die in Retry-After genannte Zeit ab.",
+				"internal": "SDKDue konnte die Anfrage nicht verarbeiten. Die Meldung enthält eine Referenz für den Support.",
+				"service_unavailable": "SDKDue ist kurz nicht verfügbar. Versuchen Sie es gleich erneut."
+			},
+			"sample": {
+				"message": "Ungültige Anfrage",
+				"field": "Geben Sie ein API-Level von {{min}} bis {{max}} ein."
+			}
+		},
+		"toc": {
+			"heading": "Auf dieser Seite",
+			"jump": "Zu einem Abschnitt springen",
+			"anchor": "Link zu diesem Abschnitt: {{section}}"
+		},
+		"requiredBadge": "Pflichtfeld"
+	}
+}

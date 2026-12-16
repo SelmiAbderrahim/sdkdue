@@ -1,0 +1,74 @@
+{
+	"title": "Canaux",
+	"description": "Où SDKDue envoie vos notifications.",
+	"add": "Ajouter un canal",
+	"empty": "Aucun autre canal pour l’instant.",
+	"loadError": "Les canaux n'ont pas pu être chargés. Réessayez pour rétablir la liste.",
+	"types": {
+		"email": "E-mail",
+		"slack": "Slack",
+		"discord": "Discord",
+		"telegram": "Telegram",
+		"webhook": "Webhook"
+	},
+	"off": "Désactivé",
+	"enabled": "Activé",
+	"enabledFor": "Activer {{name}}",
+	"accountAddress": "Envoie à l'adresse e-mail de votre compte.",
+	"confirmed": "Confirmé",
+	"pending": "En attente de confirmation",
+	"test": {
+		"button": "Envoyer un test",
+		"sent": "Message de test envoyé",
+		"logged": "L'envoi d'e-mails n'est pas disponible pour le moment : le message de test n'a pas été remis. Réessayez plus tard",
+		"failed": {
+			"blocked": "Le test n'a pas été envoyé : la destination n'est pas autorisée.",
+			"rejected": "La destination a rejeté le test (statut {{status}}).",
+			"unreachable": "La destination est injoignable.",
+			"config": "Le test n'a pas été envoyé : vérifiez les paramètres de ce canal."
+		}
+	},
+	"toast": {
+		"created": "Canal ajouté",
+		"updated": "Canal enregistré",
+		"removed": "Canal supprimé",
+		"saveError": "Impossible d'enregistrer le canal. Réessayez",
+		"testError": "Impossible d'envoyer le test. Réessayez.",
+		"removeError": "Impossible de supprimer le canal. Réessayez."
+	},
+	"remove": {
+		"title": "Supprimer le canal ?",
+		"description": "SDKDue cessera d'envoyer vers {{name}}.",
+		"action": "Supprimer"
+	},
+	"form": {
+		"addTitle": "Ajouter un canal",
+		"editTitle": "Modifier le canal",
+		"description": "Les destinations sont stockées chiffrées et ne sont plus affichées.",
+		"type": "Type",
+		"name": "Nom",
+		"recipients": "Destinataires supplémentaires",
+		"recipientsHelp": "Une adresse par ligne. Laissez vide pour envoyer à l'adresse de votre compte. Chaque nouvelle adresse reçoit une demande de confirmation.",
+		"tooMany_one": "Ne saisissez pas plus de {{count}} adresse.",
+		"tooMany_many": "Ne saisissez pas plus de {{count}} adresses.",
+		"tooMany_other": "Ne saisissez pas plus de {{count}} adresses.",
+		"webhookUrl": "URL du webhook",
+		"botToken": "Jeton du bot",
+		"chatId": "ID de la discussion",
+		"url": "URL",
+		"keepHint": "Laissez un champ vide pour conserver la valeur enregistrée.",
+		"save": "Enregistrer",
+		"add": "Ajouter un canal"
+	},
+	"secret": {
+		"title": "Secret de signature",
+		"description": "Copiez-le maintenant. Vous ne pourrez plus le revoir.",
+		"label": "Secret de signature",
+		"done": "Terminé"
+	},
+	"builtIn": {
+		"title": "L’e-mail de votre compte",
+		"active": "Actif",
+		"note": "Chaque rappel est envoyé à cette adresse. Elle est intégrée : rien à configurer ni à supprimer."
+	}
+}

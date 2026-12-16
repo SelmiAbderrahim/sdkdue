@@ -1,0 +1,48 @@
+{
+  "name": "@sdkdue/db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-or-later",
+  "exports": {
+    ".": "./src/index.ts",
+    "./schema": "./src/schema/index.ts",
+    "./timezone": "./src/schema/timezone.ts",
+    "./api-key-expiry": "./src/schema/api-key-expiry.ts",
+    "./percent-format": "./src/schema/percent-format.ts",
+    "./public-paths": "./src/schema/public-paths.ts",
+    "./guide-ids": "./src/schema/guide-ids.ts",
+    "./validation-channel": "./src/schema/validation-channel.ts",
+    "./deadline-status": "./src/schema/deadline-status.ts",
+    "./api-examples": "./src/schema/api-examples.ts",
+    "./listing-constants": "./src/schema/listing-constants.ts",
+    "./validation-listing": "./src/schema/validation-listing.ts",
+    "./validation-policy": "./src/schema/validation-policy.ts",
+    "./env-int": "./src/env-int.ts"
+  },
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "generate": "drizzle-kit generate",
+    "migrate": "drizzle-kit migrate",
+    "push": "drizzle-kit push",
+    "studio": "drizzle-kit studio",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "drizzle-orm": "0.45.4",
+    "nanoid": "^5.0.9",
+    "postgres": "^3.4.5",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@testcontainers/postgresql": "^12.0.1",
+    "@types/node": "^22.9.0",
+    "@vitest/coverage-v8": "4.1.12",
+    "drizzle-kit": "0.31.11",
+    "typescript": "^5.6.3",
+    "vitest": "4.1.12"
+  }
+}

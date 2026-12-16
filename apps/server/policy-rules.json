@@ -1,0 +1,62 @@
+[
+	{
+		"cycle": "2026",
+		"formFactor": "phone_tablet",
+		"state": "published",
+		"newUpdateMinApi": 36,
+		"existingMinApi": 35,
+		"effectiveDate": "2026-08-31",
+		"extensionUntil": "2026-11-01",
+		"sourceUrl": "https://support.google.com/googleplay/android-developer/answer/11926878",
+		"checkedAt": "2026-12-12",
+		"note": null
+	},
+	{
+		"cycle": "2026",
+		"formFactor": "wear_os",
+		"state": "published",
+		"newUpdateMinApi": 35,
+		"existingMinApi": 34,
+		"effectiveDate": "2026-08-31",
+		"extensionUntil": "2026-11-01",
+		"sourceUrl": "https://support.google.com/googleplay/android-developer/answer/11926878",
+		"checkedAt": "2026-12-12",
+		"note": null
+	},
+	{
+		"cycle": "2026",
+		"formFactor": "android_tv",
+		"state": "published",
+		"newUpdateMinApi": 34,
+		"existingMinApi": 34,
+		"effectiveDate": "2026-08-31",
+		"extensionUntil": "2026-11-01",
+		"sourceUrl": "https://support.google.com/googleplay/android-developer/answer/11926878",
+		"checkedAt": "2026-12-12",
+		"note": "Google's pages disagree on existing Android TV apps: the developer guide and the opening of the Play Console Help article restrict apps that target API 33 or lower, while later sections of that article accept API 33. The stricter reading, API 34, is used here. The article's Android TV table also dates API 34 for new apps and updates from 2025-08-31."
+	},
+	{
+		"cycle": "2026",
+		"formFactor": "automotive",
+		"state": "published",
+		"newUpdateMinApi": 35,
+		"existingMinApi": 32,
+		"effectiveDate": "2026-08-31",
+		"extensionUntil": "2026-11-01",
+		"sourceUrl": "https://support.google.com/googleplay/android-developer/answer/11926878",
+		"checkedAt": "2026-12-12",
+		"note": null
+	},
+	{
+		"cycle": "2026",
+		"formFactor": "xr",
+		"state": "published",
+		"newUpdateMinApi": 34,
+		"existingMinApi": 34,
+		"effectiveDate": "2026-08-31",
+		"extensionUntil": "2026-11-01",
+		"sourceUrl": "https://support.google.com/googleplay/android-developer/answer/11926878",
+		"checkedAt": "2026-12-12",
+		"note": null
+	}
+]

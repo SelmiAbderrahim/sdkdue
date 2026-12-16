@@ -1,0 +1,39 @@
+# syntax=docker/dockerfile:1
+# Build context = repo root. Runs the server with tsx (no separate compile step).
+FROM node:22-slim AS base
+ENV PNPM_HOME=/pnpm
+ENV PATH=$PNPM_HOME:$PATH
+RUN corepack enable && apt-get update \
+	&& apt-get install -y --no-install-recommends ca-certificates \
+	&& rm -rf /var/lib/apt/lists/*
+WORKDIR /app
+
+# --- Install workspace deps (cached on lockfile) ---
+FROM base AS deps
+COPY pnpm-workspace.yaml package.json pnpm-lock.yaml ./
+COPY patches ./patches
+COPY packages/db/package.json packages/db/package.json
+COPY apps/server/package.json apps/server/package.json
+COPY apps/web/package.json apps/web/package.json
+# Pin the package manager and keep the pnpm store in a BuildKit cache shared
+# with Dockerfile.web, so a lockfile change downloads only what changed.
+RUN --mount=type=cache,id=sdkdue-pnpm-store,target=/pnpm/store \
+	corepack prepare pnpm@9.15.9 --activate \
+	&& pnpm install --store-dir /pnpm/store --frozen-lockfile --prefer-offline
+
+# --- Runtime ---
+FROM base AS runtime
+ENV NODE_ENV=production
+# dns.lookup shares this pool (default 4). A few slow names would otherwise stall
+# every outbound send; the server must read it before its first threadpool use.
+ENV UV_THREADPOOL_SIZE=32
+# Keep the pinned package manager available on internal/offline networks too.
+# Installing dependencies in the deps stage otherwise leaves Corepack's cache
+# behind and the runtime tries to download pnpm before it can start.
+COPY --from=deps /root/.cache/node/corepack /root/.cache/node/corepack
+COPY --from=deps /app/node_modules ./node_modules
+COPY --from=deps /app/packages/db/node_modules ./packages/db/node_modules
+COPY --from=deps /app/apps/server/node_modules ./apps/server/node_modules
+COPY . .
+EXPOSE 4000
+ENTRYPOINT ["docker/entrypoint.server.sh"]

@@ -1,0 +1,197 @@
+{
+	"formFactor": {
+		"phone_tablet": "Teléfonos y tabletas",
+		"wear_os": "Wear OS",
+		"android_tv": "Android TV",
+		"automotive": "Android Automotive OS",
+		"xr": "Android XR"
+	},
+	"breadcrumb": {
+		"label": "Ruta de navegación",
+		"home": "Inicio",
+		"requirements": "Requisitos"
+	},
+	"checkedOn": "Reglas contrastadas con las páginas de Google el {{date}}.",
+	"sources": {
+		"title": "Fuentes",
+		"lede": "Las páginas de Google de las que salen estas reglas. Cuando cambian, la tabla de esta página cambia con ellas.",
+		"newTab": "(se abre en una pestaña nueva)"
+	},
+	"table": {
+		"label": "Requisito de nivel de API objetivo por tipo de dispositivo",
+		"formFactor": "Tipo de dispositivo",
+		"newUpdates": "Apps nuevas y actualizaciones deben apuntar a",
+		"existing": "Apps existentes visibles para usuarios nuevos desde",
+		"effective": "En vigor",
+		"extension": "Plazo de prórroga",
+		"state": "Estado",
+		"level": "API {{level}}",
+		"levelOrHigher": "API {{level}} o superior",
+		"since": "Desde el {{date}}",
+		"from": "A partir del {{date}}",
+		"extensionEnded": "Terminó el {{date}}",
+		"extensionUntil": "Hasta el {{date}}",
+		"notPublished": "No publicado",
+		"states": {
+			"inForce": "En vigor",
+			"upcoming": "Publicada, aún no en vigor",
+			"verifying": "En verificación"
+		},
+		"next": "Después: API {{level}} a partir del {{date}}",
+		"empty": "Las reglas se están contrastando con las páginas de Google. Aquí no se muestra ningún nivel ni fecha hasta que termine esa verificación."
+	},
+	"hub": {
+		"meta": {
+			"title": "Requisito de nivel de API objetivo de Google Play | SDKDue",
+			"description": "El requisito de nivel de API objetivo de Google Play por dispositivo: niveles en vigor, fechas, a quién se aplica, exenciones y prórrogas de la API objetivo."
+		},
+		"eyebrow": "Requisitos",
+		"h1": "Requisitos de nivel de API objetivo de Google Play, por tipo de dispositivo",
+		"lede": "Google Play exige que las apps apunten a un nivel de API de Android reciente, y ese nivel depende del tipo de dispositivo. Esta página muestra la regla de cada uno, tomada de las páginas de Google.",
+		"table": {
+			"title": "La regla de cada tipo de dispositivo",
+			"lede": "Un nivel para apps nuevas y actualizaciones, otro para apps existentes que no se actualizan. Abre un tipo de dispositivo para ver qué significa su regla ahora."
+		},
+		"how": {
+			"title": "Cómo funciona la regla"
+		},
+		"who": {
+			"title": "A quién se aplica la regla",
+			"body1": "Las apps nuevas y las actualizaciones de apps existentes deben apuntar como mínimo al nivel fijado para apps nuevas y actualizaciones. Play Console no acepta una versión por debajo.",
+			"body2": "Las apps existentes que no se actualizan deben apuntar como mínimo al nivel fijado para apps existentes. Una app por debajo sigue en Google Play, pero los usuarios nuevos cuyos dispositivos usan una versión de Android más reciente que su objetivo ya no pueden encontrarla ni instalarla. Quienes ya la instalaron la conservan."
+		},
+		"exemptions": {
+			"title": "Exenciones",
+			"body": "Las apps privadas de forma permanente, limitadas a los usuarios de una sola organización y distribuidas solo internamente, están exentas. Toda app ofrecida públicamente en Google Play está sujeta a la regla."
+		},
+		"extensions": {
+			"title": "Prórrogas",
+			"body1": "Mientras el plazo de prórroga de la tabla siga abierto, quien necesite más tiempo puede solicitar una prórroga en Play Console, desde el aviso de política que se muestra para la app. La prórroga termina, como muy tarde, con ese plazo; una vez terminado, ya no se puede solicitar ninguna prórroga y la app queda sujeta a la misma regla que las demás.",
+			"body2": "Ninguna API de Google expone el aviso de política ni si se concedió una prórroga, así que SDKDue te pide que introduzcas la prórroga de cada ficha y la confirmes."
+		},
+		"cycle": {
+			"title": "El ciclo anual",
+			"body1": "Google sube los niveles una vez al año. Según Google, las apps nuevas y las actualizaciones deben apuntar a un nivel que no se quede más de un año por detrás de la última versión principal de Android, y las apps existentes no más de dos años.",
+			"body2": "Los niveles y fechas del próximo ciclo aparecen aquí solo cuando Google los publica. SDKDue nunca los adivina."
+		},
+		"disagree": {
+			"title": "Cuando las páginas de Google no coinciden",
+			"body": "Google expone la regla en más de una página. Cuando esas páginas no coinciden, la regla lleva una nota que lo indica, y SDKDue usa la lectura más estricta."
+		},
+		"faqTitle": "Preguntas sobre el requisito de nivel de API objetivo"
+	},
+	"faq": {
+		"what": {
+			"q": "¿Qué es el requisito de nivel de API objetivo de Google Play?",
+			"a": "Es la regla de Google Play según la cual las apps deben apuntar a un nivel de API de Android reciente. Las apps nuevas y las actualizaciones deben cumplir un nivel y las apps existentes otro, y los niveles son distintos para teléfonos y tabletas, Wear OS, Android TV, Android Automotive OS y Android XR."
+		},
+		"missed": {
+			"q": "¿Qué le pasa a una app que apunta a un nivel inferior?",
+			"a": "Play Console no acepta apps nuevas ni actualizaciones por debajo del nivel exigido. Una app existente por debajo de su nivel se oculta a los usuarios nuevos cuyos dispositivos usan una versión de Android más reciente que su objetivo; quienes ya la instalaron la conservan."
+		},
+		"extension": {
+			"q": "¿Puedo obtener una prórroga de la API objetivo?",
+			"a": "Mientras el plazo de prórroga de una regla siga abierto, Google permite solicitar una prórroga en Play Console, desde el aviso de política que se muestra para la app. Solo se aplica a esa app y termina con el plazo de prórroga indicado para su tipo de dispositivo; una vez terminado ese plazo, ya no se puede solicitar ninguna prórroga."
+		},
+		"nextCycle": {
+			"q": "¿Cuándo se conocen los niveles del año que viene?",
+			"a": "Google los publica durante el ciclo anual. SDKDue muestra un nivel o una fecha nuevos solo cuando Google los ha publicado, e indica cuándo se revisaron las reglas por última vez."
+		},
+		"decides": {
+			"q": "¿Decide SDKDue si mi app cumple la regla?",
+			"a": "No. SDKDue compara el nivel de API objetivo de cada ficha que introduces con la regla publicada y te avisa antes de la fecha. Lo que se acepta y se muestra lo decide Google Play."
+		}
+	},
+	"cta": {
+		"title": "Comprueba tus apps frente a la regla",
+		"body": "Introduce tus apps con su tipo de dispositivo y su nivel de API objetivo y ve el estado de cada una al momento, sin cuenta. Controla toda una cartera con una cuenta gratuita.",
+		"check": "Comprobar los plazos",
+		"signup": "Crear una cuenta gratuita"
+	},
+	"pages": {
+		"phone_tablet": {
+			"meta": {
+				"title": "Requisito de SDK objetivo: teléfonos y tabletas | SDKDue",
+				"description": "El nivel de API objetivo que Google Play exige a las apps para teléfonos y tabletas: apps nuevas, actualizaciones, apps existentes, fechas y fuentes."
+			},
+			"h1": "Requisito de nivel de API objetivo para teléfonos y tabletas",
+			"lede": "La regla que Google Play aplica a las apps para teléfonos y tabletas, tomada de las páginas de Google, y lo que significa ahora para tus fichas."
+		},
+		"wear_os": {
+			"meta": {
+				"title": "Requisito de SDK objetivo de Wear OS | SDKDue",
+				"description": "El nivel de API objetivo que deben cumplir las apps de Wear OS en Google Play: apps nuevas y actualizaciones, apps existentes, fechas y plazo de prórroga."
+			},
+			"h1": "Requisito de nivel de API objetivo para Wear OS",
+			"lede": "La regla que Google Play aplica a las apps de Wear OS, tomada de las páginas de Google, y lo que significa ahora para tus fichas de reloj."
+		},
+		"android_tv": {
+			"meta": {
+				"title": "Requisito de SDK objetivo de Android TV | SDKDue",
+				"description": "Lo que Google Play exige a las apps de Android TV: el nivel de API objetivo de apps nuevas y actualizaciones, el de apps existentes, las fechas y las fuentes."
+			},
+			"h1": "Requisito de nivel de API objetivo para Android TV",
+			"lede": "La regla que Google Play aplica a las apps de Android TV, tomada de las páginas de Google, y lo que significa ahora para tus fichas de TV."
+		},
+		"automotive": {
+			"meta": {
+				"title": "Requisito de SDK objetivo: Android Automotive OS | SDKDue",
+				"description": "El nivel de API objetivo que Google Play exige a las apps de Android Automotive OS: apps nuevas, actualizaciones, apps existentes, fechas y fuentes de Google."
+			},
+			"h1": "Requisito de nivel de API objetivo para Android Automotive OS",
+			"lede": "La regla que Google Play aplica a las apps de Android Automotive OS, tomada de las páginas de Google, y lo que significa ahora para tus fichas de coche."
+		},
+		"xr": {
+			"meta": {
+				"title": "Requisito de SDK objetivo de Android XR | SDKDue",
+				"description": "El nivel de API objetivo de Google Play para apps de Android XR: a qué deben apuntar las apps nuevas y actualizaciones, qué mantiene visibles las existentes."
+			},
+			"h1": "Requisito de nivel de API objetivo para Android XR",
+			"lede": "La regla que Google Play aplica a las apps de Android XR, tomada de las páginas de Google, y lo que significa ahora para tus fichas de XR."
+		}
+	},
+	"page": {
+		"factsTitle": "La regla ahora",
+		"facts": {
+			"newUpdates": "Apps nuevas y actualizaciones deben apuntar a",
+			"existing": "Apps existentes visibles para usuarios nuevos desde",
+			"inForceSince": "En vigor desde el",
+			"takesEffect": "Entra en vigor el",
+			"extension": "Plazo de prórroga",
+			"state": "Estado",
+			"checked": "Reglas revisadas el",
+			"source": "Fuente"
+		},
+		"meaningTitle": "Qué significa ahora",
+		"meaning": {
+			"hidden": "Las fichas que apuntan a un nivel de API inferior a {{level}} ya están ocultas para los usuarios nuevos cuyos dispositivos usan una versión de Android más reciente que el objetivo de la app. Quienes ya las instalaron las conservan.",
+			"rejected": "Play Console rechaza apps nuevas y actualizaciones que apuntan a un nivel de API inferior a {{level}}.",
+			"willHide": "A partir del {{date}}, las fichas que apunten a un nivel de API inferior a {{level}} se ocultarán a los usuarios nuevos cuyos dispositivos usen una versión de Android más reciente que el objetivo de la app.",
+			"willReject": "A partir del {{date}}, Play Console rechazará apps nuevas y actualizaciones que apunten a un nivel de API inferior a {{level}}.",
+			"extensionEnded": "El plazo de prórroga terminó el {{date}}, así que las apps que tenían prórroga también están sujetas a esta regla.",
+			"extensionOpen": "Las apps con una prórroga concedida en Play Console pueden seguir publicando actualizaciones por debajo de este nivel hasta el {{date}}."
+		},
+		"next": {
+			"title": "Próxima regla publicada",
+			"body": "A partir del {{date}}, las apps nuevas y las actualizaciones deberán apuntar a la API {{level}}, y las apps existentes necesitarán la API {{existingLevel}} o superior para seguir visibles para usuarios nuevos."
+		},
+		"provisional": {
+			"title": "Aviso: se espera una regla posterior",
+			"body": "Google ha anunciado un requisito posterior para este tipo de dispositivo, pero no lo ha publicado por completo. SDKDue muestra su nivel y su fecha solo cuando Google los publica.",
+			"level": "Nivel registrado como provisional: API {{level}} para apps nuevas y actualizaciones.",
+			"date": "Fecha registrada como provisional: {{date}}."
+		},
+		"noteLabel": "Nota registrada con la regla (en inglés)",
+		"exemptions": {
+			"title": "Exenciones y prórrogas",
+			"body": "Las apps privadas de forma permanente, limitadas a los usuarios de una sola organización y distribuidas solo internamente, están exentas. La prórroga se solicita en Play Console desde el aviso de política; ninguna API de Google la expone, así que SDKDue te pide que la introduzcas para cada ficha y la confirmes."
+		},
+		"hubLink": "Cómo funciona la regla para cada tipo de dispositivo",
+		"othersTitle": "Otros tipos de dispositivo",
+		"otherLabel": "Requisito de nivel de API objetivo",
+		"verifying": {
+			"title": "Reglas en verificación",
+			"body": "La regla de este tipo de dispositivo se está contrastando con las páginas de Google. No se muestra ningún nivel ni fecha hasta que termine. Mientras tanto, abajo tienes las páginas de Google."
+		}
+	}
+}

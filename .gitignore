@@ -1,0 +1,111 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.npm/
+
+# Build output
+dist/
+dist-ssr/
+build/
+*.tsbuildinfo
+.vite/
+.vite-temp/
+.tsr/
+
+# Environment files (only the root template belongs in Git)
+.env
+.env.*
+!/.env.example
+.envrc
+.direnv/
+
+# Local credentials and database backups; keep SQL migrations tracked
+/secrets/
+/.secrets/
+/credentials/
+/certs/
+/backups/
+/dumps/
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Logs and process state
+/.runtime/
+*.log
+*.log.*
+logs/
+*.pid
+*.pid.lock
+
+# Editor / OS
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.history/
+**/.vscode/*
+!**/.vscode/extensions.json
+
+# Generated test output (keep source tests, fixtures, and snapshots tracked)
+coverage/
+.nyc_output/
+test-results/
+test-reports/
+playwright-report/
+**/playwright/.cache/
+**/playwright/.auth/
+blob-report/
+.vitest/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Local caches and scratch output
+.cache/
+.turbo/
+.eslintcache
+.pnpm-debug.log*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+/tmp/
+/temp/
+
+# Drizzle metadata backups (keep journals and snapshots tracked)
+/packages/db/drizzle/meta/*.bak
+
+# Private notes and tools of the maintainer; never published
+/.claude/
+/.opencode/
+/prompts/
+/prompt-executor/
+/docs/internal/
+/CLAUDE.local.md
+
+# Worktrees and regenerable indexes
+/.worktrees/
+/worktrees/
+/graphify-out/
+/.code-review-graph/
+
+# Output of the checks
+/artifacts/
+
+# Database dumps and archives
+*.dump
+*.sql.gz
+*.tar
+*.tar.gz
+*.tgz
+/*.zip

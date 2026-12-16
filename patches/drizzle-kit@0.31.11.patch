@@ -1,0 +1,28 @@
+diff --git a/bin.cjs b/bin.cjs
+index c28f3e4732f0d911237dc1eb1bc466cefaa1b976..de0eacbb8640557269d03a02cf2d6cf794f2f4b0 100755
+--- a/bin.cjs
++++ b/bin.cjs
+@@ -17851,6 +17851,23 @@ WHERE
+                 };
+               }
+             }
++            // SDKDue patch: read the real column order and NULLS NOT DISTINCT of each unique constraint,
++            // so that push does not drop and add an unchanged constraint at every start.
++            const uniqueDetails = await db.query(
++              `SELECT con.conname AS name, idx.indnullsnotdistinct AS nulls_not_distinct,
++                  array_to_json(array(SELECT att.attname::text FROM unnest(con.conkey) WITH ORDINALITY AS k(num, pos)
++                    JOIN pg_catalog.pg_attribute att ON att.attrelid = con.conrelid AND att.attnum = k.num ORDER BY k.pos)) AS columns
++                FROM pg_catalog.pg_constraint con
++                JOIN pg_catalog.pg_class rel ON rel.oid = con.conrelid
++                JOIN pg_catalog.pg_namespace nsp ON nsp.oid = con.connamespace
++                JOIN pg_catalog.pg_index idx ON idx.indexrelid = con.conindid
++                WHERE nsp.nspname = '${tableSchema}' AND rel.relname = '${tableName}' AND con.contype = 'u';`
++            );
++            for (const detail of uniqueDetails) {
++              if (typeof uniqueConstrains[detail.name] === "undefined") continue;
++              uniqueConstrains[detail.name].columns = typeof detail.columns === "string" ? JSON.parse(detail.columns) : detail.columns;
++              uniqueConstrains[detail.name].nullsNotDistinct = detail.nulls_not_distinct === true;
++            }
+             checksCount += tableChecks.length;
+             if (progressCallback) {
+               progressCallback("checks", checksCount, "fetching");

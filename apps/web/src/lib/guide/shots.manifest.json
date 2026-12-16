@@ -1,0 +1,725 @@
+{
+  "version": 1,
+  "files": {
+    "ar/add-upgrade-evidence/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 23030,
+      "hash": "a7b6086f75646d76d7969ffb3f0282eab6d94832debc371cc04f91f9d01333e1"
+    },
+    "ar/add-upgrade-evidence/save.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 23856,
+      "hash": "dd3fd401600bfd5a0265889143019effc72dce7f813efa9f9b71639742a94bc3"
+    },
+    "ar/add-upgrade-evidence/tab.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 34996,
+      "hash": "0da693032c57c929846b19b8bf6bb3405f12a10539216c297aa3c6a974d4cd04"
+    },
+    "ar/add-your-first-listing/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 22594,
+      "hash": "8f0255e4bd6cf2525adb23169d8dea41ff1394139ca75f43e18f8f335aabcccc"
+    },
+    "ar/add-your-first-listing/open.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 34966,
+      "hash": "edcc580fdea1442f444cc192c86a28672fa012a223958364a50a9168a18e72f0"
+    },
+    "ar/add-your-first-listing/result.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 38190,
+      "hash": "4a0ef31884bca6c496d373e6677925726380c21ff31aa772dc764c845f21a93d"
+    },
+    "ar/export-the-exception-register/filter.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 37836,
+      "hash": "7d4d619d67551b6f59577d764544a2299d079af8eb6ee7993f8b8f4672d7afd9"
+    },
+    "ar/export-the-exception-register/format.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 24872,
+      "hash": "d438ee1870be2c274c256a341d3b1d25efd2df13800addea8736189525972da0"
+    },
+    "ar/export-the-exception-register/prepared-for.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 25340,
+      "hash": "c5d4b0ca3195fb283c421444167c61252a8e2486f6e339c3f49ff62c745577cf"
+    },
+    "ar/import-a-portfolio-from-csv/file.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 42786,
+      "hash": "b274eae8167502de0607a28fa7e2977b19651059e6e0822ae034b262d631f57c"
+    },
+    "ar/import-a-portfolio-from-csv/preview.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 42374,
+      "hash": "b14034a955029315536c76c0142d79d021841b2251e636f61bfea1e6113127d5"
+    },
+    "ar/import-a-portfolio-from-csv/result.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 22072,
+      "hash": "0a1781adffa9fa6475c868394cf8870f7968ae6cbf419fd9b7be480b07a1cfeb"
+    },
+    "ar/push-from-ci-with-an-api-key/create.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 20420,
+      "hash": "05ed2aee6bfd8c4f77ca5ea59010a8597ad56d720004b00177f383a471d66d4a"
+    },
+    "ar/push-from-ci-with-an-api-key/open.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 19006,
+      "hash": "e7bfec3eb85cff5581ad061b9231b5701b1ff26106358575eafd09e5dfe5bf38"
+    },
+    "ar/push-from-ci-with-an-api-key/pipeline.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 55558,
+      "hash": "b6c11aebda5b0c90ec15ce4dfdba2cb258cb5592adcf75104bf0427ae73b2257"
+    },
+    "ar/read-a-deadline-status/counts.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 37660,
+      "hash": "7147bc18c80d519a409bc675f2cdde7204e1a1471427b4ba53e6499a0defb5c8"
+    },
+    "ar/read-a-deadline-status/header.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 47068,
+      "hash": "460fbaf7c80bd63630b236d3805ebeb426f8029bebf56d2fe247911e8fd249e0"
+    },
+    "ar/read-a-deadline-status/targets.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 40972,
+      "hash": "64d0d3680125dd741627af443e9220036cd761739adbfba0bdf9385c1b6187ef"
+    },
+    "ar/record-an-extension/confirm.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 28510,
+      "hash": "d1845dee599fe1289aa46aa379723d92cd156cf579363a445bb896ae1febb7b9"
+    },
+    "ar/record-an-extension/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 28558,
+      "hash": "a5d6f7ceeb3e7f46743a342356f57c83e23fa8f88cfd8268b705525e858164c0"
+    },
+    "ar/record-an-extension/tab.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 34236,
+      "hash": "a64822700c1245e140f1e72ce2d29035ca94c936746372184e0f617aedfc7a7d"
+    },
+    "ar/set-reminder-stages-and-a-channel/add.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 23094,
+      "hash": "4ca11d10d9b8633ae885d0bf3f2e77f861ce5347125d84873f4017aeca8015c7"
+    },
+    "ar/set-reminder-stages-and-a-channel/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 16696,
+      "hash": "000afc2ec88eb7ace99526ad1bcb3572419a0cad09961e235fa9ced52f7c5229"
+    },
+    "ar/set-reminder-stages-and-a-channel/stages.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 35238,
+      "hash": "0f71defd037a82352c7a1013ae808006533f3d542dbeb5115010e3b5da7db369"
+    },
+    "de/add-upgrade-evidence/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 31594,
+      "hash": "c3b8d2abda94af67ad819831143de299fd0518372e431f6bb5172e94e3e20111"
+    },
+    "de/add-upgrade-evidence/save.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 32644,
+      "hash": "acaf02abcbd81fd8b233cc3ff4289f47673b47724db32dceb3268387610559b1"
+    },
+    "de/add-upgrade-evidence/tab.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 46850,
+      "hash": "aca69004a606ec77dc5ea7bf92aebe842ba93e40ffbcdbfc61d4111eb9a9b3d4"
+    },
+    "de/add-your-first-listing/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 30874,
+      "hash": "cf825e5ff344ea77a7971565c05bd146765d05eeb19f545fe6b0dc2abe38106c"
+    },
+    "de/add-your-first-listing/open.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 48352,
+      "hash": "c240aee2021e16fd873dd459d098d28111d89f44b6252d42ff1cfbfbd3410ddf"
+    },
+    "de/add-your-first-listing/result.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 47070,
+      "hash": "5ab0d2cf858d6c384bd3e96e598cac3fc8d180704a9c8f829acd9993d67865ef"
+    },
+    "de/export-the-exception-register/filter.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 48686,
+      "hash": "f2d673c0e15894ec4a267fe98d7902e85730f93ba671f5385ab774ebe91cbc72"
+    },
+    "de/export-the-exception-register/format.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 31824,
+      "hash": "21a6f79e3423b37eddf4b368cb17a3c0e687de138e68c42ed8eaef6763ed4aff"
+    },
+    "de/export-the-exception-register/prepared-for.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 31744,
+      "hash": "68c7a73873f205d70f6fd70168e7cfd142a2b8a2e7fdc7c23b8f0dab0bab0dc0"
+    },
+    "de/import-a-portfolio-from-csv/file.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 55444,
+      "hash": "91346f6fe26dbaa0b9ce25dd63777a4cda86d8f2832302f7711ace1d17e0004b"
+    },
+    "de/import-a-portfolio-from-csv/preview.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 51672,
+      "hash": "0169b0260175db9b53aa91ee4636c121a4fce75eb4a92994e1488424a4fd3a95"
+    },
+    "de/import-a-portfolio-from-csv/result.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 32712,
+      "hash": "47223be280c255551333ab4b9278dff38380e5cf3f0583b1317e995ae167d56b"
+    },
+    "de/push-from-ci-with-an-api-key/create.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 27314,
+      "hash": "e84513b3f8c4a8fb8fa074c76be4d0438bea91519d55041de4a40781d1a55ae4"
+    },
+    "de/push-from-ci-with-an-api-key/open.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 23862,
+      "hash": "abd4049f7bb78b911398a6acfe9e71dde700468a7f006139ee8fbb2014b4a99d"
+    },
+    "de/push-from-ci-with-an-api-key/pipeline.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 65736,
+      "hash": "47459520d77b51532da3e093512da571247f916d411f41b897b98e15f7c8aa0b"
+    },
+    "de/read-a-deadline-status/counts.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 48670,
+      "hash": "c1cb30052a2ba8ecb81c68683c59b04af1f657790240b66654ceae8038141e04"
+    },
+    "de/read-a-deadline-status/header.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 64300,
+      "hash": "296c61191c2aad1bcea667c1b5b8e53e055b84e36f93dd68b86df1b32ab87f70"
+    },
+    "de/read-a-deadline-status/targets.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 56250,
+      "hash": "25b6a1b3393b1649d180407e8048f5ea942aefe8e10dd888215373be823644dd"
+    },
+    "de/record-an-extension/confirm.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 35544,
+      "hash": "ba51ab8618e75e913619d8c86676b810bfd1bcae7d9252110179a1c35c2c1187"
+    },
+    "de/record-an-extension/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 39076,
+      "hash": "e4231ad8e0db21fe818ff7a5337dde65a76a99c0c39ed7f79e1af79cea2f3d7e"
+    },
+    "de/record-an-extension/tab.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 47592,
+      "hash": "0678ce38c956a43c7942e2d3204f13e107c01312880b58037e261660f777d2b9"
+    },
+    "de/set-reminder-stages-and-a-channel/add.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 30216,
+      "hash": "ad97cc3fd530c1239238989b26ae66672159abc78bb0a65907cad686a21589ef"
+    },
+    "de/set-reminder-stages-and-a-channel/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 22488,
+      "hash": "bdfbb25a7aaf3b79a76a0cb3076a9f093d608188d5f7a42716c092bafba9397d"
+    },
+    "de/set-reminder-stages-and-a-channel/stages.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 51462,
+      "hash": "aaca58829dd7716a6281cb4610f9371760b77bc3ae8cc8d129dda76b2b0cbe84"
+    },
+    "en/add-upgrade-evidence/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 26716,
+      "hash": "37576c80e9cc8d33b827e7a20856e945a44b2252e7dce4591ade17220a2fd02c"
+    },
+    "en/add-upgrade-evidence/save.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 27512,
+      "hash": "dc05769b1d862e75a8c36bf15838425671b2b129225ac8da0f4aef870a59eb20"
+    },
+    "en/add-upgrade-evidence/tab.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 40262,
+      "hash": "2fa9ed03450847cf96907b35f1227c79b304445056793dd143673b59ec156a74"
+    },
+    "en/add-your-first-listing/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 25788,
+      "hash": "69ada631bae1a5640967d64a50ac9805ecc933a0d07b5356d9ac94883da69d74"
+    },
+    "en/add-your-first-listing/open.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 42236,
+      "hash": "41ee37d9c0a3246f05b2d96adabbf51b78ff79a627ffca67f072c84e3d4d6850"
+    },
+    "en/add-your-first-listing/result.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 43518,
+      "hash": "3c77e6d74ccb6b3e786d7ef07462c43a2727354e9a773b977ab90ae2f154db2e"
+    },
+    "en/export-the-exception-register/filter.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 44572,
+      "hash": "d5ec2356dda44784bf97484377862280f2ddf6efc0be8d19d66d123d8fbf6bc4"
+    },
+    "en/export-the-exception-register/format.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 30598,
+      "hash": "10ddc1854f736bbb53dbb1cf1c6ec715d580e2ae89d6db380a4c4c382897db52"
+    },
+    "en/export-the-exception-register/prepared-for.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 30848,
+      "hash": "958023cb2ff79545510cb164146a02a75598316b5caae665d02d61c574a3f8d4"
+    },
+    "en/import-a-portfolio-from-csv/file.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 47910,
+      "hash": "e50ec8703c22e3882b46911aac6eb9c2a22f352e18eea598e0bad5bc6ff86e6b"
+    },
+    "en/import-a-portfolio-from-csv/preview.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 46254,
+      "hash": "18d9a8cbcfecd8a5e4a8bd01b6c5a892d3ed4f8014ec09f2ea1eadc5b7dfd6ec"
+    },
+    "en/import-a-portfolio-from-csv/result.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 26938,
+      "hash": "261b95799d86edc72358826e3cc248d474086360f3b9ffe345d24d92bad7f2ad"
+    },
+    "en/push-from-ci-with-an-api-key/create.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 22204,
+      "hash": "894e2135cd556dd174cde067222823dcc87040b48d3d37b78ca75984aed7dc73"
+    },
+    "en/push-from-ci-with-an-api-key/open.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 20962,
+      "hash": "0550f8bddba73bcae4e32d42f36c7b4f66ff00b69ac0f9d1fc893adf87f60b61"
+    },
+    "en/push-from-ci-with-an-api-key/pipeline.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 64038,
+      "hash": "7c0d6b934d55bae515212ad04ca55c6fe7b76ebe6d2e44834f2d085fd888214b"
+    },
+    "en/read-a-deadline-status/counts.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 44326,
+      "hash": "956dab2ebed10e4e246057f3288069105ef70681ed7552d5f60b3afd53e0ddb3"
+    },
+    "en/read-a-deadline-status/header.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 55186,
+      "hash": "5e3907877f06fcb5e627ab5e43a8f2ffdfd6bd617d54eaa2fae8aa71c93f1aad"
+    },
+    "en/read-a-deadline-status/targets.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 46006,
+      "hash": "d47f2db0ef8b64f9d379dd991277d3f191dd6ae2105f8f733f3fcb00caf2d668"
+    },
+    "en/record-an-extension/confirm.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 33950,
+      "hash": "7ac81d518c8c4590cde756bfe20db4f4a0f69c2df2e279a7dfb4535fd64beb3a"
+    },
+    "en/record-an-extension/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 33404,
+      "hash": "ba068197885b0441d7cd34b75b8969f37a4f9a3ccb6c24a61e4f383407f783b9"
+    },
+    "en/record-an-extension/tab.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 40314,
+      "hash": "b4e72ea9828e5c3d6c325f11da4ec888c23fd3665157054c29f56cdc48bc204a"
+    },
+    "en/set-reminder-stages-and-a-channel/add.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 26776,
+      "hash": "a660bda649611326635ca2f506c0413eb65c24d629c5ada515a3018712ea16b8"
+    },
+    "en/set-reminder-stages-and-a-channel/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 19580,
+      "hash": "2e8605a195a35058902aae8cc22e18215274d265d014510c6cfb265cbb2112de"
+    },
+    "en/set-reminder-stages-and-a-channel/stages.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 42998,
+      "hash": "07741ec87644862ddf5a5868d1dd079837cee737c95a82dd820356384ff954e1"
+    },
+    "es/add-upgrade-evidence/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 29880,
+      "hash": "896307ad6782cca4eea322c08cd8ad5896dd576a0569cd862dade4321b686c7b"
+    },
+    "es/add-upgrade-evidence/save.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 30498,
+      "hash": "e6424a736ca2a5207cd1b00d965d404805e8b30b1e910d35f7949686006a51e1"
+    },
+    "es/add-upgrade-evidence/tab.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 45058,
+      "hash": "371a8fd9c841f006bd0495dd40cbde47bf162dca3fe5aee34ad5a52adb8bf0a6"
+    },
+    "es/add-your-first-listing/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 29276,
+      "hash": "727ece7aeab1e5108681dcb490776f850e72d9b26d8ad0171ad6a8f71ec69783"
+    },
+    "es/add-your-first-listing/open.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 47582,
+      "hash": "67aa1c4fc64ee09c5ef008f6a55c5b30cdaf4b777f8ab455281d08a2f7adc30a"
+    },
+    "es/add-your-first-listing/result.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 46708,
+      "hash": "0369b15b8ba02ae92182b8a0f87c0ac95313c5bb18109f16f47ef3b49f417f8f"
+    },
+    "es/export-the-exception-register/filter.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 47138,
+      "hash": "fd86c3bbccadca8f3d9901d4640860dda3cb39d9536bd803453493c0db90a88b"
+    },
+    "es/export-the-exception-register/format.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 33398,
+      "hash": "3f3da6d983d9ab7888472a143d3207b0bb0521750c66f082d99368d09d7113cd"
+    },
+    "es/export-the-exception-register/prepared-for.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 33056,
+      "hash": "a395477c87569458255bf9c59696831e7374ce6c21ba6bd7fe336c1d01c674ea"
+    },
+    "es/import-a-portfolio-from-csv/file.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 52346,
+      "hash": "760ab37f98cdcfee2b0674e2b8fb9cee4fa507077453cab984fa0ae8a029e3de"
+    },
+    "es/import-a-portfolio-from-csv/preview.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 50352,
+      "hash": "0d8290d51d45ea3244e9265b05197394debf507b2e8e1f294fffb8e8eeff0a19"
+    },
+    "es/import-a-portfolio-from-csv/result.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 30166,
+      "hash": "635c1dd1281c874e8fa75b93577729dfaddee7c2ddac35ff5895d8ef709ca7eb"
+    },
+    "es/push-from-ci-with-an-api-key/create.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 25006,
+      "hash": "f5883915a67c0a585a8e8c4c1ced93f9ad76a29bc2a8ad5a3359a05fd45e8d0e"
+    },
+    "es/push-from-ci-with-an-api-key/open.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 23124,
+      "hash": "2b1537aeaf16250dff64911be01d88fb0a27511d9919410dbb95330154edeb3c"
+    },
+    "es/push-from-ci-with-an-api-key/pipeline.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 68582,
+      "hash": "0a52f2fcde025c02ea9ee44ce70b42fed20f41577de44aff82c9e589e7eccca2"
+    },
+    "es/read-a-deadline-status/counts.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 47084,
+      "hash": "7e701c95eb1be290e38a2c32a21decb221c4245977ebb1c753ed6c44ffeb6ed6"
+    },
+    "es/read-a-deadline-status/header.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 59224,
+      "hash": "344c2bf92228f5b2b0c9551cee2f51f193613860dec623a641b434991ad1d02f"
+    },
+    "es/read-a-deadline-status/targets.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 51164,
+      "hash": "c6a813b2fc8b998530adeb938c60f0a09e8cb5cc189340678d81e3d9db7f6f3c"
+    },
+    "es/record-an-extension/confirm.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 37454,
+      "hash": "519448365684a273c3f8fee2ea1fa11ef9af0e09f04c93cdf4c9fa285e822419"
+    },
+    "es/record-an-extension/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 36338,
+      "hash": "8ca13be7e7e29c5c96b775f1ed80045f6826589f05940859bdbaf5c74ac7b351"
+    },
+    "es/record-an-extension/tab.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 43166,
+      "hash": "37ff974d17526f01296775dd63543bc7d598ba79b4cbb8a3257cb476ac31003d"
+    },
+    "es/set-reminder-stages-and-a-channel/add.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 29848,
+      "hash": "1c31758a21fb822734e9c4ec6bb84be5c20b80f3df78f0fdabc7bceddf5ca23c"
+    },
+    "es/set-reminder-stages-and-a-channel/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 21778,
+      "hash": "eb6507f8aa6740aca5a4c1ac989b32a36c5166069a55c369a73eab1096e1ce3a"
+    },
+    "es/set-reminder-stages-and-a-channel/stages.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 48184,
+      "hash": "6b42a519d14e3b8e587c69ef4bef3c58f591cba20b75afa65c91e471e5efe58e"
+    },
+    "fr/add-upgrade-evidence/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 31064,
+      "hash": "5e329e47be02c69f8acf0d70657d75076782139deb32abc88521579312d383ef"
+    },
+    "fr/add-upgrade-evidence/save.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 31770,
+      "hash": "6b381a7aba361af6cd7077d7c141b617312e4139086e3a7d1efc1b8c74ba1d54"
+    },
+    "fr/add-upgrade-evidence/tab.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 46954,
+      "hash": "abe94f986475458c3dcc6f05c65321a32b26a34177127fd0c0eb35328d68c262"
+    },
+    "fr/add-your-first-listing/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 29318,
+      "hash": "c9d5c98c2f3a569574daeb1ebc0709176f5960e0be9246d6e34247ae68817c18"
+    },
+    "fr/add-your-first-listing/open.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 47290,
+      "hash": "96ddf1bb0497a0a95cc450bfa5f0420479ba91f1e578eec64af147a4cd94dd8c"
+    },
+    "fr/add-your-first-listing/result.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 45842,
+      "hash": "701d7aef34d4d48e5775542dc62d838370bf80f648607f4d1b8f09e71ec2b87c"
+    },
+    "fr/export-the-exception-register/filter.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 47714,
+      "hash": "cb4add0f248bb8b5215f2fb43ed7b05df6f9635074adfbd0ba0f2f660c0ae3d6"
+    },
+    "fr/export-the-exception-register/format.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 32702,
+      "hash": "bf5daff4f6457d73d5521c881b2fd7b849c2d319db41d3af79667c1499753879"
+    },
+    "fr/export-the-exception-register/prepared-for.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 32478,
+      "hash": "2429e1cf49cead60204dc7b61479bcb78c6c341c01eeaf138013e2d4fc32af51"
+    },
+    "fr/import-a-portfolio-from-csv/file.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 53736,
+      "hash": "bf9a6e331d05cb4037818b7ffce0324162777dfae9cbfcd5ca28f4b613643c69"
+    },
+    "fr/import-a-portfolio-from-csv/preview.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 50038,
+      "hash": "2a4276a3987ef6524967d4afafc985f71c6b2adeb06daf2e49a8aa29d329af47"
+    },
+    "fr/import-a-portfolio-from-csv/result.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 31584,
+      "hash": "d9a22c4cb941081a8c27ed50a686715eac15c81c68776e77bf8947bb293a082b"
+    },
+    "fr/push-from-ci-with-an-api-key/create.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 24688,
+      "hash": "71e27d10e7e4fae9ee46087612493277479a015333bb4383093d51e76e343ef8"
+    },
+    "fr/push-from-ci-with-an-api-key/open.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 22724,
+      "hash": "a19f9e15134e771095d1761b9938907a53c12f4ddb7a71ff897844bcc9e0a555"
+    },
+    "fr/push-from-ci-with-an-api-key/pipeline.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 67514,
+      "hash": "d2d41e92b46b1bfad783c0bf295c41a94723b865339b8a280ac85d3bf6fcd106"
+    },
+    "fr/read-a-deadline-status/counts.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 47686,
+      "hash": "f47b05ac0dc612e658f70028a9d2130a4b0b847c5b9d4777f17a7fb89123c02d"
+    },
+    "fr/read-a-deadline-status/header.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 60528,
+      "hash": "f9d63e6a270977751e751f289f7a94cd6badb8bab665577753cd44e35d06d31d"
+    },
+    "fr/read-a-deadline-status/targets.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 51944,
+      "hash": "e98eb4f72c93c77c11c5df11203699da16d668bf151a951eb42a81c66ee2888f"
+    },
+    "fr/record-an-extension/confirm.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 34972,
+      "hash": "3bc6bc7338811001bfa6fe9d63a750082d99ce4d61b10478208c6a28f85c8f65"
+    },
+    "fr/record-an-extension/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 39112,
+      "hash": "e57a076c15ff282f516bac38730ba5cba92abb05074e1a61b2927a98244cf4ff"
+    },
+    "fr/record-an-extension/tab.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 47950,
+      "hash": "013533b70676b94087b2d53a7314d40207e2bffb6ab7b4ea360736e43d3e7b92"
+    },
+    "fr/set-reminder-stages-and-a-channel/add.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 29018,
+      "hash": "4678fcd36130ec33c4886a6da2574a055d02f12b18eb442fdd88b68c66682a30"
+    },
+    "fr/set-reminder-stages-and-a-channel/details.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 22410,
+      "hash": "8baf3a2d9f3b21771ec0387eb3808a43f1a8375acf1de3c419ef787d319311b1"
+    },
+    "fr/set-reminder-stages-and-a-channel/stages.webp": {
+      "width": 1280,
+      "height": 800,
+      "bytes": 47888,
+      "hash": "5dcfc78019f62035373d934eae037cd57853f0a385d14aabed00f4646b74bca4"
+    }
+  }
+}

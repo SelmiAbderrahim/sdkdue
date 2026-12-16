@@ -1,0 +1,21 @@
+# Override for the journey suites (`make qa-journeys`), layered on docker-compose.qa.yml under the disposable project
+# `sdkdue-qa-journeys`. The server process also loads the mail double and the test clock (tests/qa/doubles.ts):
+# Resend requests are answered in-process with fake credentials, so no message can leave the host
+# (the network stays internal). SERVER_ROLE=api: no scheduled job runs on its own; the journeys run the reminder job through the doubles' clock.
+services:
+  server:
+    entrypoint: [sh, -ec, 'pnpm --filter @sdkdue/db migrate; pnpm --filter @sdkdue/server exec tsx qa-seed.ts; exec pnpm --filter @sdkdue/server exec tsx qa-server.ts']
+    environment:
+      QA_DOUBLES: 'true'
+      QA_DOUBLES_ORIGIN: http://server:4790
+      SERVER_ROLE: api
+      RESEND_API_KEY: re_qa_double_only
+      EMAIL_FROM: SDKDue <noreply@example.test>
+      SUPPORT_INBOX_ADDRESS: support@example.test
+    volumes:
+      - ../tests/qa/doubles.ts:/app/apps/server/qa-doubles.ts:ro
+      - ../tests/qa/server-journeys.ts:/app/apps/server/qa-server.ts:ro
+  browser:
+    environment:
+      QA_JOURNEYS: '${QA_JOURNEYS:-}'
+      QA_DOUBLES_URL: http://server:4790

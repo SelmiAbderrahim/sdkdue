@@ -1,0 +1,83 @@
+{
+  "$comment": "Read by scripts/check-translations.mjs. tokens: brand/technical names left untranslated everywhere (removed before comparing). identical: per-locale values that are correct as written (cognates, autonyms, technical terms) even though they equal English. digits: per-locale <namespace>:<key> entries whose hard-coded numbers are an idiom of that language. Never add untranslated customer-facing sentences; record interim copies in docs/i18n/i18n-pending.json instead. terms: per-locale <namespace>:<key> entries that use a word the gate forbids for that language (TERMS in the script) in another, correct sense, such as a search synonym.",
+  "tokens": [
+    "SDKDue",
+    "HTTP",
+    "HTTPS",
+    "API",
+    "APIs",
+    "REST",
+    "JSON",
+    "CSV",
+    "PDF",
+    "URL",
+    "Webhook",
+    "Slack",
+    "Discord",
+    "Telegram",
+    "GitHub",
+    "Resend",
+    "ID",
+    "UTC",
+    "FAQ",
+    "DELETE",
+    "REVOKE",
+    "English",
+    "Deutsch",
+    "العربية",
+    "theme",
+    "you@example.com",
+    "Wear OS",
+    "Android TV",
+    "Android Automotive OS",
+    "Android XR",
+    "Android",
+    "Google Play",
+    "Play Console",
+    "Google",
+    "curl",
+    "targetSdk",
+    "CI"
+  ],
+  "identical": {
+    "ar": [],
+    "fr": [
+      "Actions",
+      "Client",
+      "Contact",
+      "Cookies",
+      "Date",
+      "Dates",
+      "Exemptions",
+      "Format",
+      "Message",
+      "Navigation",
+      "Notifications",
+      "Source",
+      "Type",
+      "{{formattedCount}} minute",
+      "{{formattedCount}} minutes"
+    ],
+    "de": [
+      "(optional)",
+      "Cookies",
+      "Dashboard",
+      "Format",
+      "Name",
+      "Navigation",
+      "Portfolio",
+      "Status",
+      "Status: {{value}}"
+    ],
+    "es": [
+      "Cookies",
+      "Legal"
+    ]
+  },
+  "digits": {},
+  "terms": {
+    "de": [
+      "guide:topics.add-your-first-listing.keywords"
+    ]
+  }
+}

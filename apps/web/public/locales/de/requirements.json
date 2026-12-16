@@ -1,0 +1,197 @@
+{
+	"formFactor": {
+		"phone_tablet": "Smartphones und Tablets",
+		"wear_os": "Wear OS",
+		"android_tv": "Android TV",
+		"automotive": "Android Automotive OS",
+		"xr": "Android XR"
+	},
+	"breadcrumb": {
+		"label": "Brotkrümelnavigation",
+		"home": "Startseite",
+		"requirements": "Anforderungen"
+	},
+	"checkedOn": "Regeln am {{date}} mit den Seiten von Google abgeglichen.",
+	"sources": {
+		"title": "Quellen",
+		"lede": "Die Seiten von Google, aus denen diese Regeln stammen. Ändern sie sich, ändert sich die Tabelle hier mit.",
+		"newTab": "(öffnet in einem neuen Tab)"
+	},
+	"table": {
+		"label": "Anforderung an das Ziel-API-Level je Formfaktor",
+		"formFactor": "Formfaktor",
+		"newUpdates": "Neue Apps und Updates müssen anzielen",
+		"existing": "Bestehende Apps bleiben für neue Nutzer sichtbar ab",
+		"effective": "In Kraft",
+		"extension": "Verlängerungsfrist",
+		"state": "Status",
+		"level": "API {{level}}",
+		"levelOrHigher": "API {{level}} oder höher",
+		"since": "Seit {{date}}",
+		"from": "Ab {{date}}",
+		"extensionEnded": "Endete am {{date}}",
+		"extensionUntil": "Bis {{date}}",
+		"notPublished": "Nicht veröffentlicht",
+		"states": {
+			"inForce": "In Kraft",
+			"upcoming": "Veröffentlicht, noch nicht in Kraft",
+			"verifying": "Wird geprüft"
+		},
+		"next": "Danach: API {{level}} ab {{date}}",
+		"empty": "Die Regeln werden mit den Seiten von Google abgeglichen. Bis dahin wird hier kein Level und kein Datum angezeigt."
+	},
+	"hub": {
+		"meta": {
+			"title": "Google Play: Anforderung an das Ziel-API-Level | SDKDue",
+			"description": "Die Ziel-API-Level-Anforderung von Google Play je Formfaktor: geltende Level, Daten, wer sie erfüllen muss, Ausnahmen und Verlängerungen der Ziel-API."
+		},
+		"eyebrow": "Anforderungen",
+		"h1": "Anforderungen von Google Play an das Ziel-API-Level, nach Formfaktor",
+		"lede": "Google Play verlangt, dass Apps ein aktuelles Android-API-Level anzielen, und dieses Level hängt vom Formfaktor ab. Diese Seite zeigt die Regel für jeden Formfaktor, gelesen auf den Seiten von Google.",
+		"table": {
+			"title": "Die Regel je Formfaktor",
+			"lede": "Ein Level für neue Apps und Updates, ein anderes für bestehende Apps ohne Update. Öffnen Sie einen Formfaktor, um zu sehen, was seine Regel jetzt bedeutet."
+		},
+		"how": {
+			"title": "So funktioniert die Regel"
+		},
+		"who": {
+			"title": "Für wen die Regel gilt",
+			"body1": "Neue Apps und Updates bestehender Apps müssen mindestens das Level für neue Apps und Updates anzielen. Die Play Console nimmt keinen Release darunter an.",
+			"body2": "Bestehende Apps ohne Update müssen mindestens das Level für bestehende Apps anzielen. Eine App darunter bleibt bei Google Play, aber neue Nutzer mit einer neueren Android-Version als dem Ziel der App können sie nicht mehr finden oder installieren. Wer sie schon installiert hat, behält sie."
+		},
+		"exemptions": {
+			"title": "Ausnahmen",
+			"body": "Dauerhaft private Apps, die auf Nutzer einer einzigen Organisation beschränkt sind und nur intern verteilt werden, sind ausgenommen. Jede öffentlich bei Google Play angebotene App unterliegt der Regel."
+		},
+		"extensions": {
+			"title": "Verlängerungen",
+			"body1": "Solange die Verlängerungsfrist in der Tabelle läuft, kann, wer mehr Zeit braucht, in der Play Console über den Richtlinienhinweis der App eine Verlängerung beantragen. Sie endet spätestens mit dieser Frist; ist die Frist abgelaufen, kann keine Verlängerung mehr beantragt werden und für die App gilt dieselbe Regel wie für alle anderen.",
+			"body2": "Keine Google-API zeigt den Richtlinienhinweis oder eine gewährte Verlängerung an. Deshalb bittet SDKDue Sie, die Verlängerung für jeden Eintrag einzutragen und zu bestätigen."
+		},
+		"cycle": {
+			"title": "Der jährliche Zyklus",
+			"body1": "Google hebt die Level einmal im Jahr an. Laut Google müssen neue Apps und Updates höchstens ein Jahr hinter dem neuesten großen Android-Release liegen, bestehende Apps höchstens zwei Jahre.",
+			"body2": "Level und Daten des nächsten Zyklus erscheinen hier erst, wenn Google sie veröffentlicht. SDKDue rät sie nie."
+		},
+		"disagree": {
+			"title": "Wenn sich die Seiten von Google widersprechen",
+			"body": "Google beschreibt die Regel auf mehreren Seiten. Wo sie sich widersprechen, trägt die Regel einen Hinweis darauf, und SDKDue verwendet die strengere Lesart."
+		},
+		"faqTitle": "Fragen zur Anforderung an das Ziel-API-Level"
+	},
+	"faq": {
+		"what": {
+			"q": "Was ist die Ziel-API-Level-Anforderung von Google Play?",
+			"a": "Es ist die Regel von Google Play, dass Apps ein aktuelles Android-API-Level anzielen müssen. Für neue Apps und Updates gilt ein Level, für bestehende Apps ein anderes, und die Level unterscheiden sich für Smartphones und Tablets, Wear OS, Android TV, Android Automotive OS und Android XR."
+		},
+		"missed": {
+			"q": "Was passiert mit einer App, die ein niedrigeres Level anzielt?",
+			"a": "Die Play Console nimmt neue Apps und Updates unter dem geforderten Level nicht an. Eine bestehende App unter ihrem Level wird vor neuen Nutzern verborgen, deren Gerät eine neuere Android-Version als ihr Ziel ausführt; wer sie schon installiert hat, behält sie."
+		},
+		"extension": {
+			"q": "Kann ich eine Verlängerung für die Ziel-API bekommen?",
+			"a": "Solange die Verlängerungsfrist einer Regel läuft, erlaubt Google, in der Play Console über den Richtlinienhinweis der App eine Verlängerung zu beantragen. Sie gilt nur für diese App und endet mit der Verlängerungsfrist ihres Formfaktors; ist diese Frist abgelaufen, kann keine Verlängerung mehr beantragt werden."
+		},
+		"nextCycle": {
+			"q": "Wann sind die Level des nächsten Jahres bekannt?",
+			"a": "Google veröffentlicht sie im Lauf des jährlichen Zyklus. SDKDue zeigt ein neues Level oder Datum erst, wenn Google es veröffentlicht hat, und nennt den Tag der letzten Prüfung der Regeln."
+		},
+		"decides": {
+			"q": "Entscheidet SDKDue, ob meine App die Regel erfüllt?",
+			"a": "Nein. SDKDue vergleicht das Ziel-API-Level jedes eingetragenen Eintrags mit der veröffentlichten Regel und erinnert Sie vor dem Datum. Was angenommen und angezeigt wird, entscheidet Google Play."
+		}
+	},
+	"cta": {
+		"title": "Prüfen Sie Ihre Apps anhand der Regel",
+		"body": "Geben Sie Ihre Apps mit Formfaktor und Ziel-API-Level ein und sehen Sie jeden Status sofort, ohne Konto. Behalten Sie ein ganzes Portfolio mit einem kostenlosen Konto im Blick.",
+		"check": "Fristen-Check starten",
+		"signup": "Kostenloses Konto erstellen"
+	},
+	"pages": {
+		"phone_tablet": {
+			"meta": {
+				"title": "Ziel-SDK-Anforderung für Smartphones und Tablets | SDKDue",
+				"description": "Das Ziel-API-Level, das Google Play von Smartphone- und Tablet-Apps verlangt: für neue Apps und Updates, für bestehende Apps, mit Daten und Quellen."
+			},
+			"h1": "Ziel-API-Level-Anforderung für Smartphones und Tablets",
+			"lede": "Die Regel, die Google Play auf Apps für Smartphones und Tablets anwendet, gelesen auf den Seiten von Google, und was sie jetzt für Ihre Einträge bedeutet."
+		},
+		"wear_os": {
+			"meta": {
+				"title": "Wear OS: Ziel-SDK-Anforderung von Google Play | SDKDue",
+				"description": "Das Ziel-API-Level, das Wear-OS-Apps bei Google Play erfüllen müssen: für neue Apps und Updates, für bestehende Apps, die Daten und die Verlängerungsfrist."
+			},
+			"h1": "Ziel-API-Level-Anforderung für Wear OS",
+			"lede": "Die Regel, die Google Play auf Wear-OS-Apps anwendet, gelesen auf den Seiten von Google, und was sie jetzt für Ihre Smartwatch-Einträge bedeutet."
+		},
+		"android_tv": {
+			"meta": {
+				"title": "Android TV: Ziel-SDK-Anforderung von Google Play | SDKDue",
+				"description": "Was Google Play von Android-TV-Apps verlangt: das Ziel-API-Level für neue Apps und Updates, das Level für bestehende Apps, die Daten und die Quellen."
+			},
+			"h1": "Ziel-API-Level-Anforderung für Android TV",
+			"lede": "Die Regel, die Google Play auf Android-TV-Apps anwendet, gelesen auf den Seiten von Google, und was sie jetzt für Ihre TV-Einträge bedeutet."
+		},
+		"automotive": {
+			"meta": {
+				"title": "Android Automotive OS: Ziel-SDK-Anforderung | SDKDue",
+				"description": "Das Ziel-API-Level, das Google Play von Apps für Android Automotive OS verlangt: neue Apps, Updates und bestehende Apps, mit Daten und den Quellen von Google."
+			},
+			"h1": "Ziel-API-Level-Anforderung für Android Automotive OS",
+			"lede": "Die Regel, die Google Play auf Apps für Android Automotive OS anwendet, gelesen auf den Seiten von Google, und was sie jetzt für Ihre Fahrzeug-Einträge bedeutet."
+		},
+		"xr": {
+			"meta": {
+				"title": "Android XR: Ziel-SDK-Anforderung von Google Play | SDKDue",
+				"description": "Das Ziel-API-Level von Google Play für Android-XR-Apps: was neue Apps und Updates anzielen müssen, was bestehende Apps sichtbar hält, Daten und Quellen."
+			},
+			"h1": "Ziel-API-Level-Anforderung für Android XR",
+			"lede": "Die Regel, die Google Play auf Android-XR-Apps anwendet, gelesen auf den Seiten von Google, und was sie jetzt für Ihre XR-Einträge bedeutet."
+		}
+	},
+	"page": {
+		"factsTitle": "Die Regel heute",
+		"facts": {
+			"newUpdates": "Neue Apps und Updates müssen anzielen",
+			"existing": "Bestehende Apps bleiben für neue Nutzer sichtbar ab",
+			"inForceSince": "In Kraft seit",
+			"takesEffect": "Tritt in Kraft am",
+			"extension": "Verlängerungsfrist",
+			"state": "Status",
+			"checked": "Regeln geprüft am",
+			"source": "Quelle"
+		},
+		"meaningTitle": "Was das jetzt bedeutet",
+		"meaning": {
+			"hidden": "Einträge, die ein API-Level unter {{level}} anzielen, sind bereits vor neuen Nutzern verborgen, deren Gerät eine neuere Android-Version als das Ziel der App ausführt. Wer sie schon installiert hat, behält sie.",
+			"rejected": "Die Play Console lehnt neue Apps und Updates ab, die ein API-Level unter {{level}} anzielen.",
+			"willHide": "Ab {{date}} werden Einträge, die ein API-Level unter {{level}} anzielen, vor neuen Nutzern verborgen, deren Gerät eine neuere Android-Version als das Ziel der App ausführt.",
+			"willReject": "Ab {{date}} lehnt die Play Console neue Apps und Updates ab, die ein API-Level unter {{level}} anzielen.",
+			"extensionEnded": "Die Verlängerungsfrist endete am {{date}}; auch Apps mit Verlängerung unterliegen jetzt dieser Regel.",
+			"extensionOpen": "Apps mit einer in der Play Console gewährten Verlängerung können bis {{date}} weiter Updates unter diesem Level veröffentlichen."
+		},
+		"next": {
+			"title": "Nächste veröffentlichte Regel",
+			"body": "Ab {{date}} müssen neue Apps und Updates API {{level}} anzielen, und bestehende Apps brauchen API {{existingLevel}} oder höher, um für neue Nutzer sichtbar zu bleiben."
+		},
+		"provisional": {
+			"title": "Hinweis: Eine spätere Regel wird erwartet",
+			"body": "Google hat eine spätere Anforderung für diesen Formfaktor angekündigt, sie aber nicht vollständig veröffentlicht. SDKDue zeigt Level und Datum erst, wenn Google sie veröffentlicht.",
+			"level": "Vorläufig erfasstes Level: API {{level}} für neue Apps und Updates.",
+			"date": "Vorläufig erfasstes Datum: {{date}}."
+		},
+		"noteLabel": "Mit der Regel erfasster Hinweis (auf Englisch)",
+		"exemptions": {
+			"title": "Ausnahmen und Verlängerungen",
+			"body": "Dauerhaft private Apps, die auf Nutzer einer einzigen Organisation beschränkt sind und nur intern verteilt werden, sind ausgenommen. Eine Verlängerung wird in der Play Console über den Richtlinienhinweis beantragt; keine Google-API zeigt sie an, deshalb bittet SDKDue Sie, sie für jeden Eintrag einzutragen und zu bestätigen."
+		},
+		"hubLink": "So funktioniert die Regel für jeden Formfaktor",
+		"othersTitle": "Weitere Formfaktoren",
+		"otherLabel": "Ziel-API-Level-Anforderung",
+		"verifying": {
+			"title": "Regeln werden geprüft",
+			"body": "Die Regel für diesen Formfaktor wird mit den Seiten von Google abgeglichen. Bis dahin wird kein Level und kein Datum angezeigt. Die Seiten von Google sind unten verlinkt."
+		}
+	}
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="SDKDue">
+	<rect x="7" y="10" width="34" height="32" rx="5" fill="none" stroke="#1D3F6E" stroke-width="3"/>
+	<path d="M7 15a5 5 0 0 1 5-5h24a5 5 0 0 1 5 5v5H7z" fill="#1D3F6E"/>
+	<path d="M16 5v8M32 5v8" stroke="#1D3F6E" stroke-width="3" stroke-linecap="round"/>
+	<path d="M24 37V26.5M18.5 31.5l5.5-5.5 5.5 5.5" fill="none" stroke="#D98E04" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

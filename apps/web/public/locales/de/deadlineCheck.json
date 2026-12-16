@@ -1,0 +1,73 @@
+{
+	"meta": {
+		"title": "Ziel-API-Level-Frist für Google Play prüfen | SDKDue",
+		"description": "Prüfen Sie bis zu drei Android-Apps gegen die Ziel-API-Regeln von Google Play: Status, nötiges Level und Frist je Formfaktor, kostenlos im Browser."
+	},
+	"breadcrumb": {
+		"home": "Startseite",
+		"page": "Fristprüfung"
+	},
+	"hero": {
+		"eyebrow": "Kostenlose Fristprüfung",
+		"title": "Prüfen Sie Ihre Frist für das Ziel-API-Level",
+		"lede": "Geben Sie bis zu drei Apps mit Formfaktor und Ziel-API-Level ein. Die Antwort folgt beim Tippen aus den veröffentlichten Regeln von Google Play, und nichts von Ihren Eingaben verlässt diese Seite."
+	},
+	"form": {
+		"title": "Ihre Apps",
+		"intro_one": "Prüfen Sie bis zu {{count}} App auf einmal. Nehmen Sie das Ziel-API-Level der Version, die Ihre Nutzer heute installieren.",
+		"intro_other": "Prüfen Sie bis zu {{count}} Apps auf einmal. Nehmen Sie das Ziel-API-Level der Version, die Ihre Nutzer heute installieren.",
+		"app": "App {{index}}",
+		"name": "Name der App (optional)",
+		"formFactor": "Formfaktor",
+		"level": "Ziel-API-Level",
+		"levelHint": "Die targetSdkVersion Ihrer neuesten Produktionsversion.",
+		"levelError": "Geben Sie eine ganze Zahl von {{min}} bis {{max}} ein.",
+		"add": "App hinzufügen",
+		"remove": "Entfernen",
+		"removeLabel": "Entfernen: App {{index}}",
+		"limit_one": "Sie können bis zu {{count}} App auf einmal prüfen.",
+		"limit_other": "Sie können bis zu {{count}} Apps auf einmal prüfen."
+	},
+	"results": {
+		"title": "Ergebnisse",
+		"empty": "Geben Sie ein Ziel-API-Level ein, um zu sehen, wo die App steht.",
+		"newUpdate": "Nötig für neue Apps und Updates",
+		"existing": "Für neue Nutzer sichtbar ab",
+		"inForceSince": "In Kraft seit",
+		"takesEffect": "Gilt ab",
+		"level": "API {{level}}",
+		"notPublished": "Nicht veröffentlicht",
+		"meaning": {
+			"overdue": "Unter dem Level, das bestehende Apps brauchen: Google Play blendet diese App für neue Nutzer auf neueren Android-Versionen bereits aus und lehnt Updates unter API {{level}} ab.",
+			"update_blocked": "Für neue Nutzer noch sichtbar, aber Google Play lehnt jedes Update unter API {{level}} ab; heben Sie das Ziel-API-Level vor Ihrer nächsten Version an.",
+			"due": "Eine veröffentlichte Regel gilt ab {{date}}: Heben Sie das Ziel-API-Level auf API {{level}} an und veröffentlichen Sie vorher ein Update.",
+			"compliant": "Erfüllt jede veröffentlichte Regel für diesen Formfaktor; halten Sie das Ziel-API-Level in jedem jährlichen Zyklus aktuell.",
+			"no_rule": "Für diesen Formfaktor ist noch keine veröffentlichte Regel erfasst; die Regeln werden geprüft, sehen Sie in die Seiten von Google unten.",
+			"other": "Dieses Ergebnis lässt sich aus den veröffentlichten Regeln nicht bestätigen; sehen Sie in die Seiten von Google unten."
+		}
+	},
+	"rules": {
+		"checkedOn": "Regeln geprüft am {{date}}.",
+		"basis": "Die Ergebnisse wenden die veröffentlichten Regeln von Google Play ohne Ausnahmen oder Verlängerungen an. SDKDue verfolgt Fristen und erinnert daran; es entscheidet nicht, was Google Play annimmt.",
+		"sources": "Seiten von Google",
+		"verifying": "Die Regeln werden gerade geprüft, daher wird noch kein Ergebnis angezeigt. Die Seiten von Google unten nennen die aktuellen Anforderungen."
+	},
+	"save": {
+		"title": "Apps behalten und erinnert werden",
+		"body": "Speichern Sie sie in einem kostenlosen Konto, um jede Frist zu verfolgen und vor der nächsten per E-Mail erinnert zu werden.",
+		"open": "In einem kostenlosen Konto speichern",
+		"packageIntro": "Ein Eintrag braucht seinen Paketnamen: die Anwendungs-ID aus Ihrer Build-Datei.",
+		"packageName": "Paketname von {{app}}",
+		"packageHint": "Zum Beispiel com.example.app.",
+		"packageError": {
+			"required": "Geben Sie den Paketnamen ein.",
+			"format": "Verwenden Sie zwei oder mehr durch Punkte getrennte Teile, die jeweils mit einem Buchstaben beginnen, etwa com.example.app.",
+			"duplicate": "Jede App braucht einen eigenen Paketnamen."
+		},
+		"privacy": "Die Apps bleiben in diesem Browser-Tab, bis Sie sich anmelden, und werden dann zu Einträgen in Ihrem Portfolio. Bis dahin stehen sie nicht in der Adresse und werden nicht an unseren Server gesendet.",
+		"storageFailed": "Dieser Browser hat der Seite nicht erlaubt, die Apps zu behalten. Registrieren Sie sich und fügen Sie sie dann im Dashboard hinzu.",
+		"continueSignup": "Weiter zur Registrierung",
+		"continueDashboard": "Weiter zu Ihrem Dashboard",
+		"cancel": "Abbrechen"
+	}
+}

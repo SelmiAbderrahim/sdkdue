@@ -1,0 +1,197 @@
+{
+	"formFactor": {
+		"phone_tablet": "Téléphones et tablettes",
+		"wear_os": "Wear OS",
+		"android_tv": "Android TV",
+		"automotive": "Android Automotive OS",
+		"xr": "Android XR"
+	},
+	"breadcrumb": {
+		"label": "Fil d'Ariane",
+		"home": "Accueil",
+		"requirements": "Exigences"
+	},
+	"checkedOn": "Règles vérifiées sur les pages de Google le {{date}}.",
+	"sources": {
+		"title": "Pages de référence",
+		"lede": "Les pages de Google dont ces règles sont tirées. Quand elles changent, le tableau de cette page change avec elles.",
+		"newTab": "(s'ouvre dans un nouvel onglet)"
+	},
+	"table": {
+		"label": "Exigence de niveau d'API cible pour chaque format d'appareil",
+		"formFactor": "Format d'appareil",
+		"newUpdates": "Nouvelles applis et mises à jour : cible minimale",
+		"existing": "Applis existantes visibles des nouveaux utilisateurs à partir de",
+		"effective": "En vigueur",
+		"extension": "Période de prolongation",
+		"state": "État",
+		"level": "API {{level}}",
+		"levelOrHigher": "API {{level}} ou plus",
+		"since": "Depuis le {{date}}",
+		"from": "À partir du {{date}}",
+		"extensionEnded": "Terminée le {{date}}",
+		"extensionUntil": "Jusqu'au {{date}}",
+		"notPublished": "Non publié",
+		"states": {
+			"inForce": "En vigueur",
+			"upcoming": "Publiée, pas encore en vigueur",
+			"verifying": "En cours de vérification"
+		},
+		"next": "Ensuite : API {{level}} à partir du {{date}}",
+		"empty": "Les règles sont en cours de vérification sur les pages de Google. Aucun niveau ni aucune date n'est affiché ici avant la fin de cette vérification."
+	},
+	"hub": {
+		"meta": {
+			"title": "Exigence de niveau d'API cible Google Play | SDKDue",
+			"description": "L'exigence d'API cible de Google Play par format d'appareil : niveaux en vigueur, dates, applis concernées, exemptions et prolongations de l'API cible."
+		},
+		"eyebrow": "Exigences",
+		"h1": "Exigences de niveau d'API cible de Google Play, par format d'appareil",
+		"lede": "Google Play exige que les applis ciblent un niveau d'API Android récent, et ce niveau dépend du format d'appareil. Cette page montre la règle de chacun, tirée des pages de Google.",
+		"table": {
+			"title": "La règle de chaque format d'appareil",
+			"lede": "Un niveau pour les nouvelles applis et les mises à jour, un autre pour les applis existantes non mises à jour. Ouvrez un format d'appareil pour voir ce que sa règle implique aujourd'hui."
+		},
+		"how": {
+			"title": "Comment la règle s'applique"
+		},
+		"who": {
+			"title": "À qui la règle s'applique",
+			"body1": "Les nouvelles applis et les mises à jour d'applis existantes doivent cibler au moins le niveau fixé pour les nouvelles applis et les mises à jour. La Play Console refuse une version en dessous.",
+			"body2": "Les applis existantes non mises à jour doivent cibler au moins le niveau fixé pour les applis existantes. Une appli en dessous reste sur Google Play, mais les nouveaux utilisateurs dont l'appareil exécute une version d'Android plus récente que sa cible ne peuvent plus la trouver ni l'installer. Ceux qui l'ont déjà installée la gardent."
+		},
+		"exemptions": {
+			"title": "Cas d'exemption",
+			"body": "Les applis privées à titre permanent, réservées aux utilisateurs d'une seule organisation et distribuées uniquement en interne, sont exemptées. Toute appli proposée publiquement sur Google Play est soumise à la règle."
+		},
+		"extensions": {
+			"title": "Prolongations",
+			"body1": "Tant que la période de prolongation indiquée dans le tableau est ouverte, un développeur qui a besoin de plus de temps peut demander une prolongation dans la Play Console, depuis l'avertissement de règlement affiché pour l'appli. La prolongation se termine au plus tard avec cette période ; une fois la période terminée, aucune prolongation ne peut plus être demandée et l'appli est soumise à la même règle que les autres.",
+			"body2": "Aucune API de Google n'expose l'avertissement ni l'octroi d'une prolongation : SDKDue vous demande donc de saisir la prolongation de chaque fiche et de la confirmer."
+		},
+		"cycle": {
+			"title": "Le cycle annuel",
+			"body1": "Google relève les niveaux une fois par an. Selon Google, les nouvelles applis et les mises à jour doivent cibler un niveau situé à moins d'un an de la dernière version majeure d'Android, et les applis existantes à moins de deux ans.",
+			"body2": "Les niveaux et les dates du prochain cycle n'apparaissent ici qu'une fois publiés par Google. SDKDue ne les devine jamais."
+		},
+		"disagree": {
+			"title": "Quand les pages de Google se contredisent",
+			"body": "Google énonce la règle sur plusieurs pages. Quand elles se contredisent, la règle porte une note qui le signale, et SDKDue retient la lecture la plus stricte."
+		},
+		"faqTitle": "Questions sur l'exigence de niveau d'API cible"
+	},
+	"faq": {
+		"what": {
+			"q": "Qu'est-ce que l'exigence de niveau d'API cible de Google Play ?",
+			"a": "C'est la règle de Google Play qui impose aux applis de cibler un niveau d'API Android récent. Les nouvelles applis et les mises à jour doivent atteindre un niveau, les applis existantes un autre, et les niveaux diffèrent pour les téléphones et tablettes, Wear OS, Android TV, Android Automotive OS et Android XR."
+		},
+		"missed": {
+			"q": "Que devient une appli qui cible un niveau inférieur ?",
+			"a": "La Play Console refuse les nouvelles applis et les mises à jour en dessous du niveau exigé. Une appli existante en dessous de son niveau est masquée pour les nouveaux utilisateurs dont l'appareil exécute une version d'Android plus récente que sa cible ; ceux qui l'ont déjà installée la gardent."
+		},
+		"extension": {
+			"q": "Puis-je obtenir une prolongation de l'API cible ?",
+			"a": "Tant que la période de prolongation d'une règle est ouverte, Google permet de demander une prolongation dans la Play Console, depuis l'avertissement de règlement affiché pour l'appli. Elle ne vaut que pour cette appli et se termine avec la période de prolongation indiquée pour son format d'appareil ; une fois cette période terminée, aucune prolongation ne peut plus être demandée."
+		},
+		"nextCycle": {
+			"q": "Quand les niveaux de l'année prochaine sont-ils connus ?",
+			"a": "Google les publie au cours du cycle annuel. SDKDue n'affiche un nouveau niveau ou une nouvelle date qu'une fois publiés par Google, et indique quand les règles ont été vérifiées pour la dernière fois."
+		},
+		"decides": {
+			"q": "SDKDue décide-t-il si mon appli est conforme ?",
+			"a": "Non. SDKDue compare le niveau d'API cible de chaque fiche que vous saisissez à la règle publiée et vous prévient avant la date. C'est Google Play qui décide de ce qu'il accepte et affiche."
+		}
+	},
+	"cta": {
+		"title": "Vérifiez vos applis face à la règle",
+		"body": "Saisissez vos applis avec leur format d'appareil et leur niveau d'API cible, et voyez chaque statut immédiatement, sans compte. Suivez tout un portefeuille avec un compte gratuit.",
+		"check": "Lancer la vérification des échéances",
+		"signup": "Créer un compte gratuit"
+	},
+	"pages": {
+		"phone_tablet": {
+			"meta": {
+				"title": "Exigence de SDK cible : téléphones et tablettes | SDKDue",
+				"description": "Le niveau d'API cible exigé par Google Play pour les applis de téléphone et de tablette : nouvelles applis, mises à jour, applis existantes, dates et sources."
+			},
+			"h1": "Exigence de niveau d'API cible pour les téléphones et tablettes",
+			"lede": "La règle que Google Play applique aux applis pour téléphones et tablettes, tirée des pages de Google, et ce qu'elle implique aujourd'hui pour vos fiches."
+		},
+		"wear_os": {
+			"meta": {
+				"title": "Exigence de SDK cible Wear OS sur Google Play | SDKDue",
+				"description": "Le niveau d'API cible que les applis Wear OS doivent atteindre sur Google Play : nouvelles applis et mises à jour, applis existantes, dates et prolongation."
+			},
+			"h1": "Exigence de niveau d'API cible pour Wear OS",
+			"lede": "La règle que Google Play applique aux applis Wear OS, tirée des pages de Google, et ce qu'elle implique aujourd'hui pour vos fiches de montre."
+		},
+		"android_tv": {
+			"meta": {
+				"title": "Exigence de SDK cible Android TV sur Google Play | SDKDue",
+				"description": "Ce que Google Play exige des applis Android TV : le niveau d'API cible des nouvelles applis et mises à jour, celui des applis existantes, dates et sources."
+			},
+			"h1": "Exigence de niveau d'API cible pour Android TV",
+			"lede": "La règle que Google Play applique aux applis Android TV, tirée des pages de Google, et ce qu'elle implique aujourd'hui pour vos fiches TV."
+		},
+		"automotive": {
+			"meta": {
+				"title": "Exigence de SDK cible pour Android Automotive OS | SDKDue",
+				"description": "Le niveau d'API cible exigé par Google Play pour les applis Android Automotive OS : nouvelles applis, mises à jour, applis existantes, dates et sources."
+			},
+			"h1": "Exigence de niveau d'API cible pour Android Automotive OS",
+			"lede": "La règle que Google Play applique aux applis Android Automotive OS, tirée des pages de Google, et ce qu'elle implique aujourd'hui pour vos fiches automobiles."
+		},
+		"xr": {
+			"meta": {
+				"title": "Exigence de SDK cible Android XR sur Google Play | SDKDue",
+				"description": "Le niveau d'API cible Google Play des applis Android XR : la cible des nouvelles applis et mises à jour, le seuil des applis existantes, les dates et sources."
+			},
+			"h1": "Exigence de niveau d'API cible pour Android XR",
+			"lede": "La règle que Google Play applique aux applis Android XR, tirée des pages de Google, et ce qu'elle implique aujourd'hui pour vos fiches XR."
+		}
+	},
+	"page": {
+		"factsTitle": "La règle aujourd'hui",
+		"facts": {
+			"newUpdates": "Nouvelles applis et mises à jour : cible minimale",
+			"existing": "Applis existantes visibles des nouveaux utilisateurs à partir de",
+			"inForceSince": "En vigueur depuis le",
+			"takesEffect": "Entre en vigueur le",
+			"extension": "Période de prolongation",
+			"state": "État",
+			"checked": "Règles vérifiées le",
+			"source": "Source"
+		},
+		"meaningTitle": "Ce que cela implique aujourd'hui",
+		"meaning": {
+			"hidden": "Les fiches qui ciblent un niveau d'API inférieur à {{level}} sont déjà masquées pour les nouveaux utilisateurs dont l'appareil exécute une version d'Android plus récente que la cible de l'appli. Ceux qui les ont déjà installées les gardent.",
+			"rejected": "La Play Console refuse les nouvelles applis et les mises à jour qui ciblent un niveau d'API inférieur à {{level}}.",
+			"willHide": "À partir du {{date}}, les fiches qui ciblent un niveau d'API inférieur à {{level}} seront masquées pour les nouveaux utilisateurs dont l'appareil exécute une version d'Android plus récente que la cible de l'appli.",
+			"willReject": "À partir du {{date}}, la Play Console refusera les nouvelles applis et les mises à jour qui ciblent un niveau d'API inférieur à {{level}}.",
+			"extensionEnded": "La période de prolongation s'est terminée le {{date}} : les applis qui avaient une prolongation sont désormais soumises à cette règle elles aussi.",
+			"extensionOpen": "Les applis qui ont obtenu une prolongation dans la Play Console peuvent publier des mises à jour sous ce niveau jusqu'au {{date}}."
+		},
+		"next": {
+			"title": "Prochaine règle publiée",
+			"body": "À partir du {{date}}, les nouvelles applis et les mises à jour devront cibler l'API {{level}}, et les applis existantes l'API {{existingLevel}} ou plus pour rester visibles des nouveaux utilisateurs."
+		},
+		"provisional": {
+			"title": "À savoir : une règle ultérieure est attendue",
+			"body": "Google a annoncé une exigence ultérieure pour ce format d'appareil, sans la publier entièrement. SDKDue n'affiche son niveau et sa date qu'une fois publiés par Google.",
+			"level": "Niveau enregistré à titre provisoire : API {{level}} pour les nouvelles applis et les mises à jour.",
+			"date": "Date enregistrée à titre provisoire : {{date}}."
+		},
+		"noteLabel": "Note enregistrée avec la règle (en anglais)",
+		"exemptions": {
+			"title": "Exemptions et prolongations",
+			"body": "Les applis privées à titre permanent, réservées aux utilisateurs d'une seule organisation et distribuées uniquement en interne, sont exemptées. Une prolongation se demande dans la Play Console depuis l'avertissement de règlement ; aucune API de Google ne l'expose, donc SDKDue vous demande de la saisir pour chaque fiche et de la confirmer."
+		},
+		"hubLink": "Comment la règle s'applique à chaque format d'appareil",
+		"othersTitle": "Autres formats d'appareil",
+		"otherLabel": "Exigence de niveau d'API cible",
+		"verifying": {
+			"title": "Règles en cours de vérification",
+			"body": "La règle de ce format d'appareil est en cours de vérification sur les pages de Google. Aucun niveau ni aucune date n'est affiché avant la fin de cette vérification. En attendant, les pages de Google sont indiquées ci-dessous."
+		}
+	}
+}

@@ -1,0 +1,339 @@
+{
+	"add-your-first-listing": {
+		"metaTitle": "Ersten Google-Play-Eintrag hinzufügen | SDKDue",
+		"metaDescription": "Fügen Sie SDKDue eine App hinzu: Titel und Paketname angeben, die Ziel-API jedes Formfaktors eintragen und den Fristenstatus im Portfolio sehen.",
+		"intro": "Ein Eintrag ist eine App bei Google Play. Geben Sie SDKDue ihren Paketnamen und die Ziel-API jedes Formfaktors, für den sie veröffentlicht wird, und SDKDue ermittelt für jeden das maßgebliche Datum und den Status.",
+		"before": "Sie brauchen den Paketnamen der App und die Ziel-API, die ihr letztes Produktions-Bundle angibt (targetSdkVersion).",
+		"steps": {
+			"open": {
+				"title": "Dialog zum Hinzufügen öffnen",
+				"text": "Wählen Sie im Portfolio <ui>portfolio:actions.add</ui>. In einem leeren Portfolio steht dieselbe Schaltfläche in der Mitte der Seite."
+			},
+			"details": {
+				"title": "App benennen",
+				"text": "Füllen Sie die Felder <ui>portfolio:form.title</ui> und <ui>portfolio:form.packageName</ui> aus. Der Paketname ist die Anwendungs-ID, wie Google Play sie zeigt, etwa com.example.app. Kunde, verantwortliche Person und Entwicklerkonto sind optional."
+			},
+			"form-factors": {
+				"title": "Ziel-API eintragen",
+				"text": "Tragen Sie für jeden Formfaktor, für den die App veröffentlicht wird, im Feld <ui>portfolio:form.targetSdk</ui> den Wert seines letzten Produktions-Bundles ein. Mit <ui>portfolio:form.addFormFactor</ui> fügen Sie einen weiteren hinzu; entfernen Sie jeden, für den die App nicht erscheint."
+			},
+			"add": {
+				"title": "Eintrag hinzufügen",
+				"text": "Wählen Sie <ui>portfolio:form.add</ui>. SDKDue prüft die Ziel-API sofort anhand der geltenden Regeln von Google Play."
+			},
+			"result": {
+				"title": "Status lesen",
+				"text": "Der Eintrag erscheint im Portfolio mit seinem Status, dem maßgeblichen Datum und den verbleibenden Tagen. Ein Eintrag ohne Ziel-API wird als <ui>common:deadlineStatus.unverified</ui> angezeigt."
+			}
+		},
+		"live": {
+			"title": "Geben Sie den Namen der App in das Feld <ui>portfolio:form.title</ui> ein.",
+			"package": "Geben Sie den Paketnamen in das Feld <ui>portfolio:form.packageName</ui> ein, etwa com.example.app.",
+			"open-present": "Ihr Portfolio ist leer: Wählen Sie <ui>portfolio:actions.add</ui>, um den ersten Eintrag hinzuzufügen.",
+			"open-absent": "Wählen Sie <ui>portfolio:actions.add</ui> oben im Portfolio."
+		},
+		"liveTitle": {
+			"package": "Paketnamen eingeben"
+		},
+		"trouble": "Der Paketname wird abgelehnt. Prüfen Sie, ob er mindestens zwei durch Punkte getrennte Teile hat, die jeweils mit einem Buchstaben beginnen. Meldet die Nachricht eine volle Liste, hat das Konto sein Eintragslimit erreicht: Löschen Sie einen Eintrag, den Sie nicht mehr brauchen.",
+		"result": "Ihr Eintrag ist im Portfolio, mit einem Status und einem maßgeblichen Datum für jeden Formfaktor."
+	},
+	"import-a-portfolio-from-csv": {
+		"metaTitle": "Google-Play-Einträge per CSV importieren | SDKDue",
+		"metaDescription": "Importieren Sie viele Google-Play-Einträge aus einer CSV-Datei in SDKDue: mit der Vorlage beginnen, jede Zeile ohne Speichern prüfen, dann übernehmen.",
+		"intro": "Der Import fügt viele Einträge aus einer CSV-Datei hinzu oder aktualisiert sie. Jede Zeile beschreibt einen Formfaktor eines Eintrags. Die Vorschau speichert nichts, sodass Sie jede Zeile prüfen können, bevor Sie übernehmen.",
+		"before": "Sie brauchen eine CSV-Datei in UTF-8 mit Kopfzeile oder die ausgefüllte Vorlage. Die Importseite nennt ihre Grenzen für Zeilenzahl und Dateigröße.",
+		"steps": {
+			"open": {
+				"title": "Import öffnen",
+				"text": "Wählen Sie in der Navigation <ui>common:nav.import</ui>. Die Schaltfläche <ui>portfolio:actions.import</ui> im Portfolio öffnet dieselbe Seite."
+			},
+			"template": {
+				"title": "Mit der Vorlage beginnen",
+				"text": "Wählen Sie <ui>imports:template.download</ui>, um eine Datei mit allen Spalten und einer Beispielzeile zu erhalten. Die Hilfeseite <ui>common:helpTopics.csv</ui> erklärt jede Spalte."
+			},
+			"file": {
+				"title": "Datei hinzufügen",
+				"text": "Wählen Sie <ui>imports:file.upload</ui>, oder fügen Sie den Text in das Textfeld „<ui>imports:file.pasteLabel</ui>“ ein."
+			},
+			"preview": {
+				"title": "Zeilen prüfen",
+				"text": "Wählen Sie <ui>imports:preview.action</ui>. Die Vorschau zählt die Einträge, die angelegt, aktualisiert oder übersprungen würden, und listet jede Zeile mit ihren Fehlern. Noch wird nichts gespeichert."
+			},
+			"apply": {
+				"title": "Import übernehmen",
+				"text": "Wählen Sie die Schaltfläche zum Übernehmen unter der Vorschau: Sie nennt, wie viele Zeilen sie schreibt. Zeilen mit Fehlern werden übersprungen. Eine Vorschau läuft nach einiger Zeit ab, und hat sich das Portfolio seit der Vorschau geändert, ist eine neue nötig."
+			},
+			"result": {
+				"title": "Ergebnis lesen",
+				"text": "Unter der Überschrift <ui>imports:result.heading</ui> sehen Sie, was angelegt und aktualisiert wurde, und jedes neue Entwicklerkonto. Wählen Sie <ui>imports:result.open</ui>, um die Einträge zu sehen."
+			}
+		},
+		"live": {
+			"review": "Prüfen Sie die Zahlen und die Zeilen. Eine Zeile mit Fehler wird übersprungen: Korrigieren Sie sie in Ihrer Datei und prüfen Sie erneut."
+		},
+		"liveTitle": {
+			"review": "Vorschau prüfen"
+		},
+		"trouble": "Eine Zeile wird abgelehnt, oder es wird keine Schaltfläche zum Übernehmen angeboten. Der Fehler jeder Zeile nennt die Spalte: Korrigieren Sie die Datei und wählen Sie <ui>imports:preview.again</ui>. Fehlt die Schaltfläche zum Übernehmen, hat jede Zeile einen Fehler, oder die neuen Einträge würden das Eintragslimit des Kontos überschreiten.",
+		"result": "Ihre Einträge sind im Portfolio, jeder mit einem Status, der aus seiner Ziel-API ermittelt wurde."
+	},
+	"read-a-deadline-status": {
+		"metaTitle": "Ziel-API-Fristenstatus bei Google Play lesen | SDKDue",
+		"metaDescription": "Was jeder Status in SDKDue bedeutet, von überfällig bis konform: Statuszahlen, maßgebliches Datum und Regel eines Eintrags und das Ziel jedes Formfaktors lesen.",
+		"intro": "Jeder Formfaktor eines Eintrags erhält einen Status, ermittelt aus der Ziel-API seines letzten Produktions-Bundles und den geltenden Regeln von Google Play. Ein Eintrag zeigt seinen dringendsten.",
+		"before": "Sie brauchen mindestens einen Eintrag im Portfolio.",
+		"steps": {
+			"counts": {
+				"title": "Zahlen lesen",
+				"text": "Oben im <ui>common:nav.portfolio</ui> steht eine Zahl pro Status, vom dringendsten zum am wenigsten dringenden: <ui>common:deadlineStatus.overdue</ui>, <ui>common:deadlineStatus.due</ui>, <ui>common:deadlineStatus.update_blocked</ui> und weiter bis <ui>common:deadlineStatus.compliant</ui>. Wählen Sie eine Zahl, um nur diese Einträge zu zeigen."
+			},
+			"column": {
+				"title": "Zeile lesen",
+				"text": "Die Spalte <ui>portfolio:table.status</ui> zeigt den Status jedes Eintrags. Daneben nennt die Datumsspalte das maßgebliche Datum, die verbleibenden Tage und die Regel, aus der es stammt."
+			},
+			"open": {
+				"title": "Eintrag öffnen",
+				"text": "Wählen Sie den Namen eines Eintrags, um seine Seite zu öffnen."
+			},
+			"header": {
+				"title": "Kopfzeile lesen",
+				"text": "Unter dem Namen steht, welcher Formfaktor den Status bestimmt und warum, mit dem maßgeblichen Datum und der Regelversion, aus der es stammt."
+			},
+			"targets": {
+				"title": "Jeden Formfaktor lesen",
+				"text": "Der Bereich <ui>listing:overview.targetsTitle</ui> zeigt für jeden Formfaktor den eigenen Status, seine Ziel-API im Vergleich zum Level, das die Regel verlangt, und den nächsten Zyklus, sobald Google einen angekündigt hat."
+			},
+			"help": {
+				"title": "Nachlesen, wie Status funktionieren",
+				"text": "Wählen Sie <ui>common:helpTopics.statuses</ui>: Dort steht jeder Status, was er bedeutet und was zu tun ist."
+			}
+		},
+		"live": {
+			"portfolio": "Wählen Sie in der Navigation <ui>common:nav.portfolio</ui>.",
+			"empty": "Ihr Portfolio enthält noch keinen Eintrag, also gibt es keinen Status zu lesen. Fügen Sie zuerst einen Eintrag hinzu oder importieren Sie eine CSV-Datei."
+		},
+		"liveTitle": {
+			"portfolio": "Portfolio öffnen",
+			"empty": "Noch nichts zu lesen"
+		},
+		"trouble": "Ein Eintrag zeigt <ui>common:deadlineStatus.unverified</ui> an. SDKDue fehlt seine Ziel-API: Bearbeiten Sie den Eintrag und tragen Sie sie ein. Ausgenommen und Verlängert beruhen auf Ihrer Bestätigung, und die Seite weist darauf hin.",
+		"result": "Sie sehen, welche Einträge zuerst Arbeit brauchen und warum."
+	},
+	"record-an-extension": {
+		"metaTitle": "Ziel-API-Verlängerung der Play Console erfassen | SDKDue",
+		"metaDescription": "Erfassen Sie die in der Play Console beantragte Verlängerung: Regel, Stand und Enddatum wählen, bestätigen, und SDKDue verschiebt die Frist entsprechend.",
+		"intro": "Google Play lässt Sie in der Play Console mehr Zeit beantragen, um eine Ziel-API-Regel zu erfüllen. SDKDue kann die Play Console nicht einsehen, daher erfassen Sie jeden Antrag hier. Eine genehmigte Verlängerung verschiebt das maßgebliche Datum auf ihr Ende, sobald Sie sie bestätigen.",
+		"before": "Sie brauchen den Eintrag im Portfolio und aus der Play Console den Stand der Verlängerung sowie den Tag, an dem eine genehmigte endet.",
+		"steps": {
+			"open": {
+				"title": "Eintrag öffnen",
+				"text": "Wählen Sie im <ui>common:nav.portfolio</ui> den Namen des Eintrags."
+			},
+			"tab": {
+				"title": "Verlängerungen öffnen",
+				"text": "Wählen Sie den Tab <ui>listing:tabs.extensions</ui>. Er listet jeden Formfaktor mit den dafür erfassten Verlängerungen."
+			},
+			"add": {
+				"title": "Erfassung beginnen",
+				"text": "Wählen Sie <ui>listing:extensions.add</ui> beim Formfaktor, für den die Verlängerung gilt."
+			},
+			"details": {
+				"title": "Verlängerung beschreiben",
+				"text": "Füllen Sie die Felder <ui>listing:extensions.form.rule</ui> und <ui>listing:extensions.form.state</ui> aus. Tragen Sie bei einer genehmigten Verlängerung im Feld <ui>listing:extensions.form.until</ui> das Datum ein, das die Play Console zeigt."
+			},
+			"confirm": {
+				"title": "Bestätigen",
+				"text": "Setzen Sie das Häkchen bei „<ui>listing:extensions.form.confirmed</ui>“. Eine genehmigte Verlängerung zählt erst nach der Bestätigung, und SDKDue hält fest, wer sie wann bestätigt hat."
+			},
+			"save": {
+				"title": "Angaben speichern",
+				"text": "Wählen Sie <ui>listing:extensions.form.submit</ui>. Status und maßgebliches Datum passen sich sofort an."
+			}
+		},
+		"live": {
+			"empty": "Ihr Portfolio enthält noch keinen Eintrag. Fügen Sie zuerst einen Eintrag hinzu und erfassen Sie dann seine Verlängerung.",
+			"rule": "Wählen Sie im Feld <ui>listing:extensions.form.rule</ui> eine Regel. Die Liste enthält die veröffentlichten Regeln dieses Formfaktors.",
+			"state": "Wählen Sie im Feld <ui>listing:extensions.form.state</ui> den Stand, den die Play Console zeigt.",
+			"until": "Tragen Sie im Feld <ui>listing:extensions.form.until</ui> den letzten Tag der genehmigten Verlängerung ein."
+		},
+		"liveTitle": {
+			"empty": "Noch nichts zu erfassen",
+			"rule": "Regel wählen",
+			"state": "Stand wählen",
+			"until": "Enddatum eintragen"
+		},
+		"trouble": "Der Status ändert sich nach dem Speichern nicht. Prüfen Sie, ob die Verlängerung genehmigt und bestätigt ist und ein Enddatum hat. Meldet das Fenster, dass es keine Regel zum Verlängern gibt, hat dieser Formfaktor noch keine veröffentlichte Regel.",
+		"result": "Die Verlängerung ist erfasst. Sobald sie genehmigt und bestätigt ist, rückt das maßgebliche Datum auf ihr Ende, und der Eintrag wird als verlängert angezeigt."
+	},
+	"add-upgrade-evidence": {
+		"metaTitle": "Nachweis für ein Ziel-API-Upgrade hinzufügen | SDKDue",
+		"metaDescription": "Belegen Sie, dass die Ziel-API einer App angehoben wurde: Pull-Request, Release-Notes oder Build-Link mit Notiz und gezeigtem API-Level beim Eintrag ablegen.",
+		"intro": "Ein Nachweis ist ein Link oder eine Notiz, die zeigt, dass eine Ziel-API angehoben wurde: ein Pull-Request, Release-Notes, ein Build oder eine Seite der Play Console. Das Ausnahmeregister zeigt neben jedem Status den neuesten Nachweis, für Kunden oder Prüfer.",
+		"before": "Sie brauchen den Eintrag im Portfolio und einen https-Link oder eine kurze Notiz.",
+		"steps": {
+			"open": {
+				"title": "Eintrag öffnen",
+				"text": "Wählen Sie im <ui>common:nav.portfolio</ui> den Namen des Eintrags."
+			},
+			"tab": {
+				"title": "Nachweise öffnen",
+				"text": "Wählen Sie den Tab <ui>listing:tabs.evidence</ui>."
+			},
+			"add": {
+				"title": "Erfassung beginnen",
+				"text": "Wählen Sie <ui>listing:evidence.add</ui>."
+			},
+			"details": {
+				"title": "Nachweis beschreiben",
+				"text": "Wählen Sie unter <ui>listing:evidence.form.kind</ui>, um welche Art von Nachweis es sich handelt. Tragen Sie dann im Feld <ui>listing:evidence.form.url</ui> einen Link (nur https), im Feld <ui>listing:evidence.form.note</ui> eine Notiz oder beides ein. Zeigt der Nachweis ein Level, tragen Sie es im Feld <ui>listing:evidence.form.targetSdk</ui> ein."
+			},
+			"save": {
+				"title": "Nachweis speichern",
+				"text": "Wählen Sie unten im Fenster <ui>listing:evidence.form.submit</ui>. Der Nachweis zeigt den Tag, an dem er hinzugefügt wurde. SDKDue speichert den Link als Text und öffnet ihn nie."
+			}
+		},
+		"live": {
+			"empty": "Ihr Portfolio enthält noch keinen Eintrag. Fügen Sie zuerst einen Eintrag hinzu und dann seinen Nachweis.",
+			"kind": "Wählen Sie unter <ui>listing:evidence.form.kind</ui>, welche Art von Nachweis es ist.",
+			"link": "Fügen Sie im Feld <ui>listing:evidence.form.url</ui> einen Link ein, der mit https beginnt, oder schreiben Sie stattdessen im Feld <ui>listing:evidence.form.note</ui> eine Notiz.",
+			"level": "Zeigt der Nachweis die neue Ziel-API, tragen Sie sie im Feld <ui>listing:evidence.form.targetSdk</ui> ein."
+		},
+		"liveTitle": {
+			"empty": "Noch nichts zu ergänzen",
+			"kind": "Art wählen",
+			"link": "Link oder Notiz hinzufügen",
+			"level": "Gezeigtes Level eintragen"
+		},
+		"trouble": "Der Link wird abgelehnt. Prüfen Sie, ob er mit https:// beginnt. Ein Nachweis braucht einen Link, eine Notiz oder beides.",
+		"result": "Der Nachweis steht beim Eintrag und im nächsten Register, das Sie exportieren."
+	},
+	"set-reminder-stages-and-a-channel": {
+		"metaTitle": "Erinnerungsstufen und einen Kanal festlegen | SDKDue",
+		"metaDescription": "Legen Sie fest, wie viele Tage vor jeder Frist SDKDue Sie erinnert, und fügen Sie einen Kanal hinzu: E-Mail, Slack, Discord, Telegram oder Webhook.",
+		"intro": "Erinnerungen gehen eine festgelegte Anzahl von Tagen vor dem maßgeblichen Datum jedes Eintrags und am Stichtag selbst hinaus, morgens in der Zeitzone Ihres Kontos. Solange ein Eintrag nach seinem Datum überfällig bleibt, kommen sie im gewählten Abstand erneut. Eine Nachricht pro Kanal listet jeden Eintrag, der eine Stufe erreicht hat. Sie gehen an die E-Mail-Adresse Ihres Kontos und an die Kanäle, die Sie hinzufügen.",
+		"before": "Damit eine Erinnerung gesendet wird, brauchen Sie mindestens einen Eintrag mit maßgeblichem Datum.",
+		"steps": {
+			"open": {
+				"title": "Erinnerungseinstellungen öffnen",
+				"text": "Wählen Sie in der Navigation <ui>common:nav.reminders</ui>."
+			},
+			"switch": {
+				"title": "Erinnerungen einschalten",
+				"text": "Achten Sie darauf, dass der Schalter <ui>settings:reminders.enabled</ui> eingeschaltet ist. Darunter steht, wann Erinnerungen in Ihrer Zeitzone gesendet werden."
+			},
+			"stages": {
+				"title": "Stufen wählen",
+				"text": "Unter <ui>settings:reminders.stages.legend</ui> ist jede Stufe eine Anzahl von Tagen vor dem Datum. Tragen Sie im Feld <ui>settings:reminders.stages.addLabel</ui> eine Zahl ein und wählen Sie <ui>settings:reminders.stages.add</ui>, oder entfernen Sie eine Stufe mit ihrem Kreuz. Mit <ui>settings:reminders.stages.restore</ui> kehren die Standardwerte zurück."
+			},
+			"save": {
+				"title": "Plan speichern",
+				"text": "Wählen Sie unten auf der Seite <ui>common:actions.save</ui>. Die Schaltfläche erscheint, sobald sich etwas geändert hat."
+			},
+			"channels": {
+				"title": "Kanäle öffnen",
+				"text": "Wählen Sie in der Navigation <ui>common:nav.channels</ui> oder auf der Erinnerungsseite <ui>settings:reminders.channels</ui>."
+			},
+			"add": {
+				"title": "Kanal hinzufügen",
+				"text": "Wählen Sie <ui>channels:add</ui>."
+			},
+			"details": {
+				"title": "Kanal beschreiben",
+				"text": "Wählen Sie im Feld <ui>channels:form.type</ui> die Kanalart, tragen Sie im Feld <ui>channels:form.name</ui> einen Namen ein und geben Sie an, wohin er sendet: E-Mail-Adressen, eine Slack- oder Discord-Webhook-Adresse, ein Telegram-Bot-Token mit Chat oder eine Webhook-URL."
+			},
+			"create": {
+				"title": "Kanal anlegen",
+				"text": "Wählen Sie <ui>channels:form.add</ui>. Ein Webhook-Kanal zeigt danach einmalig sein Signaturgeheimnis: Kopieren Sie es, bevor Sie das Fenster schließen."
+			}
+		},
+		"live": {
+			"type": "Wählen Sie im Feld <ui>channels:form.type</ui> die Kanalart.",
+			"name": "Tragen Sie im Feld <ui>channels:form.name</ui> einen Namen ein, an dem Sie den Kanal wiedererkennen, und geben Sie dann an, wohin er sendet."
+		},
+		"liveTitle": {
+			"type": "Kanalart wählen",
+			"name": "Kanal benennen"
+		},
+		"trouble": "Es kommt keine Erinnerung an. Prüfen Sie, ob der Schalter <ui>settings:reminders.enabled</ui> eingeschaltet ist und ob das maßgebliche Datum eines Eintrags auf einer Ihrer Stufen liegt. Wählen Sie bei einem Kanal <ui>channels:test.button</ui>, um zu prüfen, ob er Nachrichten empfängt.",
+		"result": "Erinnerungen gehen zu Ihren Stufen hinaus, an die E-Mail-Adresse Ihres Kontos und an den Kanal, den Sie hinzugefügt haben."
+	},
+	"push-from-ci-with-an-api-key": {
+		"metaTitle": "Releases per API-Schlüssel aus der CI melden | SDKDue",
+		"metaDescription": "Erstellen Sie einen API-Schlüssel mit Vollzugriff, hinterlegen Sie ihn als Secret im Build-System und melden Sie Ziel-API und Versionscode jedes Releases.",
+		"intro": "Ihre Build-Pipeline kann SDKDue die Ziel-API und den Versionscode jedes Produktions-Releases melden, sodass Status und Erinnerungen Ihren Releases folgen, ohne dass jemand sie eintippt.",
+		"before": "Sie brauchen Zugriff auf die Secrets Ihres Build-Systems.",
+		"steps": {
+			"open": {
+				"title": "API-Schlüssel öffnen",
+				"text": "Wählen Sie in der Navigation <ui>common:nav.apiKeys</ui>."
+			},
+			"create": {
+				"title": "Schlüssel erstellen",
+				"text": "Wählen Sie <ui>apiKeys:create.button</ui>, füllen Sie das Feld <ui>apiKeys:create.nameLabel</ui> aus, wählen Sie die Option <ui>apiKeys:permissions.full</ui> unter <ui>apiKeys:permissions.scope</ui> und dann <ui>apiKeys:create.submit</ui>."
+			},
+			"copy": {
+				"title": "Schlüssel jetzt kopieren",
+				"text": "Wählen Sie <ui>apiKeys:create.copy</ui>, speichern Sie den Schlüssel als Secret Ihres Build-Systems und wählen Sie dann <ui>apiKeys:create.done</ui>. Er wird nur einmal angezeigt."
+			},
+			"pipeline": {
+				"title": "Pipeline-Schritt hinzufügen",
+				"text": "Wählen Sie <ui>apiKeys:docsLink</ui>. Kopieren Sie unter „<ui>apiKeys:docs.ci.heading</ui>“ den Schritt in Ihre Pipeline, nach dem Job, der das Bundle zu Google Play hochlädt, und füllen Sie seine Variablen aus."
+			}
+		},
+		"live": {
+			"name": "Geben Sie im Feld <ui>apiKeys:create.nameLabel</ui> einen Namen ein, der sagt, wo der Schlüssel verwendet wird, etwa den Namen Ihrer Pipeline.",
+			"scope": "Wählen Sie die Option <ui>apiKeys:permissions.full</ui>: Die Pipeline schreibt jedes Release.",
+			"submit": "Wählen Sie <ui>apiKeys:create.submit</ui>.",
+			"docs": "Wählen Sie <ui>apiKeys:docsLink</ui>."
+		},
+		"liveTitle": {
+			"name": "Schlüssel benennen",
+			"scope": "Schreiben erlauben",
+			"submit": "Schlüssel anlegen",
+			"docs": "API-Dokumentation öffnen"
+		},
+		"trouble": "Die Pipeline erhält 401 oder 403. Ein 401 bedeutet, dass der Schlüssel fehlt, widerrufen oder abgelaufen ist. Ein 403 bedeutet, dass der Schlüssel vielleicht nur lesen darf: Erstellen Sie einen mit der Berechtigung <ui>apiKeys:permissions.full</ui>.",
+		"result": "Jedes Release aktualisiert jetzt die Ziel-API und den Versionscode seines Eintrags, und der Status folgt."
+	},
+	"export-the-exception-register": {
+		"metaTitle": "Ausnahmeregister für Ziel-APIs exportieren | SDKDue",
+		"metaDescription": "Exportieren Sie ein kundenfertiges Register der nicht konformen Google-Play-Ziele: warum, bis wann, wer es behebt und der letzte Nachweis, als CSV oder PDF.",
+		"intro": "Das Ausnahmeregister listet jedes nicht konforme Ziel der aktuellen Ansicht: warum, bis wann, wer es behebt und den neuesten Nachweis, mit dem Regelwerk, gegen das geprüft wurde. Es lässt sich als CSV oder als PDF-Dokument exportieren.",
+		"before": "Sie brauchen Einträge im Portfolio.",
+		"steps": {
+			"filter": {
+				"title": "Inhalt wählen",
+				"text": "Nutzen Sie im <ui>common:nav.portfolio</ui> die <ui>portfolio:actions.filters</ui> und die Statuszahlen, um die Einträge zu zeigen, die das Register abdecken soll. Kunde, Entwicklerkonto, Formfaktor und Status werden übernommen."
+			},
+			"open": {
+				"title": "Export öffnen",
+				"text": "Wählen Sie <ui>portfolio:actions.export</ui>."
+			},
+			"format": {
+				"title": "Format wählen",
+				"text": "Wählen Sie unter <ui>portfolio:register.format.label</ui> die Option <ui>portfolio:register.format.csv</ui> zum Weiterbearbeiten oder <ui>portfolio:register.format.pdf</ui> zum Versenden."
+			},
+			"prepared-for": {
+				"title": "Empfänger angeben",
+				"text": "Tragen Sie bei Bedarf im Feld <ui>portfolio:register.preparedFor</ui> etwa den Namen des Kunden ein. Unter <ui>portfolio:register.filtersLabel</ui> stehen die Filter, die das Register verwendet."
+			},
+			"download": {
+				"title": "Herunterladen",
+				"text": "Wählen Sie <ui>portfolio:register.export.csv</ui> oder <ui>portfolio:register.export.pdf</ui>. Die Datei wird sofort heruntergeladen."
+			}
+		},
+		"live": {
+			"portfolio": "Wählen Sie in der Navigation <ui>common:nav.portfolio</ui>.",
+			"empty": "Ihr Portfolio enthält noch keinen Eintrag, das Register wäre also leer. Fügen Sie zuerst Einträge hinzu oder importieren Sie sie.",
+			"filters": "Unter <ui>portfolio:register.filtersLabel</ui> stehen die Filter, die das Register verwendet. Suche, verantwortliche Person und Archivansicht schränken es nicht ein."
+		},
+		"liveTitle": {
+			"portfolio": "Portfolio öffnen",
+			"empty": "Noch nichts zu exportieren",
+			"filters": "Filter prüfen"
+		},
+		"trouble": "Im Register fehlen Einträge. Setzen Sie die Filter zurück, bevor Sie den Export öffnen.",
+		"result": "Das Register ist heruntergeladen, mit den verwendeten Filtern und dem Regelwerk hinter jedem Status."
+	}
+}

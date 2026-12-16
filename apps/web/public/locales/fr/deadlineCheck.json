@@ -1,0 +1,75 @@
+{
+	"meta": {
+		"title": "Échéance du niveau d'API cible Google Play | SDKDue",
+		"description": "Vérifiez jusqu'à trois applis Android face aux règles d'API cible de Google Play : statut, niveau requis et échéance par format d'appareil, gratuitement."
+	},
+	"breadcrumb": {
+		"home": "Accueil",
+		"page": "Vérification d'échéance"
+	},
+	"hero": {
+		"eyebrow": "Vérification gratuite",
+		"title": "Vérifiez l'échéance de votre niveau d'API cible",
+		"lede": "Saisissez jusqu'à trois applis avec leur format d'appareil et leur niveau d'API cible. La réponse s'appuie sur les règles publiées de Google Play dès la saisie, et rien de ce que vous saisissez ne quitte cette page."
+	},
+	"form": {
+		"title": "Vos applis",
+		"intro_one": "Vérifiez jusqu'à {{count}} appli à la fois. Indiquez le niveau d'API cible de la version que vos utilisateurs installent aujourd'hui.",
+		"intro_many": "Vérifiez jusqu'à {{count}} applis à la fois. Indiquez le niveau d'API cible de la version que vos utilisateurs installent aujourd'hui.",
+		"intro_other": "Vérifiez jusqu'à {{count}} applis à la fois. Indiquez le niveau d'API cible de la version que vos utilisateurs installent aujourd'hui.",
+		"app": "Appli {{index}}",
+		"name": "Nom de l'appli (facultatif)",
+		"formFactor": "Format d'appareil",
+		"level": "Niveau d'API cible",
+		"levelHint": "Le targetSdkVersion de votre dernière version de production.",
+		"levelError": "Saisissez un nombre entier de {{min}} à {{max}}.",
+		"add": "Ajouter une appli",
+		"remove": "Retirer",
+		"removeLabel": "Retirer l'appli {{index}}",
+		"limit_one": "Vous pouvez vérifier jusqu'à {{count}} appli à la fois.",
+		"limit_many": "Vous pouvez vérifier jusqu'à {{count}} applis à la fois.",
+		"limit_other": "Vous pouvez vérifier jusqu'à {{count}} applis à la fois."
+	},
+	"results": {
+		"title": "Résultats",
+		"empty": "Saisissez un niveau d'API cible pour voir où en est l'appli.",
+		"newUpdate": "Exigé des nouvelles applis et mises à jour",
+		"existing": "Reste visible aux nouveaux utilisateurs dès",
+		"inForceSince": "En vigueur depuis le",
+		"takesEffect": "Prend effet le",
+		"level": "API {{level}}",
+		"notPublished": "Non publié",
+		"meaning": {
+			"overdue": "Sous le niveau exigé des applis existantes : Google Play masque déjà cette appli aux nouveaux utilisateurs des versions récentes d'Android et refuse les mises à jour sous l'API {{level}}.",
+			"update_blocked": "Encore visible aux nouveaux utilisateurs, mais Google Play refuse toute mise à jour sous l'API {{level}} : relevez le niveau d'API cible avant votre prochaine version.",
+			"due": "Une règle publiée prend effet le {{date}} : relevez le niveau d'API cible à l'API {{level}} et publiez une mise à jour avant cette date.",
+			"compliant": "Respecte toutes les règles publiées pour ce format d'appareil ; maintenez le niveau d'API cible à jour à chaque cycle annuel.",
+			"no_rule": "Aucune règle publiée n'est encore enregistrée pour ce format d'appareil ; les règles sont en cours de vérification, consultez les pages de Google ci-dessous.",
+			"other": "Ce résultat ne peut pas être confirmé à partir des règles publiées ; consultez les pages de Google ci-dessous."
+		}
+	},
+	"rules": {
+		"checkedOn": "Règles vérifiées le {{date}}.",
+		"basis": "Les résultats appliquent les règles publiées de Google Play, sans exemption ni prolongation. SDKDue suit les échéances et envoie des rappels ; il ne décide pas de ce que Google Play accepte.",
+		"sources": "Pages de Google",
+		"verifying": "Les règles sont en cours de vérification : aucun résultat n'est encore affiché. Les pages de Google ci-dessous indiquent les exigences actuelles."
+	},
+	"save": {
+		"title": "Gardez ces applis et recevez des rappels",
+		"body": "Enregistrez-les dans un compte gratuit pour suivre chaque échéance et recevoir des rappels par e-mail avant la prochaine.",
+		"open": "Enregistrer dans un compte gratuit",
+		"packageIntro": "Une fiche a besoin de son nom de package : l'ID d'application de votre fichier de build.",
+		"packageName": "Nom de package de {{app}}",
+		"packageHint": "Par exemple com.example.app.",
+		"packageError": {
+			"required": "Saisissez le nom de package.",
+			"format": "Utilisez au moins deux parties séparées par des points, chacune commençant par une lettre, par exemple com.example.app.",
+			"duplicate": "Chaque appli a besoin de son propre nom de package."
+		},
+		"privacy": "Les applis restent dans cet onglet du navigateur jusqu'à votre connexion, puis deviennent des fiches de votre portefeuille. D'ici là, elles ne figurent pas dans l'adresse et ne sont pas envoyées à notre serveur.",
+		"storageFailed": "Ce navigateur n'a pas permis à la page de garder les applis. Inscrivez-vous, puis ajoutez-les depuis votre tableau de bord.",
+		"continueSignup": "Continuer vers l'inscription",
+		"continueDashboard": "Continuer vers votre tableau de bord",
+		"cancel": "Annuler"
+	}
+}

@@ -1,0 +1,60 @@
+# Disposable SEO gate (`make seo-check`): the web image built from the working
+# tree, a stub for the API upstream nginx resolves at start, and the raw-HTML
+# crawler (scripts/seo-audit.mjs). No database, no secrets, no host ports, no
+# fixed container names; the network is internal.
+# Default project name; the Makefile passes the same or a more specific -p.
+name: sdkdue-qa-seo
+services:
+  server:
+    image: node:22-slim
+    command: [node, -e, "require('http').createServer((q, s) => { s.writeHead(503); s.end(); }).listen(4000)"]
+  # A hashed asset from a "previous build" already in the retained-assets volume
+  # (docker/40-retain-assets.sh): it must still answer after the new image starts.
+  previous-build:
+    image: node:22-slim
+    command: [sh, -ec, 'mkdir -p /retained/assets && printf "body{color:red}" > /retained/assets/index-SEOGATE0.css && printf "export{};" > /retained/assets/index-SEOGATE0.js']
+    volumes: [retained:/retained]
+  web:
+    image: ${QA_PREFIX:-sdkdue-qa}-seo-web
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.web
+      target: qa-runtime
+      args:
+        VITE_APP_URL: '${SEO_SITE_URL:-http://web}'
+    depends_on:
+      server: {condition: service_started}
+      previous-build: {condition: service_completed_successfully}
+    volumes: [retained:/var/cache/sdkdue]
+    healthcheck:
+      test: [CMD-SHELL, 'wget -q -O /dev/null http://127.0.0.1/ || exit 1']
+      interval: 1s
+      retries: 30
+  crawler:
+    image: node:22-slim
+    command: [node, /gate/seo-audit.mjs, --base, http://web, --site, '${SEO_SITE_URL:-http://web}', --out, /evidence/seo-audit.json]
+    volumes:
+      - ../scripts:/gate:ro
+      - ../artifacts/seo:/evidence
+    depends_on:
+      web: {condition: service_healthy}
+  # Lab budgets (make seo-lab): Playwright Chromium, 4x CPU, Fast 4G.
+  lab:
+    image: ${QA_PREFIX:-sdkdue-qa}-seo-browser
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.browser
+    command: [node, /e2e/qa/seo-lab.mjs]
+    environment:
+      QA_LAB_FILE: '${QA_LAB_FILE:-seo-lab-budgets.json}'
+    volumes:
+      - ../tests/qa:/e2e/qa:ro
+      - ../artifacts/seo:/evidence
+    shm_size: 1gb
+    depends_on:
+      web: {condition: service_healthy}
+volumes:
+  retained:
+networks:
+  default:
+    internal: true

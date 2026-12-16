@@ -1,0 +1,354 @@
+{
+	"toc": "On this page",
+	"eyebrow": "Legal",
+	"lastUpdated": "Last updated: {{date}}",
+	"terms": {
+		"meta": {
+			"title": "Terms of Use: SDKDue deadline tracking",
+			"description": "The terms for using SDKDue: what the service does and does not do, API keys, acceptable use, liability and termination."
+		},
+		"title": "Terms of Use",
+		"intro": "These Terms of Use (“Terms”) govern your use of SDKDue (“SDKDue”, “the Service”), a hosted service operated by {{operator}} (“we”, “us”). SDKDue keeps a record of the Google Play listings you enter, tracks them against the target API level requirements, reminds you before a requirement applies and exports a register of the results. By creating an account or using the Service you agree to these Terms.",
+		"sections": {
+			"acceptance": {
+				"title": "Agreement",
+				"body": [
+					"By creating an account or using the Service you confirm that you can enter into a binding contract and that you accept these Terms and the Privacy Policy. If you use SDKDue for a company or a client, you confirm that you may accept these Terms for them.",
+					"If you do not agree, do not use the Service."
+				]
+			},
+			"service": {
+				"title": "What SDKDue does",
+				"body": [
+					"SDKDue stores the listings, form factors, target API levels, extensions, exemptions and evidence you enter or import, computes a deadline status for each of them, sends the reminders you set up and produces register exports.",
+					"SDKDue tracks and reminds. It does not connect to Google Play Console, does not submit or change anything in Google Play and does not change what Google decides about your apps, your extension requests or your exemptions."
+				]
+			},
+			"statuses": {
+				"title": "Rule data and statuses",
+				"body": [
+					"Every status is computed from rule data that we check against Google's published pages on a date shown with each rule, and from the information you enter and confirm. Google can change its requirements, its dates or its pages at any time, and our rule data can lag behind such a change.",
+					"A status, a reminder or an export is an aid for your own planning, not advice and not a guarantee of compliance. We do not guarantee that a listing stays visible, that an update is accepted or that an extension or an exemption is granted. Check Google's own notices and your Play Console before you rely on a date."
+				]
+			},
+			"accounts": {
+				"title": "Your account",
+				"body": [
+					"You need an account to use the dashboard. Give a valid email address, keep your password secure and do not share your account.",
+					"You are responsible for everything done through your account, including changes made with your API keys or CSV imports. Tell us at once if you believe your account has been compromised."
+				]
+			},
+			"apiKeys": {
+				"title": "API keys",
+				"body": [
+					"You can create API keys to update listings from your own systems, for example from a build pipeline. A key is shown once when it is created; keep it secret, store it only where it is needed and revoke it at once if it may have been exposed.",
+					"Changes made with one of your keys count as changes made by you. We may limit the rate of requests to keep the Service available for everyone."
+				]
+			},
+			"acceptableUse": {
+				"title": "Acceptable use",
+				"body": [
+					"Use the Service lawfully and only for your own portfolio or the portfolios you manage. You must not:"
+				],
+				"items": [
+					"Enter personal data, such as owner or recipient email addresses, that you are not allowed to share with us.",
+					"Add reminder destinations or recipients that you do not control or are not allowed to contact.",
+					"Send requests designed to overload the Service, its API or a destination you configure.",
+					"Try to gain access to other accounts, to our systems or to data that is not yours.",
+					"Resell or sublicense the Service, or copy its rule data in bulk to offer it elsewhere.",
+					"Upload unlawful, infringing or malicious content."
+				],
+				"note": "The limits on reselling and copying above apply to this hosted service. They do not limit the rights that the license of the SDKDue source code gives you."
+			},
+			"yourContent": {
+				"title": "Your content",
+				"body": [
+					"You keep ownership of the listings, notes, evidence links and other content you add (“Your Content”). You allow us to store and process Your Content only to provide the Service to you.",
+					"You are responsible for the accuracy of Your Content and for having the right to enter it, including the names and email addresses of the people you add."
+				]
+			},
+			"thirdParty": {
+				"title": "Third-party services",
+				"body": [
+					"Reminders sent to Slack, Discord, Telegram, a webhook or an email inbox are delivered by those services under their own terms. We are not responsible for how a third-party service handles a message after we hand it over, or for its outages."
+				]
+			},
+			"availability": {
+				"title": "Availability and changes to the Service",
+				"body": [
+					"We work to keep the Service available and reminders on time, but we do not promise uninterrupted service. Maintenance, outages and delays at email or messaging providers can delay or prevent a reminder.",
+					"Do not rely on SDKDue as your only check before a deadline. We may change or remove features; if a change materially reduces the Service, we will tell you in advance."
+				]
+			},
+			"disclaimers": {
+				"title": "Disclaimers",
+				"body": [
+					"To the extent the law allows, the Service is provided “as is” and “as available”, without warranties of any kind, express or implied, including fitness for a particular purpose, accuracy of rule data and non-infringement."
+				]
+			},
+			"liability": {
+				"title": "Limitation of liability",
+				"body": [
+					"To the extent the law allows, {{operatorName}} is not liable for indirect, incidental, special or consequential damages, or for lost profits, revenue, data or goodwill, including losses caused by a listing being hidden or an update being rejected.",
+					"To the extent the law allows, our total liability for all claims relating to the Service is limited to the amount you paid us for the Service in the 12 months before the claim.",
+					"Nothing in these Terms limits liability that cannot be limited under the applicable law."
+				]
+			},
+			"termination": {
+				"title": "Termination",
+				"body": [
+					"You can stop using the Service at any time and delete your account in Preferences, as described in the Privacy Policy.",
+					"We may suspend or close your account if you breach these Terms, if the law requires it or if we discontinue the Service. When an account is closed, its data is deleted as described in the Privacy Policy."
+				]
+			},
+			"trademarks": {
+				"title": "Non-affiliation and trademarks",
+				"body": [
+					"SDKDue is not affiliated with, endorsed by or sponsored by Google. Google Play and Android are trademarks of Google LLC.",
+					"Other names and marks mentioned on SDKDue belong to their owners and are used only to describe what the Service works with."
+				]
+			},
+			"changes": {
+				"title": "Changes to these Terms",
+				"body": [
+					"We may update these Terms. When we do, we change the “Last updated” date above, and for material changes we tell you in advance by email or in the dashboard. If you keep using the Service after a change takes effect, you accept the updated Terms."
+				]
+			},
+			"governingLaw": {
+				"title": "Governing law and disputes",
+				"body": [
+					"These Terms are governed by the laws of the country where we are established{{inCountry}}. Before starting any formal proceedings, please contact us so that we can try to resolve the matter informally.",
+					"Nothing in these Terms takes away the mandatory consumer rights you have under the law of the country where you live."
+				]
+			},
+			"contact": {
+				"title": "Contact",
+				"body": [
+					"{{operator}}. For questions about these Terms, write to:"
+				]
+			}
+		}
+	},
+	"privacy": {
+		"meta": {
+			"title": "Privacy Policy: what SDKDue collects and why",
+			"description": "Which personal data SDKDue processes, the processors involved only where configured, how long data is kept, and how to ask for access or deletion."
+		},
+		"title": "Privacy Policy",
+		"intro": "This Privacy Policy explains which personal data SDKDue processes when you visit the website or use the Service, why, who receives it, how long it is kept and which rights you have.",
+		"sections": {
+			"controller": {
+				"title": "Who is responsible",
+				"body": [
+					"SDKDue is operated by {{operator}} (“we”, “us”), the controller of the personal data described in this policy.",
+					"SDKDue is a hosted service that tracks Google Play target API level requirements for the listings you enter and reminds you before they apply. SDKDue is not affiliated with, endorsed by or sponsored by Google."
+				]
+			},
+			"dataWeCollect": {
+				"title": "Data we collect",
+				"body": [
+					"We process the following data:"
+				],
+				"items": [
+					"Account data: your name, email address, a one-way hash of your password (never the password itself), your time zone and language, and a record of each signed-in session with its IP address and browser details.",
+					"Listing data you enter or import: package names, titles, client and owner names, owner email addresses, target API levels, version codes and names, bundle dates, extension and exemption claims and who confirmed them, evidence links and notes, developer account labels and the change history of each listing.",
+					"Notification settings: the reminder channels you set up, such as extra email recipients, Slack, Discord or Telegram destinations and webhook addresses. Their secrets are encrypted at rest.",
+					"Reminder and export history: which reminders were sent, to which channel and with what result, and the register exports you made.",
+					"API keys: the name, a short visible prefix and a one-way hash of each key. The full key is shown to you once and never stored.",
+					"Support requests: the messages you send us and their status."
+				]
+			},
+			"notCollected": {
+				"title": "What we do not collect",
+				"body": [
+					"SDKDue stores no Google account credentials and does not connect to Google Play Console. Everything SDKDue knows about a listing comes from what you enter, import from a CSV file or send with an API key.",
+					"The deadline check on the public website runs in your browser. What you enter there stays in your browser until you save it to an account."
+				]
+			},
+			"howWeUse": {
+				"title": "How we use your data",
+				"body": [
+					"We use your data to:"
+				],
+				"items": [
+					"Provide the Service: store your listings, compute their statuses, send the reminders you set up and produce your exports.",
+					"Sign you in and keep your account secure.",
+					"Send service email: address verification, password reset, confirmation requests to the extra recipients and listing owners you add, and your reminders.",
+					"Answer support requests.",
+					"Detect and prevent abuse, fraud and technical problems."
+				]
+			},
+			"legalBases": {
+				"title": "Legal bases",
+				"body": [
+					"Where the GDPR or a similar law applies, we rely on these legal bases:"
+				],
+				"items": [
+					"Performance of a contract: to provide the Service you signed up for, including reminders and exports.",
+					"Legitimate interests: to secure the Service and prevent abuse. You can object at any time.",
+					"Legal obligation: to answer lawful requests from authorities.",
+					"Consent: for the confirmation that an extra recipient or a listing owner gives before receiving reminders."
+				]
+			},
+			"cookies": {
+				"title": "Cookies",
+				"body": [
+					"SDKDue uses one essential cookie, which keeps you signed in, and browser storage for your preferences. It uses no analytics, advertising or tracking cookies and does not count visits."
+				],
+				"cookiesLink": "Read the Cookie Policy"
+			},
+			"sharing": {
+				"title": "Processors and recipients",
+				"body": [
+					"We do not sell personal data. We share it only with these processors, each only where this deployment uses it, and only as far as needed:"
+				],
+				"items": [
+					"{{host}}: hosts the servers and the database that store your data.",
+					"Resend (Resend, Inc.): delivers SDKDue's email, such as verification, password reset, confirmations and reminders, where email sending is configured.",
+					"Destinations you choose: when you add Slack, Discord, Telegram or a webhook, your reminders are delivered there under that service's own terms.",
+					"Authorities: where the law requires us to disclose data."
+				]
+			},
+			"retention": {
+				"title": "How long we keep data",
+				"body": [
+					"We keep data only as long as it is needed:"
+				],
+				"items": [
+					"Account data, listings, notification settings, reminder and export history, API keys and support requests: until you delete them or your account is deleted.",
+					"Session records: until the session ends or expires.",
+					"Server logs: for a limited period, for security and troubleshooting."
+				]
+			},
+			"deletion": {
+				"title": "Deleting your data",
+				"body": [
+					"You can delete listings, notification channels and API keys yourself at any time in the dashboard, and your whole account in Preferences. If you cannot sign in, write to the address below from the email address of the account.",
+					"When an account is deleted, its listings, form factors, extensions, evidence, history, notification channels, reminder and export records, API keys and sessions are deleted with it. We act on a request without undue delay and within the period the law sets."
+				]
+			},
+			"yourRights": {
+				"title": "Your rights",
+				"body": [
+					"Depending on where you live, you can ask for access to your personal data, correction, deletion, restriction, a portable copy, and you can object to processing based on legitimate interests. California residents can ask what we collect and ask for deletion; we do not sell or share personal data for cross-context behavioural advertising in exchange for money.",
+					"To use these rights, write to us at the address below. You can also complain to the data protection authority where you live. We will not treat you differently for using your rights."
+				]
+			},
+			"security": {
+				"title": "Security",
+				"body": [
+					"Passwords and API keys are stored only as one-way hashes. Notification secrets are encrypted at rest with AES-256-GCM. Every connection to SDKDue uses HTTPS, and access to your data is limited to your account.",
+					"No system is perfectly secure, but we work to protect your data and to respond quickly to any incident."
+				]
+			},
+			"transfers": {
+				"title": "International transfers",
+				"body": [
+					"Some processors listed above, such as Resend, may process data outside your country, including in the United States. Where the law requires it, these transfers rely on safeguards such as standard contractual clauses, as set out in each processor's own terms."
+				]
+			},
+			"children": {
+				"title": "Children",
+				"body": [
+					"SDKDue is a service for app publishers and is not intended for children under 16. We do not knowingly collect their personal data. If you believe a child has given us personal data, contact us and we will delete it."
+				]
+			},
+			"changes": {
+				"title": "Changes to this policy",
+				"body": [
+					"We may update this Privacy Policy. When we do, we change the “Last updated” date above, and for material changes we take reasonable steps to tell you in advance."
+				]
+			},
+			"contact": {
+				"title": "Contact",
+				"body": [
+					"{{operator}}. For privacy questions or to use your rights, write to:"
+				]
+			}
+		}
+	},
+	"cookies": {
+		"meta": {
+			"title": "Cookie Policy: cookies and browser storage",
+			"description": "The one essential cookie and the browser storage SDKDue uses for sign-in, language, theme and the guides, and how to clear them. No analytics cookies."
+		},
+		"title": "Cookie Policy",
+		"intro": "This Cookie Policy lists the cookies and browser storage SDKDue uses, why, for how long, and how you can control them. Read it together with the Privacy Policy.",
+		"table": {
+			"headers": [
+				"Name",
+				"Set by",
+				"Purpose",
+				"Kind and duration"
+			],
+			"rows": {
+				"session": {
+					"purpose": "Essential: keeps you signed in. Over HTTPS the name starts with __Secure-.",
+					"duration": "Cookie, up to 3 days"
+				},
+				"theme": {
+					"purpose": "Remembers light or dark mode.",
+					"duration": "Local storage, until you clear it"
+				},
+				"language": {
+					"purpose": "Remembers the language you chose.",
+					"duration": "Local storage, until you clear it"
+				},
+				"guide": {
+					"purpose": "Remembers your progress in the in-app guides, per account. Only in the dashboard.",
+					"duration": "Local storage, until you sign out or clear it"
+				},
+				"sidebar": {
+					"purpose": "Remembers whether the dashboard sidebar is collapsed.",
+					"duration": "Local storage, until you clear it"
+				},
+				"deadlineCheck": {
+					"purpose": "Keeps the apps you entered in the deadline check while you sign up, so that they can be saved to your account. Nothing is sent to SDKDue until you save them.",
+					"duration": "Session storage, until the tab is closed or the apps are saved"
+				}
+			}
+		},
+		"sections": {
+			"what": {
+				"title": "Cookies and browser storage",
+				"body": [
+					"Cookies are small text files a website stores in your browser. Local storage and session storage are similar browser features: local storage keeps data until it is cleared, session storage until the tab is closed.",
+					"SDKDue uses one essential cookie to keep you signed in and browser storage for your preferences. It sets no analytics, advertising or tracking cookies."
+				]
+			},
+			"types": {
+				"title": "What SDKDue stores",
+				"body": [
+					"The table lists every cookie and storage key SDKDue can set. Keys that start with sdkdue belong to SDKDue."
+				]
+			},
+			"managing": {
+				"title": "Clearing cookies and storage",
+				"body": [
+					"You can delete cookies and clear browser storage in your browser settings. Deleting the session cookie signs you out."
+				]
+			},
+			"changes": {
+				"title": "Changes to this policy",
+				"body": [
+					"We update this Cookie Policy when the cookies or storage keys we use change, and change the “Last updated” date above when we do."
+				]
+			},
+			"contact": {
+				"title": "Contact",
+				"body": [
+					"{{operator}}. For questions about this Cookie Policy, write to:"
+				]
+			}
+		}
+	},
+	"operator": {
+		"details": "{{name}}, {{address}}, {{country}}",
+		"unnamed": {
+			"agent": "the person or organization behind this site",
+			"subject": "the person or organization behind this site",
+			"host": "This site's hosting provider, which the operator has not named"
+		},
+		"notice": "The operator of this site has not added its details: its name, address and contact address are missing here."
+	}
+}

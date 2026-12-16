@@ -1,0 +1,75 @@
+{
+	"meta": {
+		"title": "Plazo del nivel de API de destino en Google Play | SDKDue",
+		"description": "Comprueba hasta tres apps Android con las reglas de API de destino de Google Play: estado, API exigida y plazo por tipo de dispositivo, gratis en tu navegador."
+	},
+	"breadcrumb": {
+		"home": "Inicio",
+		"page": "Comprobación de plazos"
+	},
+	"hero": {
+		"eyebrow": "Comprobación gratuita",
+		"title": "Comprueba el plazo de tu nivel de API de destino",
+		"lede": "Introduce hasta tres apps con su tipo de dispositivo y su nivel de API de destino. La respuesta sale de las reglas publicadas de Google Play mientras escribes, y nada de lo que introduces sale de esta página."
+	},
+	"form": {
+		"title": "Tus apps",
+		"intro_one": "Comprueba hasta {{count}} app a la vez. Usa el nivel de API de destino de la versión que tus usuarios instalan hoy.",
+		"intro_many": "Comprueba hasta {{count}} apps a la vez. Usa el nivel de API de destino de la versión que tus usuarios instalan hoy.",
+		"intro_other": "Comprueba hasta {{count}} apps a la vez. Usa el nivel de API de destino de la versión que tus usuarios instalan hoy.",
+		"app": "Aplicación {{index}}",
+		"name": "Nombre de la app (opcional)",
+		"formFactor": "Tipo de dispositivo",
+		"level": "Nivel de API de destino",
+		"levelHint": "El targetSdkVersion de tu última versión de producción.",
+		"levelError": "Introduce un número entero de {{min}} a {{max}}.",
+		"add": "Añadir app",
+		"remove": "Quitar",
+		"removeLabel": "Quitar la aplicación {{index}}",
+		"limit_one": "Puedes comprobar hasta {{count}} app a la vez.",
+		"limit_many": "Puedes comprobar hasta {{count}} apps a la vez.",
+		"limit_other": "Puedes comprobar hasta {{count}} apps a la vez."
+	},
+	"results": {
+		"title": "Resultados",
+		"empty": "Introduce un nivel de API de destino para ver cómo está la app.",
+		"newUpdate": "Exigido a apps nuevas y actualizaciones",
+		"existing": "Visible para usuarios nuevos desde",
+		"inForceSince": "En vigor desde",
+		"takesEffect": "Entra en vigor el",
+		"level": "API {{level}}",
+		"notPublished": "No publicado",
+		"meaning": {
+			"overdue": "Por debajo del nivel que necesitan las apps existentes: Google Play ya oculta esta app a los usuarios nuevos de versiones recientes de Android y rechaza las actualizaciones por debajo de la API {{level}}.",
+			"update_blocked": "Sigue visible para usuarios nuevos, pero Google Play rechaza cualquier actualización por debajo de la API {{level}}; sube el nivel de API de destino antes de tu próxima versión.",
+			"due": "Una regla publicada entra en vigor el {{date}}: sube el nivel de API de destino a la API {{level}} y publica una actualización antes de esa fecha.",
+			"compliant": "Cumple todas las reglas publicadas para este tipo de dispositivo; mantén el nivel de API de destino al día en cada ciclo anual.",
+			"no_rule": "Aún no consta ninguna regla publicada para este tipo de dispositivo; las reglas se están verificando, así que consulta las páginas de Google más abajo.",
+			"other": "Este resultado no se puede confirmar con las reglas publicadas; consulta las páginas de Google más abajo."
+		}
+	},
+	"rules": {
+		"checkedOn": "Reglas comprobadas el {{date}}.",
+		"basis": "Los resultados aplican las reglas publicadas de Google Play sin exenciones ni prórrogas. SDKDue sigue los plazos y envía recordatorios; no decide lo que Google Play acepta.",
+		"sources": "Páginas de Google",
+		"verifying": "Las reglas se están verificando, así que aún no se muestra ningún resultado. Las páginas de Google de abajo indican los requisitos actuales."
+	},
+	"save": {
+		"title": "Guarda estas apps y recibe recordatorios",
+		"body": "Guárdalas en una cuenta gratuita para seguir cada plazo y recibir recordatorios por correo antes del siguiente.",
+		"open": "Guardar en una cuenta gratuita",
+		"packageIntro": "Una ficha necesita su nombre de paquete: el ID de aplicación de tu archivo de compilación.",
+		"packageName": "Nombre de paquete de {{app}}",
+		"packageHint": "Por ejemplo, com.example.app.",
+		"packageError": {
+			"required": "Introduce el nombre de paquete.",
+			"format": "Usa dos o más partes separadas por puntos, cada una empezando por una letra, como com.example.app.",
+			"duplicate": "Cada app necesita su propio nombre de paquete."
+		},
+		"privacy": "Las apps se quedan en esta pestaña del navegador hasta que inicias sesión y luego pasan a ser fichas de tu cartera. Hasta entonces no van en la dirección ni se envían a nuestro servidor.",
+		"storageFailed": "Este navegador no dejó que la página guardara las apps. Regístrate y añádelas después desde tu panel.",
+		"continueSignup": "Continuar al registro",
+		"continueDashboard": "Continuar a tu panel",
+		"cancel": "Cancelar"
+	}
+}

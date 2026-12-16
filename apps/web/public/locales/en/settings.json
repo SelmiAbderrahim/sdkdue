@@ -1,0 +1,121 @@
+{
+	"developerAccounts": {
+		"title": "Developer accounts",
+		"description": "Group listings by the Play Console developer account that publishes them. Each listing can carry one.",
+		"add": "Add developer account",
+		"empty": "No developer accounts yet.",
+		"loadError": "Developer accounts could not be loaded.",
+		"importHint": "A CSV import also creates the developer accounts named in its column",
+		"importLink": "Import listings",
+		"created": "Developer account added",
+		"saved": "Developer account saved",
+		"saveError": "The developer account could not be saved. Your changes are still here",
+		"table": {
+			"caption": "Developer accounts and the number of listings that use each",
+			"name": "Account",
+			"listings": "Listings",
+			"actions": "Manage"
+		},
+		"remove": {
+			"title": "Remove this developer account?",
+			"action": "Remove",
+			"actionFor": "Remove {{name}}",
+			"description_one": "“{{name}}” is used by {{count}} listing. The listing stays in your portfolio without a developer account, and its history records the change.",
+			"description_other": "“{{name}}” is used by {{count}} listings. The listings stay in your portfolio without a developer account, and each listing's history records the change.",
+			"descriptionUnused": "No listing uses “{{name}}”. Removing it changes no listing.",
+			"done": "Developer account removed",
+			"error": "The developer account could not be removed"
+		},
+		"form": {
+			"addTitle": "Add a developer account",
+			"editTitle": "Edit developer account",
+			"description": "Use the name your team knows this Play Console account by.",
+			"label": "Account name",
+			"playId": "Play developer ID",
+			"playIdHint": "The number Play Console shows as your developer ID: digits only, at most {{max}}. Kept for your reference.",
+			"create": "Add account",
+			"save": "Save account",
+			"saving": "Saving…",
+			"playIdInvalid": "Use digits only, at most {{max}}, as Play Console shows the developer ID."
+		},
+		"edit": "Edit",
+		"editFor": "Edit {{name}}",
+		"invalidPlayId": "This developer ID is not valid. Edit the account to correct or remove it.",
+		"listingsFor_one": "Show the {{count}} listing of {{name}} in the portfolio",
+		"listingsFor_other": "Show the {{count}} listings of {{name}} in the portfolio"
+	},
+	"reminders": {
+		"title": "Reminder settings",
+		"description": "SDKDue reminds you before each listing's governing date (the date of the rule the listing has to meet next), on the date itself, and after it while the listing stays overdue.",
+		"channels": "Choose where reminders go",
+		"loadError": "Reminder settings could not be loaded.",
+		"enabled": "Send reminders",
+		"enabledHint": "When this is off, no reminder is sent for any listing.",
+		"schedule": "Reminders are sent at {{time}} in your account time zone, {{zone}}.",
+		"ownerEmail": "Also email each listing’s owner",
+		"ownerEmailHint": "The owner email entered on a listing gets the same reminder as your channels.",
+		"saving": "Saving…",
+		"unsaved": "Unsaved changes",
+		"saved": "Reminder settings saved",
+		"saveError": "The reminder settings could not be saved. Your changes are still here",
+		"stages": {
+			"legend": "When to remind",
+			"hint": "Days before the governing date, from {{min}} to {{max}}; at most {{limit}} reminders per date.",
+			"chip_one": "{{count}} day before",
+			"chip_other": "{{count}} days before",
+			"remove_one": "Remove the reminder {{count}} day before",
+			"remove_other": "Remove the reminder {{count}} days before",
+			"empty": "No reminder stage left. Add at least one.",
+			"addLabel": "Days before the date",
+			"add": "Add reminder",
+			"restore": "Use the default stages",
+			"errorRange": "Enter a whole number of days from {{min}} to {{max}}.",
+			"errorDuplicate": "This reminder is already in the list.",
+			"errorFull": "You can keep at most {{limit}} reminders. Remove one first.",
+			"errorNone": "Keep at least one reminder stage.",
+			"dayOf": "On the date",
+			"dayOfHint": "A reminder on the date itself is always sent."
+		},
+		"owners": {
+			"title": "Listing owners",
+			"description": "An owner gets reminders for the listings they own only after confirming their address through a one-time link. Turn on “Also email each listing’s owner” above as well.",
+			"empty": "No listing has an owner email yet. Add one on a listing to see it here.",
+			"loadError": "Owner addresses could not be loaded.",
+			"listings": "Listings: {{listings}}",
+			"state": {
+				"unconfirmed": "Not confirmed",
+				"pending": "Link sent",
+				"confirmed": "Confirmed"
+			},
+			"when": {
+				"sent": "Sent {{date}}",
+				"confirmed": "Confirmed {{date}}"
+			},
+			"send": "Send confirmation link",
+			"resend": "Send the link again",
+			"sent": "Confirmation link sent. Reminders start once the owner confirms",
+			"sendError": "The confirmation link could not be sent",
+			"remove": "Remove confirmation",
+			"removeTitle": "Stop reminders to this owner?",
+			"removeBody": "The owner stops receiving reminders. To start again they confirm a new link.",
+			"removed": "Confirmation removed",
+			"removeError": "The confirmation could not be removed"
+		},
+		"sample": {
+			"title": "Send me a sample",
+			"description": "One email to your account address with today’s picture, as a reminder would show it. Nothing is recorded as sent.",
+			"action": "Send sample",
+			"sent": "Sample sent to your account address",
+			"logged": "Email sending is not available right now, so the sample was not delivered. Try again later",
+			"error": "The sample could not be sent"
+		},
+		"overdue": {
+			"legend": "After the date",
+			"switch": "Keep reminding while a listing is overdue",
+			"hint": "Overdue listings are reminded again at this interval until they are fixed, for up to {{days}} days after their date.",
+			"every": "Remind every (days)",
+			"range": "A whole number of days from {{min}} to {{max}}.",
+			"errorRange": "Enter a whole number of days from {{min}} to {{max}}."
+		}
+	}
+}

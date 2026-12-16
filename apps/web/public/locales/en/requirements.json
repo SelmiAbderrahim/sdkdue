@@ -1,0 +1,197 @@
+{
+	"formFactor": {
+		"phone_tablet": "Phones and tablets",
+		"wear_os": "Wear OS",
+		"android_tv": "Android TV",
+		"automotive": "Android Automotive OS",
+		"xr": "Android XR"
+	},
+	"breadcrumb": {
+		"label": "Breadcrumb",
+		"home": "Home",
+		"requirements": "Requirements"
+	},
+	"checkedOn": "Rules checked against Google's pages on {{date}}.",
+	"sources": {
+		"title": "Sources",
+		"lede": "Google's own pages, which these rules are read from. Where they change, the table here changes with them.",
+		"newTab": "(opens in a new tab)"
+	},
+	"table": {
+		"label": "Target API level requirement for each form factor",
+		"formFactor": "Form factor",
+		"newUpdates": "New apps and updates must target",
+		"existing": "Existing apps stay visible to new users at",
+		"effective": "In force",
+		"extension": "Extension window",
+		"state": "State",
+		"level": "API {{level}}",
+		"levelOrHigher": "API {{level}} or higher",
+		"since": "Since {{date}}",
+		"from": "From {{date}}",
+		"extensionEnded": "Ended {{date}}",
+		"extensionUntil": "Until {{date}}",
+		"notPublished": "Not published",
+		"states": {
+			"inForce": "In force",
+			"upcoming": "Published, not yet in force",
+			"verifying": "Being verified"
+		},
+		"next": "Next: API {{level}} from {{date}}",
+		"empty": "The rules are being verified against Google's pages. No level or date is shown here until they are."
+	},
+	"hub": {
+		"meta": {
+			"title": "Google Play target API level requirement | SDKDue",
+			"description": "Google Play's target API level requirement for every form factor: the levels in force, the dates, who must comply, exemptions and target API extensions."
+		},
+		"eyebrow": "Requirements",
+		"h1": "Google Play target API level requirements, by form factor",
+		"lede": "Google Play requires apps to target a recent Android API level, and the level differs by form factor. This page shows the rule for each one, read from Google's own pages.",
+		"table": {
+			"title": "The rule for each form factor",
+			"lede": "One level for new apps and updates, another for existing apps that are not updated. Open a form factor for what its rule means now."
+		},
+		"how": {
+			"title": "How the rule works"
+		},
+		"who": {
+			"title": "Who the rule applies to",
+			"body1": "New apps and updates to existing apps must target at least the level set for new apps and updates. Play Console does not accept a release below it.",
+			"body2": "Existing apps that are not updated must target at least the level set for existing apps. An app below it stays on Google Play, but new users on devices running an Android version newer than the app's target can no longer find or install it. People who installed it before keep it."
+		},
+		"exemptions": {
+			"title": "Exemptions",
+			"body": "Permanently private apps, restricted to users in one organisation and distributed internally only, are exempt. Every app offered publicly on Google Play is held to the rule."
+		},
+		"extensions": {
+			"title": "Extensions",
+			"body1": "While the extension window in the table is open, a developer who needs more time can request an extension in Play Console, from the policy warning shown for the app. An extension ends with that window at the latest; once the window has ended, no extension can be requested and the app is held to the same rule as every other.",
+			"body2": "No Google API exposes the policy warning or whether an extension was granted, so SDKDue asks you to enter the extension for each listing and confirm it."
+		},
+		"cycle": {
+			"title": "The yearly cycle",
+			"body1": "Google raises the levels once a year. It states that new apps and updates must target within one year of the latest major Android release, and existing apps within two years.",
+			"body2": "The next cycle's levels and dates appear here only once Google publishes them. SDKDue never guesses them."
+		},
+		"disagree": {
+			"title": "When Google's pages disagree",
+			"body": "Google states the rule on more than one page. Where those pages disagree, the rule carries a note that says so, and SDKDue uses the stricter reading."
+		},
+		"faqTitle": "Questions about the target API level requirement"
+	},
+	"faq": {
+		"what": {
+			"q": "What is the Google Play target API level requirement?",
+			"a": "It is Google Play's rule that apps must target a recent Android API level. New apps and updates must meet one level and existing apps another, and the levels differ for phones and tablets, Wear OS, Android TV, Android Automotive OS and Android XR."
+		},
+		"missed": {
+			"q": "What happens to an app that targets a lower level?",
+			"a": "Play Console does not accept new apps or updates below the required level. An existing app below its level is hidden from new users whose devices run an Android version newer than its target; people who installed it before keep it."
+		},
+		"extension": {
+			"q": "Can I get a target API extension?",
+			"a": "While a rule's extension window is open, Google lets developers request an extension in Play Console, from the policy warning shown for the app. It applies to that app only and ends with the extension window shown for its form factor; once that window has ended, no extension can be requested."
+		},
+		"nextCycle": {
+			"q": "When are next year's levels known?",
+			"a": "Google publishes them during the yearly cycle. SDKDue shows a new level or date only once Google has published it, and states when the rules were last checked."
+		},
+		"decides": {
+			"q": "Does SDKDue decide whether my app complies?",
+			"a": "No. SDKDue compares the target API level of each listing you enter with the published rule and reminds you before the date. Google Play decides what it accepts and shows."
+		}
+	},
+	"cta": {
+		"title": "Check your apps against the rule",
+		"body": "Enter your apps with their form factor and target API level and see each status at once, without an account. Keep a whole portfolio on track with a free account.",
+		"check": "Run the deadline check",
+		"signup": "Create a free account"
+	},
+	"pages": {
+		"phone_tablet": {
+			"meta": {
+				"title": "Target SDK requirement for phones and tablets | SDKDue",
+				"description": "The target API level Google Play requires of phone and tablet apps: the level for new apps and updates, for existing apps, the dates and the sources."
+			},
+			"h1": "Target API level requirement for phones and tablets",
+			"lede": "The rule Google Play applies to apps for phones and tablets, read from Google's pages, and what it means for your listings now."
+		},
+		"wear_os": {
+			"meta": {
+				"title": "Wear OS target SDK requirement on Google Play | SDKDue",
+				"description": "The target API level Wear OS apps must meet on Google Play: the level for new apps and updates, for existing apps, the dates and the extension window."
+			},
+			"h1": "Wear OS target API level requirement",
+			"lede": "The rule Google Play applies to Wear OS apps, read from Google's pages, and what it means for your watch listings now."
+		},
+		"android_tv": {
+			"meta": {
+				"title": "Android TV target SDK requirement on Google Play | SDKDue",
+				"description": "What Google Play requires of Android TV apps: the target API level for new apps and updates, the level for existing apps, the dates and the sources."
+			},
+			"h1": "Android TV target API level requirement",
+			"lede": "The rule Google Play applies to Android TV apps, read from Google's pages, and what it means for your TV listings now."
+		},
+		"automotive": {
+			"meta": {
+				"title": "Android Automotive OS target SDK requirement | SDKDue",
+				"description": "The target API level Google Play requires of Android Automotive OS apps, for new apps, updates and existing apps, with the dates and Google's sources."
+			},
+			"h1": "Android Automotive OS target API level requirement",
+			"lede": "The rule Google Play applies to Android Automotive OS apps, read from Google's pages, and what it means for your car listings now."
+		},
+		"xr": {
+			"meta": {
+				"title": "Android XR target SDK requirement on Google Play | SDKDue",
+				"description": "The Google Play target API level for Android XR apps: what new apps and updates must target, what keeps existing apps visible, the dates and sources."
+			},
+			"h1": "Android XR target API level requirement",
+			"lede": "The rule Google Play applies to Android XR apps, read from Google's pages, and what it means for your XR listings now."
+		}
+	},
+	"page": {
+		"factsTitle": "The rule now",
+		"facts": {
+			"newUpdates": "New apps and updates must target",
+			"existing": "Existing apps stay visible to new users at",
+			"inForceSince": "In force since",
+			"takesEffect": "Takes effect on",
+			"extension": "Extension window",
+			"state": "State",
+			"checked": "Rules checked on",
+			"source": "Source"
+		},
+		"meaningTitle": "What it means now",
+		"meaning": {
+			"hidden": "Listings that target an API level below {{level}} are already hidden from new users whose devices run an Android version newer than the app's target. People who installed them before keep them.",
+			"rejected": "Play Console rejects new apps and updates that target an API level below {{level}}.",
+			"willHide": "From {{date}}, listings that target an API level below {{level}} will be hidden from new users whose devices run an Android version newer than the app's target.",
+			"willReject": "From {{date}}, Play Console will reject new apps and updates that target an API level below {{level}}.",
+			"extensionEnded": "The extension window ended on {{date}}, so apps that had an extension are held to this rule too.",
+			"extensionOpen": "Apps granted an extension in Play Console can keep publishing updates below this level until {{date}}."
+		},
+		"next": {
+			"title": "Next published rule",
+			"body": "From {{date}}, new apps and updates must target API {{level}}, and existing apps need API {{existingLevel}} or higher to stay visible to new users."
+		},
+		"provisional": {
+			"title": "Heads-up: a later rule is expected",
+			"body": "Google has signalled a later requirement for this form factor but has not published it in full. SDKDue shows its level and date only once Google publishes them.",
+			"level": "Level recorded as provisional: API {{level}} for new apps and updates.",
+			"date": "Date recorded as provisional: {{date}}."
+		},
+		"noteLabel": "Note recorded with the rule (in English)",
+		"exemptions": {
+			"title": "Exemptions and extensions",
+			"body": "Permanently private apps, restricted to users in one organisation and distributed internally only, are exempt. An extension is requested in Play Console from the policy warning; no Google API exposes it, so SDKDue asks you to enter it for each listing and confirm it."
+		},
+		"hubLink": "How the rule works for every form factor",
+		"othersTitle": "Other form factors",
+		"otherLabel": "Target API level requirement",
+		"verifying": {
+			"title": "Rules being verified",
+			"body": "The rule for this form factor is being verified against Google's pages. No level or date is shown until it is. Google's pages are linked below in the meantime."
+		}
+	}
+}

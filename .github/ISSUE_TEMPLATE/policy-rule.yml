@@ -1,0 +1,30 @@
+name: Policy rule correction
+description: A target API level or date differs from what Google publishes
+labels: [policy-rule]
+body:
+  - type: input
+    id: cycle
+    attributes:
+      label: Cycle and form factor
+      description: The year of the cycle and the form factor, as the requirements page shows them.
+    validations:
+      required: true
+  - type: textarea
+    id: difference
+    attributes:
+      label: What does SDKDue say, and what does Google say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to Google's page
+      description: On developer.android.com or support.google.com. Other sources do not count.
+    validations:
+      required: true
+  - type: input
+    id: read
+    attributes:
+      label: Day you read the page
+    validations:
+      required: true

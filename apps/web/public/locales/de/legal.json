@@ -1,0 +1,354 @@
+{
+	"toc": "Auf dieser Seite",
+	"eyebrow": "Rechtliches",
+	"lastUpdated": "Zuletzt aktualisiert: {{date}}",
+	"terms": {
+		"meta": {
+			"title": "Nutzungsbedingungen für SDKDue-Fristen",
+			"description": "Die Bedingungen für SDKDue: was der Dienst leistet und was nicht, API-Schlüssel, zulässige Nutzung, Haftung und Kündigung."
+		},
+		"title": "Nutzungsbedingungen",
+		"intro": "Diese Nutzungsbedingungen („Bedingungen“) regeln Ihre Nutzung von SDKDue („SDKDue“, „der Dienst“), einem gehosteten Dienst, der von {{operator}} („wir“, „uns“) betrieben wird. SDKDue führt die von Ihnen erfassten Google-Play-Einträge, gleicht sie mit den Anforderungen an das Ziel-API-Level ab, erinnert Sie, bevor eine Anforderung gilt, und exportiert ein Register der Ergebnisse. Indem Sie ein Konto anlegen oder den Dienst nutzen, stimmen Sie diesen Bedingungen zu.",
+		"sections": {
+			"acceptance": {
+				"title": "Vereinbarung",
+				"body": [
+					"Indem Sie ein Konto anlegen oder den Dienst nutzen, bestätigen Sie, dass Sie einen verbindlichen Vertrag schließen können und diese Bedingungen sowie die Datenschutzerklärung akzeptieren. Nutzen Sie SDKDue für ein Unternehmen oder einen Kunden, bestätigen Sie, dass Sie diese Bedingungen in deren Namen annehmen dürfen.",
+					"Wenn Sie nicht einverstanden sind, nutzen Sie den Dienst nicht."
+				]
+			},
+			"service": {
+				"title": "Was SDKDue leistet",
+				"body": [
+					"SDKDue speichert die Einträge, Formfaktoren, Ziel-API-Level, Verlängerungen, Ausnahmen und Nachweise, die Sie erfassen oder importieren, berechnet für jeden davon einen Fristenstatus, versendet die von Ihnen eingerichteten Erinnerungen und erstellt Registerexporte.",
+					"SDKDue verfolgt und erinnert. Es verbindet sich nicht mit der Google Play Console, reicht in Google Play nichts ein, ändert dort nichts und ändert nichts an den Entscheidungen von Google über Ihre Apps, Ihre Verlängerungsanträge oder Ihre Ausnahmen."
+				]
+			},
+			"statuses": {
+				"title": "Regeldaten und Status",
+				"body": [
+					"Jeder Status wird aus Regeldaten berechnet, die wir an einem bei jeder Regel angegebenen Datum mit den veröffentlichten Seiten von Google abgleichen, sowie aus den Angaben, die Sie erfassen und bestätigen. Google kann seine Anforderungen, Termine oder Seiten jederzeit ändern, und unsere Regeldaten können einer solchen Änderung hinterherhinken.",
+					"Ein Status, eine Erinnerung oder ein Export ist eine Hilfe für Ihre eigene Planung, keine Beratung und keine Garantie für die Einhaltung der Anforderungen. Wir garantieren nicht, dass ein Eintrag sichtbar bleibt, dass ein Update angenommen wird oder dass eine Verlängerung oder Ausnahme gewährt wird. Prüfen Sie die Mitteilungen von Google und Ihre Play Console, bevor Sie sich auf ein Datum verlassen."
+				]
+			},
+			"accounts": {
+				"title": "Ihr Konto",
+				"body": [
+					"Für das Dashboard benötigen Sie ein Konto. Geben Sie eine gültige E-Mail-Adresse an, halten Sie Ihr Passwort geheim und teilen Sie Ihr Konto mit niemandem.",
+					"Sie sind für alles verantwortlich, was über Ihr Konto geschieht, einschließlich Änderungen über Ihre API-Schlüssel oder CSV-Importe. Teilen Sie uns sofort mit, wenn Sie annehmen, dass Ihr Konto kompromittiert wurde."
+				]
+			},
+			"apiKeys": {
+				"title": "API-Schlüssel",
+				"body": [
+					"Sie können API-Schlüssel erstellen, um Einträge aus Ihren eigenen Systemen zu aktualisieren, zum Beispiel aus einer Build-Pipeline. Ein Schlüssel wird beim Erstellen einmal angezeigt; halten Sie ihn geheim, speichern Sie ihn nur dort, wo er gebraucht wird, und widerrufen Sie ihn sofort, wenn er offengelegt worden sein könnte.",
+					"Änderungen mit einem Ihrer Schlüssel gelten als von Ihnen vorgenommen. Wir können die Anzahl der Anfragen begrenzen, damit der Dienst für alle verfügbar bleibt."
+				]
+			},
+			"acceptableUse": {
+				"title": "Zulässige Nutzung",
+				"body": [
+					"Nutzen Sie den Dienst rechtmäßig und nur für Ihr eigenes Portfolio oder die Portfolios, die Sie verwalten. Sie dürfen nicht:"
+				],
+				"items": [
+					"Personenbezogene Daten wie E-Mail-Adressen von Verantwortlichen oder Empfängern erfassen, die Sie nicht mit uns teilen dürfen.",
+					"Erinnerungsziele oder Empfänger hinzufügen, die Sie nicht kontrollieren oder nicht kontaktieren dürfen.",
+					"Anfragen senden, die den Dienst, seine API oder ein von Ihnen eingerichtetes Ziel überlasten sollen.",
+					"Versuchen, sich Zugang zu anderen Konten, zu unseren Systemen oder zu Daten zu verschaffen, die nicht Ihnen gehören.",
+					"Den Dienst weiterverkaufen oder unterlizenzieren oder seine Regeldaten massenhaft kopieren, um sie anderswo anzubieten.",
+					"Rechtswidrige, rechtsverletzende oder schädliche Inhalte hochladen."
+				],
+				"note": "Die oben genannten Beschränkungen für Weiterverkauf und Kopieren gelten für diesen gehosteten Dienst. Sie schränken die Rechte nicht ein, die Ihnen die Lizenz des Quellcodes von SDKDue gibt."
+			},
+			"yourContent": {
+				"title": "Ihre Inhalte",
+				"body": [
+					"Die Einträge, Notizen, Nachweislinks und anderen Inhalte, die Sie hinzufügen („Ihre Inhalte“), bleiben Ihr Eigentum. Sie erlauben uns, Ihre Inhalte ausschließlich zu speichern und zu verarbeiten, um Ihnen den Dienst bereitzustellen.",
+					"Sie sind für die Richtigkeit Ihrer Inhalte verantwortlich und dafür, dass Sie sie erfassen dürfen, einschließlich der Namen und E-Mail-Adressen der Personen, die Sie hinzufügen."
+				]
+			},
+			"thirdParty": {
+				"title": "Dienste Dritter",
+				"body": [
+					"Erinnerungen an Slack, Discord, Telegram, einen Webhook oder ein E-Mail-Postfach werden von diesen Diensten nach deren eigenen Bedingungen zugestellt. Wir sind nicht dafür verantwortlich, wie ein Drittdienst eine Nachricht nach der Übergabe behandelt, oder für dessen Ausfälle."
+				]
+			},
+			"availability": {
+				"title": "Verfügbarkeit und Änderungen des Dienstes",
+				"body": [
+					"Wir arbeiten daran, den Dienst verfügbar und Erinnerungen pünktlich zu halten, versprechen aber keinen unterbrechungsfreien Betrieb. Wartung, Ausfälle und Verzögerungen bei E-Mail- oder Messaging-Anbietern können eine Erinnerung verzögern oder verhindern.",
+					"Verlassen Sie sich vor einer Frist nicht allein auf SDKDue. Wir können Funktionen ändern oder entfernen; schränkt eine Änderung den Dienst wesentlich ein, informieren wir Sie vorab."
+				]
+			},
+			"disclaimers": {
+				"title": "Gewährleistungsausschluss",
+				"body": [
+					"Soweit gesetzlich zulässig, wird der Dienst „wie besehen“ und „wie verfügbar“ bereitgestellt, ohne ausdrückliche oder stillschweigende Gewährleistung jeglicher Art, einschließlich der Eignung für einen bestimmten Zweck, der Richtigkeit der Regeldaten und der Nichtverletzung von Rechten."
+				]
+			},
+			"liability": {
+				"title": "Haftungsbeschränkung",
+				"body": [
+					"Soweit gesetzlich zulässig, haftet {{operatorName}} nicht für indirekte, zufällige, besondere oder Folgeschäden oder für entgangene Gewinne, Umsätze, Daten oder Geschäftswerte, einschließlich Verlusten, weil ein Eintrag ausgeblendet oder ein Update abgelehnt wird.",
+					"Soweit gesetzlich zulässig, ist unsere Gesamthaftung für alle Ansprüche im Zusammenhang mit dem Dienst auf den Betrag begrenzt, den Sie uns in den 12 Monaten vor dem Anspruch für den Dienst gezahlt haben.",
+					"Nichts in diesen Bedingungen beschränkt eine Haftung, die nach geltendem Recht nicht beschränkt werden kann."
+				]
+			},
+			"termination": {
+				"title": "Beendigung",
+				"body": [
+					"Sie können die Nutzung des Dienstes jederzeit beenden und Ihr Konto in den Einstellungen löschen, wie in der Datenschutzerklärung beschrieben.",
+					"Wir können Ihr Konto sperren oder schließen, wenn Sie gegen diese Bedingungen verstoßen, wenn das Gesetz es verlangt oder wenn wir den Dienst einstellen. Wird ein Konto geschlossen, werden seine Daten wie in der Datenschutzerklärung beschrieben gelöscht."
+				]
+			},
+			"trademarks": {
+				"title": "Keine Verbindung zu Google und Marken",
+				"body": [
+					"SDKDue ist nicht mit Google verbunden und wird von Google weder unterstützt noch gesponsert. Google Play und Android sind Marken von Google LLC.",
+					"Andere auf SDKDue genannte Namen und Marken gehören ihren Inhabern und werden nur verwendet, um zu beschreiben, womit der Dienst arbeitet."
+				]
+			},
+			"changes": {
+				"title": "Änderungen dieser Bedingungen",
+				"body": [
+					"Wir können diese Bedingungen aktualisieren. In diesem Fall ändern wir oben das Datum „Zuletzt aktualisiert“ und informieren Sie bei wesentlichen Änderungen vorab per E-Mail oder im Dashboard. Wenn Sie den Dienst nach Wirksamwerden einer Änderung weiter nutzen, akzeptieren Sie die aktualisierten Bedingungen."
+				]
+			},
+			"governingLaw": {
+				"title": "Anwendbares Recht und Streitigkeiten",
+				"body": [
+					"Diese Bedingungen unterliegen dem Recht des Landes, in dem wir niedergelassen sind{{inCountry}}. Bevor Sie ein förmliches Verfahren einleiten, kontaktieren Sie uns bitte, damit wir versuchen können, die Angelegenheit einvernehmlich zu klären.",
+					"Nichts in diesen Bedingungen nimmt Ihnen die zwingenden Verbraucherrechte, die Ihnen nach dem Recht Ihres Wohnsitzlandes zustehen."
+				]
+			},
+			"contact": {
+				"title": "Kontakt",
+				"body": [
+					"{{operator}}. Bei Fragen zu diesen Bedingungen schreiben Sie an:"
+				]
+			}
+		}
+	},
+	"privacy": {
+		"meta": {
+			"title": "Datenschutzerklärung: was SDKDue erhebt",
+			"description": "Welche personenbezogenen Daten SDKDue verarbeitet, welche Auftragsverarbeiter nur bei Einrichtung beteiligt sind, Speicherdauer, Auskunft und Löschung."
+		},
+		"title": "Datenschutzerklärung",
+		"intro": "Diese Datenschutzerklärung erläutert, welche personenbezogenen Daten SDKDue verarbeitet, wenn Sie die Website besuchen oder den Dienst nutzen, warum, wer sie erhält, wie lange sie gespeichert werden und welche Rechte Sie haben.",
+		"sections": {
+			"controller": {
+				"title": "Verantwortlicher",
+				"body": [
+					"SDKDue wird von {{operator}} („wir“, „uns“) betrieben, dem Verantwortlichen für die in dieser Erklärung beschriebenen personenbezogenen Daten.",
+					"SDKDue ist ein gehosteter Dienst, der die Anforderungen von Google Play an das Ziel-API-Level für die von Ihnen erfassten Einträge verfolgt und Sie erinnert, bevor sie gelten. SDKDue ist nicht mit Google verbunden und wird von Google weder unterstützt noch gesponsert."
+				]
+			},
+			"dataWeCollect": {
+				"title": "Welche Daten wir erheben",
+				"body": [
+					"Wir verarbeiten folgende Daten:"
+				],
+				"items": [
+					"Kontodaten: Ihr Name, Ihre E-Mail-Adresse, ein Einweg-Hash Ihres Passworts (nie das Passwort selbst), Ihre Zeitzone und Sprache sowie ein Datensatz zu jeder angemeldeten Sitzung mit IP-Adresse und Browserangaben.",
+					"Eintragsdaten, die Sie erfassen oder importieren: Paketnamen, Titel, Namen von Kunden und Verantwortlichen, E-Mail-Adressen der Verantwortlichen, Ziel-API-Level, Versionscodes und -namen, Bundle-Daten, beanspruchte Verlängerungen und Ausnahmen und wer sie bestätigt hat, Nachweislinks und Notizen, Bezeichnungen von Entwicklerkonten sowie der Änderungsverlauf jedes Eintrags.",
+					"Benachrichtigungseinstellungen: die Erinnerungskanäle, die Sie einrichten, etwa zusätzliche E-Mail-Empfänger, Ziele in Slack, Discord oder Telegram und Webhook-Adressen. Ihre Geheimnisse werden verschlüsselt gespeichert.",
+					"Erinnerungs- und Exportverlauf: welche Erinnerungen über welchen Kanal mit welchem Ergebnis gesendet wurden und welche Registerexporte Sie erstellt haben.",
+					"API-Schlüssel: der Name, ein kurzes sichtbares Präfix und ein Einweg-Hash jedes Schlüssels. Der vollständige Schlüssel wird Ihnen einmal angezeigt und nie gespeichert.",
+					"Supportanfragen: die Nachrichten, die Sie uns senden, und ihr Status."
+				]
+			},
+			"notCollected": {
+				"title": "Was wir nicht erheben",
+				"body": [
+					"SDKDue speichert keine Zugangsdaten zu Google-Konten und verbindet sich nicht mit der Google Play Console. Alles, was SDKDue über einen Eintrag weiß, stammt aus Ihren Eingaben, einem CSV-Import oder Übermittlungen mit einem API-Schlüssel.",
+					"Der Fristen-Check auf der öffentlichen Website läuft in Ihrem Browser. Was Sie dort eingeben, bleibt in Ihrem Browser, bis Sie es in einem Konto speichern."
+				]
+			},
+			"howWeUse": {
+				"title": "Wie wir Ihre Daten verwenden",
+				"body": [
+					"Wir verwenden Ihre Daten, um:"
+				],
+				"items": [
+					"Den Dienst bereitzustellen: Ihre Einträge zu speichern, ihren Status zu berechnen, die von Ihnen eingerichteten Erinnerungen zu senden und Ihre Exporte zu erstellen.",
+					"Sie anzumelden und Ihr Konto zu schützen.",
+					"Dienst-E-Mails zu senden: Adressbestätigung, Passwortzurücksetzung, Bestätigungsanfragen an die zusätzlichen Empfänger und Verantwortlichen, die Sie hinzufügen, sowie Ihre Erinnerungen.",
+					"Supportanfragen zu beantworten.",
+					"Missbrauch, Betrug und technische Probleme zu erkennen und zu verhindern."
+				]
+			},
+			"legalBases": {
+				"title": "Rechtsgrundlagen",
+				"body": [
+					"Wo die DSGVO oder ein vergleichbares Gesetz gilt, stützen wir uns auf diese Rechtsgrundlagen:"
+				],
+				"items": [
+					"Vertragserfüllung: um den Dienst bereitzustellen, für den Sie sich registriert haben, einschließlich Erinnerungen und Exporten.",
+					"Berechtigte Interessen: um den Dienst zu sichern und Missbrauch zu verhindern. Sie können jederzeit widersprechen.",
+					"Rechtliche Verpflichtung: um rechtmäßige Anfragen von Behörden zu beantworten.",
+					"Einwilligung: für die Bestätigung, die ein zusätzlicher Empfänger oder ein Verantwortlicher eines Eintrags gibt, bevor er Erinnerungen erhält."
+				]
+			},
+			"cookies": {
+				"title": "Cookies",
+				"body": [
+					"SDKDue verwendet ein notwendiges Cookie, das Sie angemeldet hält, und Browserspeicher für Ihre Einstellungen. Es verwendet keine Analyse-, Werbe- oder Tracking-Cookies und zählt keine Besuche."
+				],
+				"cookiesLink": "Cookie-Richtlinie lesen"
+			},
+			"sharing": {
+				"title": "Auftragsverarbeiter und Empfänger",
+				"body": [
+					"Wir verkaufen keine personenbezogenen Daten. Wir geben sie nur an diese Auftragsverarbeiter weiter, jeweils nur, wenn diese Installation sie nutzt, und nur im erforderlichen Umfang:"
+				],
+				"items": [
+					"{{host}}: betreibt die Server und die Datenbank, in denen Ihre Daten gespeichert sind.",
+					"Resend (Resend, Inc.): stellt die E-Mails von SDKDue zu, etwa Bestätigungen, Passwortzurücksetzungen und Erinnerungen, wenn der E-Mail-Versand eingerichtet ist.",
+					"Von Ihnen gewählte Ziele: Wenn Sie Slack, Discord, Telegram oder einen Webhook hinzufügen, werden Ihre Erinnerungen dort nach den eigenen Bedingungen dieses Dienstes zugestellt.",
+					"Behörden: wenn das Gesetz uns zur Offenlegung verpflichtet."
+				]
+			},
+			"retention": {
+				"title": "Wie lange wir Daten speichern",
+				"body": [
+					"Wir speichern Daten nur so lange, wie sie benötigt werden:"
+				],
+				"items": [
+					"Kontodaten, Einträge, Benachrichtigungseinstellungen, Erinnerungs- und Exportverlauf, API-Schlüssel und Supportanfragen: bis Sie sie löschen oder Ihr Konto gelöscht wird.",
+					"Sitzungsdatensätze: bis die Sitzung endet oder abläuft.",
+					"Serverprotokolle: für einen begrenzten Zeitraum, für Sicherheit und Fehlersuche."
+				]
+			},
+			"deletion": {
+				"title": "Löschung Ihrer Daten",
+				"body": [
+					"Einträge, Benachrichtigungskanäle und API-Schlüssel können Sie jederzeit selbst im Dashboard löschen, Ihr gesamtes Konto in den Einstellungen. Wenn Sie sich nicht anmelden können, schreiben Sie von der E-Mail-Adresse des Kontos an die unten genannte Adresse.",
+					"Wird ein Konto gelöscht, werden seine Einträge, Formfaktoren, Verlängerungen, Nachweise, Verläufe, Benachrichtigungskanäle, Erinnerungs- und Exportdatensätze, API-Schlüssel und Sitzungen mitgelöscht. Wir bearbeiten eine Anfrage unverzüglich und innerhalb der gesetzlichen Frist."
+				]
+			},
+			"yourRights": {
+				"title": "Ihre Rechte",
+				"body": [
+					"Je nach Wohnort können Sie Auskunft über Ihre personenbezogenen Daten, Berichtigung, Löschung, Einschränkung und eine übertragbare Kopie verlangen sowie einer Verarbeitung auf Grundlage berechtigter Interessen widersprechen. Einwohner Kaliforniens können erfragen, was wir erheben, und die Löschung verlangen; wir verkaufen keine personenbezogenen Daten und geben sie nicht gegen Geld für kontextübergreifende verhaltensbezogene Werbung weiter.",
+					"Um diese Rechte auszuüben, schreiben Sie uns an die unten genannte Adresse. Sie können sich auch bei der Datenschutzbehörde Ihres Wohnorts beschweren. Wir benachteiligen Sie nicht, wenn Sie Ihre Rechte ausüben."
+				]
+			},
+			"security": {
+				"title": "Sicherheit",
+				"body": [
+					"Passwörter und API-Schlüssel werden nur als Einweg-Hashes gespeichert. Geheimnisse von Benachrichtigungskanälen werden mit AES-256-GCM verschlüsselt gespeichert. Jede Verbindung zu SDKDue nutzt HTTPS, und der Zugriff auf Ihre Daten ist auf Ihr Konto beschränkt.",
+					"Kein System ist vollkommen sicher, aber wir arbeiten daran, Ihre Daten zu schützen und auf jeden Vorfall schnell zu reagieren."
+				]
+			},
+			"transfers": {
+				"title": "Internationale Übermittlungen",
+				"body": [
+					"Einige der oben genannten Auftragsverarbeiter, etwa Resend, können Daten außerhalb Ihres Landes verarbeiten, auch in den Vereinigten Staaten. Wo das Gesetz es verlangt, stützen sich diese Übermittlungen auf Garantien wie Standardvertragsklauseln, wie in den eigenen Bedingungen des jeweiligen Auftragsverarbeiters festgelegt."
+				]
+			},
+			"children": {
+				"title": "Kinder",
+				"body": [
+					"SDKDue ist ein Dienst für App-Herausgeber und nicht für Kinder unter 16 Jahren bestimmt. Wir erheben ihre personenbezogenen Daten nicht wissentlich. Wenn Sie annehmen, dass ein Kind uns personenbezogene Daten übermittelt hat, kontaktieren Sie uns, und wir löschen sie."
+				]
+			},
+			"changes": {
+				"title": "Änderungen dieser Erklärung",
+				"body": [
+					"Wir können diese Datenschutzerklärung aktualisieren. In diesem Fall ändern wir oben das Datum „Zuletzt aktualisiert“ und unternehmen bei wesentlichen Änderungen angemessene Schritte, um Sie vorab zu informieren."
+				]
+			},
+			"contact": {
+				"title": "Kontakt",
+				"body": [
+					"{{operator}}. Bei Fragen zum Datenschutz oder um Ihre Rechte auszuüben, schreiben Sie an:"
+				]
+			}
+		}
+	},
+	"cookies": {
+		"meta": {
+			"title": "Cookie-Richtlinie: Cookies und Browserspeicher",
+			"description": "Das eine notwendige Cookie und der Browserspeicher von SDKDue für Anmeldung, Sprache, Design und Anleitungen. Keine Analyse-Cookies."
+		},
+		"title": "Cookie-Richtlinie",
+		"intro": "Diese Cookie-Richtlinie listet die Cookies und den Browserspeicher auf, die SDKDue verwendet, und erklärt, warum, wie lange und wie Sie sie steuern können. Lesen Sie sie zusammen mit der Datenschutzerklärung.",
+		"table": {
+			"headers": [
+				"Bezeichnung",
+				"Gesetzt von",
+				"Zweck",
+				"Art und Dauer"
+			],
+			"rows": {
+				"session": {
+					"purpose": "Notwendig: hält Sie angemeldet. Über HTTPS beginnt der Name mit __Secure-.",
+					"duration": "Cookie, bis zu 3 Tage"
+				},
+				"theme": {
+					"purpose": "Merkt sich den hellen oder dunklen Modus.",
+					"duration": "Lokaler Speicher, bis Sie ihn leeren"
+				},
+				"language": {
+					"purpose": "Merkt sich die von Ihnen gewählte Sprache.",
+					"duration": "Lokaler Speicher, bis Sie ihn leeren"
+				},
+				"guide": {
+					"purpose": "Merkt sich Ihren Fortschritt in den In-App-Anleitungen, pro Konto. Nur im Dashboard.",
+					"duration": "Lokaler Speicher, bis Sie sich abmelden oder ihn leeren"
+				},
+				"sidebar": {
+					"purpose": "Merkt sich, ob die Seitenleiste des Dashboards eingeklappt ist.",
+					"duration": "Lokaler Speicher, bis Sie ihn leeren"
+				},
+				"deadlineCheck": {
+					"purpose": "Behält die im Fristen-Check eingegebenen Apps während der Registrierung, damit sie in Ihrem Konto gespeichert werden können. An SDKDue wird nichts gesendet, bis Sie sie speichern.",
+					"duration": "Sitzungsspeicher, bis der Tab geschlossen wird oder die Apps gespeichert sind"
+				}
+			}
+		},
+		"sections": {
+			"what": {
+				"title": "Cookies und Browserspeicher",
+				"body": [
+					"Cookies sind kleine Textdateien, die eine Website in Ihrem Browser ablegt. Lokaler Speicher und Sitzungsspeicher sind ähnliche Browserfunktionen: Der lokale Speicher behält Daten, bis sie gelöscht werden, der Sitzungsspeicher, bis der Tab geschlossen wird.",
+					"SDKDue verwendet ein notwendiges Cookie, um Sie angemeldet zu halten, und Browserspeicher für Ihre Einstellungen. Es setzt keine Analyse-, Werbe- oder Tracking-Cookies."
+				]
+			},
+			"types": {
+				"title": "Was SDKDue speichert",
+				"body": [
+					"Die Tabelle listet jedes Cookie und jeden Speicherschlüssel auf, die SDKDue setzen kann. Schlüssel, die mit sdkdue beginnen, gehören zu SDKDue."
+				]
+			},
+			"managing": {
+				"title": "Cookies und Speicher löschen",
+				"body": [
+					"Sie können Cookies in den Einstellungen Ihres Browsers löschen und den Browserspeicher leeren. Das Löschen des Sitzungs-Cookies meldet Sie ab."
+				]
+			},
+			"changes": {
+				"title": "Änderungen dieser Richtlinie",
+				"body": [
+					"Wir aktualisieren diese Cookie-Richtlinie, wenn sich die verwendeten Cookies oder Speicherschlüssel ändern, und ändern dann oben das Datum „Zuletzt aktualisiert“."
+				]
+			},
+			"contact": {
+				"title": "Kontakt",
+				"body": [
+					"{{operator}}. Bei Fragen zu dieser Cookie-Richtlinie schreiben Sie an:"
+				]
+			}
+		}
+	},
+	"operator": {
+		"details": "{{name}}, {{address}}, {{country}}",
+		"unnamed": {
+			"agent": "der Person oder Organisation hinter dieser Website",
+			"subject": "die Person oder Organisation hinter dieser Website",
+			"host": "Der Hosting-Anbieter dieser Website, den der Betreiber nicht genannt hat"
+		},
+		"notice": "Der Betreiber dieser Website hat seine Angaben nicht hinterlegt: Name, Anschrift und Kontaktadresse fehlen hier."
+	}
+}

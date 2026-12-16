@@ -1,0 +1,74 @@
+{
+	"title": "Canales",
+	"description": "Dónde envía SDKDue tus notificaciones.",
+	"add": "Añadir canal",
+	"empty": "Todavía no hay otros canales.",
+	"loadError": "No se pudieron cargar los canales. Reintenta para restaurar la lista.",
+	"types": {
+		"email": "Correo electrónico",
+		"slack": "Slack",
+		"discord": "Discord",
+		"telegram": "Telegram",
+		"webhook": "Webhook"
+	},
+	"off": "Desactivado",
+	"enabled": "Activado",
+	"enabledFor": "Activar {{name}}",
+	"accountAddress": "Envía a la dirección de correo de tu cuenta.",
+	"confirmed": "Confirmado",
+	"pending": "Pendiente de confirmación",
+	"test": {
+		"button": "Enviar prueba",
+		"sent": "Mensaje de prueba enviado",
+		"logged": "El envío de correo no está disponible en este momento, así que el mensaje de prueba no se entregó. Inténtalo más tarde",
+		"failed": {
+			"blocked": "No se envió la prueba: el destino no está permitido.",
+			"rejected": "El destino rechazó la prueba (estado {{status}}).",
+			"unreachable": "No se pudo acceder al destino.",
+			"config": "No se envió la prueba: revisa la configuración de este canal."
+		}
+	},
+	"toast": {
+		"created": "Canal añadido",
+		"updated": "Canal guardado",
+		"removed": "Canal eliminado",
+		"saveError": "No se pudo guardar el canal. Inténtalo de nuevo",
+		"testError": "No se pudo enviar la prueba. Inténtalo de nuevo.",
+		"removeError": "No se pudo eliminar el canal. Inténtalo de nuevo."
+	},
+	"remove": {
+		"title": "¿Eliminar el canal?",
+		"description": "SDKDue dejará de enviar a {{name}}.",
+		"action": "Eliminar"
+	},
+	"form": {
+		"addTitle": "Añadir canal",
+		"editTitle": "Editar canal",
+		"description": "Los destinos se guardan cifrados y no se vuelven a mostrar.",
+		"type": "Tipo",
+		"name": "Nombre",
+		"recipients": "Destinatarios adicionales",
+		"recipientsHelp": "Una dirección por línea. Déjalo vacío para enviar a la dirección de tu cuenta. Cada dirección nueva recibe una solicitud de confirmación.",
+		"tooMany_one": "No introduzcas más de {{count}} dirección.",
+		"tooMany_many": "No introduzcas más de {{count}} de direcciones.",
+		"tooMany_other": "No introduzcas más de {{count}} direcciones.",
+		"webhookUrl": "URL del webhook",
+		"botToken": "Token del bot",
+		"chatId": "ID del chat",
+		"url": "URL",
+		"keepHint": "Deja un campo vacío para conservar el valor guardado.",
+		"save": "Guardar",
+		"add": "Añadir canal"
+	},
+	"secret": {
+		"title": "Secreto de firma",
+		"description": "Cópialo ahora. No podrás volver a verlo.",
+		"label": "Secreto de firma",
+		"done": "Listo"
+	},
+	"builtIn": {
+		"title": "El correo de tu cuenta",
+		"active": "Activo",
+		"note": "Cada recordatorio llega a esta dirección. Viene incluida, así que no hay nada que configurar ni quitar."
+	}
+}

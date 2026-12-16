@@ -1,0 +1,39 @@
+name: Bug
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please leave out passwords, API keys, the content of `.env` and data of your clients.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Press …
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: For your own installation, the output of `git rev-parse --short HEAD`. For the hosted site, write "sdkdue.com".
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and language, or operating system and Docker version
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: From `make logs`, if they help.
+      render: text

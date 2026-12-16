@@ -1,0 +1,115 @@
+{
+	"page": {
+		"title": "Importer des fiches depuis un CSV",
+		"description": "Ajoutez ou mettez à jour de nombreuses fiches en une fois. Prévisualisez d’abord le fichier : rien ne change avant que vous l’appliquiez."
+	},
+	"template": {
+		"heading": "Partir du modèle",
+		"body": "Le modèle contient toutes les colonnes que SDKDue lit et une ligne d’exemple. Dans votre fichier, une cellule vide conserve la valeur déjà enregistrée.",
+		"download": "Télécharger le modèle",
+		"error": "Le modèle n’a pas pu être téléchargé. Réessayez"
+	},
+	"file": {
+		"heading": "Ajouter votre fichier",
+		"limits": "Jusqu’à {{size}} Mo et {{rows}} lignes, avec les noms de colonnes sur la première ligne.",
+		"upload": "Choisir un fichier CSV",
+		"chosen": "Chargé : {{name}}",
+		"pasteLabel": "Ou collez le texte CSV",
+		"notCsv": "Choisissez un fichier dont le nom se termine par .csv.",
+		"tooLarge": "Le fichier dépasse {{size}} Mo. Divisez-le et importez chaque partie.",
+		"readError": "Le fichier n’a pas pu être lu. Réessayez ou collez son texte.",
+		"required": "Choisissez un fichier CSV ou collez du texte CSV.",
+		"drop": "ou déposez-le ici"
+	},
+	"preview": {
+		"action": "Prévisualiser",
+		"running": "Vérification du fichier…",
+		"again": "Prévisualiser à nouveau",
+		"errorTitle": "Ce fichier ne peut pas être importé",
+		"error": "Le fichier n’a pas pu être vérifié. Réessayez.",
+		"heading": "Aperçu",
+		"description": "Rien n’a encore changé. Vérifiez chaque ligne, puis appliquez.",
+		"accounts_one": "L’application crée aussi {{count}} compte développeur :",
+		"accounts_many": "L’application crée aussi {{count}} comptes développeur :",
+		"accounts_other": "L’application crée aussi {{count}} comptes développeur :",
+		"stale": "Le texte a changé après l’aperçu. Prévisualisez-le à nouveau avant de l’appliquer.",
+		"expired": "Cet aperçu a expiré à {{time}}. Prévisualisez à nouveau le fichier pour l’appliquer.",
+		"validUntil": "Cet aperçu peut être appliqué jusqu’à {{time}}."
+	},
+	"counts": {
+		"create": "À créer",
+		"update": "À mettre à jour",
+		"unchanged": "Inchangées",
+		"error": "Avec erreurs",
+		"over_limit": "Au-delà de la limite"
+	},
+	"table": {
+		"caption": "Lignes du fichier",
+		"onlyErrors": "Seulement les lignes avec erreurs",
+		"line": "Ligne",
+		"package": "Paquet",
+		"formFactor": "Format d’appareil",
+		"action": "Résultat",
+		"details": "Modifications ou problèmes",
+		"onlyOverLimit": "Seulement les lignes au-delà de la limite de fiches"
+	},
+	"action": {
+		"create": "Création",
+		"update": "Mise à jour",
+		"unchanged": "Inchangée",
+		"error": "Non importée",
+		"over_limit": "Au-delà de la limite"
+	},
+	"limit": {
+		"title": "Certaines lignes dépassent la limite de fiches du compte",
+		"body_one": "Un compte contient jusqu’à {{limit}} fiches, archives comprises, et {{active}} est utilisée. Les lignes qui tiennent dans la limite sont appliquées ; celles qui en ajouteraient davantage sont ignorées. Supprimez les fiches dont vous n’avez plus besoin pour importer le reste.",
+		"body_many": "Un compte contient jusqu’à {{limit}} fiches, archives comprises, et {{active}} sont utilisées. Les lignes qui tiennent dans la limite sont appliquées ; celles qui en ajouteraient davantage sont ignorées. Supprimez les fiches dont vous n’avez plus besoin pour importer le reste.",
+		"body_other": "Un compte contient jusqu’à {{limit}} fiches, archives comprises, et {{active}} sont utilisées. Les lignes qui tiennent dans la limite sont appliquées ; celles qui en ajouteraient davantage sont ignorées. Supprimez les fiches dont vous n’avez plus besoin pour importer le reste.",
+		"rows_one": "{{rows}} ligne dépasse la limite, à la ligne :",
+		"rows_many": "{{rows}} de lignes dépassent la limite, aux lignes :",
+		"rows_other": "{{rows}} lignes dépassent la limite, aux lignes :"
+	},
+	"apply": {
+		"action_one": "Appliquer {{count}} ligne",
+		"action_many": "Appliquer {{count}} lignes",
+		"action_other": "Appliquer {{count}} lignes",
+		"running": "Application…",
+		"conflictTitle": "Votre portefeuille a changé",
+		"conflict": "Votre portefeuille a changé après cet aperçu : le résultat pourrait être différent. Prévisualisez à nouveau le fichier, puis appliquez-le.",
+		"error": "L’import n’a pas pu être appliqué"
+	},
+	"blocked": {
+		"lines": "Lignes avec erreurs :",
+		"nothing": "Chaque ligne correspond déjà à votre portefeuille. Il n’y a rien à appliquer.",
+		"onlyErrors_one": "{{count}} ligne contient une erreur et aucune autre ligne ne crée ni ne met à jour de fiche. Corrigez le fichier et prévisualisez à nouveau.",
+		"onlyErrors_many": "{{count}} lignes contiennent des erreurs et aucune autre ligne ne crée ni ne met à jour de fiche. Corrigez le fichier et prévisualisez à nouveau.",
+		"onlyErrors_other": "{{count}} lignes contiennent des erreurs et aucune autre ligne ne crée ni ne met à jour de fiche. Corrigez le fichier et prévisualisez à nouveau.",
+		"overLimit_one": "{{count}} ligne ajouterait une fiche au-delà de la limite de fiches, et aucune autre ligne ne crée ni ne met à jour de fiche. Supprimez les fiches dont vous n’avez plus besoin, puis prévisualisez à nouveau.",
+		"overLimit_many": "{{count}} lignes ajouteraient des fiches au-delà de la limite de fiches, et aucune autre ligne ne crée ni ne met à jour de fiche. Supprimez les fiches dont vous n’avez plus besoin, puis prévisualisez à nouveau.",
+		"overLimit_other": "{{count}} lignes ajouteraient des fiches au-delà de la limite de fiches, et aucune autre ligne ne crée ni ne met à jour de fiche. Supprimez les fiches dont vous n’avez plus besoin, puis prévisualisez à nouveau."
+	},
+	"partial": {
+		"skipped_one": "{{count}} ligne contient une erreur et sera ignorée : elle ne sera pas importée. L’application importe les autres lignes.",
+		"skipped_many": "{{count}} lignes contiennent des erreurs et seront ignorées : elles ne seront pas importées. L’application importe les autres lignes.",
+		"skipped_other": "{{count}} lignes contiennent des erreurs et seront ignorées : elles ne seront pas importées. L’application importe les autres lignes.",
+		"overLimit_one": "{{count}} ligne ajouterait une fiche au-delà de la limite de fiches et sera ignorée, à la ligne :",
+		"overLimit_many": "{{count}} lignes ajouteraient des fiches au-delà de la limite de fiches et seront ignorées, aux lignes :",
+		"overLimit_other": "{{count}} lignes ajouteraient des fiches au-delà de la limite de fiches et seront ignorées, aux lignes :"
+	},
+	"result": {
+		"heading": "Import appliqué",
+		"body": "Les lignes ont été enregistrées dans votre portefeuille. L’historique de chaque fiche consigne l’import.",
+		"accounts_one": "{{count}} compte développeur a été créé :",
+		"accounts_many": "{{count}} comptes développeur ont été créés :",
+		"accounts_other": "{{count}} comptes développeur ont été créés :",
+		"open": "Ouvrir le portefeuille",
+		"again": "Importer un autre fichier"
+	},
+	"countsApplied": {
+		"create": "Créées",
+		"update": "Mises à jour",
+		"unchanged": "Inchangées",
+		"error": "Ignorées pour erreur",
+		"over_limit": "Ignorées, au-delà de la limite"
+	}
+}

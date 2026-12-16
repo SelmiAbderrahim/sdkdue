@@ -1,0 +1,73 @@
+{
+	"title": "Channels",
+	"description": "Where SDKDue sends your notifications.",
+	"add": "Add channel",
+	"empty": "No other channels yet.",
+	"loadError": "Channels could not load. Retry to restore the list.",
+	"types": {
+		"email": "Email",
+		"slack": "Slack",
+		"discord": "Discord",
+		"telegram": "Telegram",
+		"webhook": "Webhook"
+	},
+	"off": "Off",
+	"enabled": "Enabled",
+	"enabledFor": "Enable {{name}}",
+	"accountAddress": "Sends to your account email address.",
+	"confirmed": "Confirmed",
+	"pending": "Waiting for confirmation",
+	"test": {
+		"button": "Send test",
+		"sent": "Test message sent",
+		"logged": "Email sending is not available right now, so the test message was not delivered. Try again later",
+		"failed": {
+			"blocked": "The test was not sent: the destination is not allowed.",
+			"rejected": "The destination rejected the test (status {{status}}).",
+			"unreachable": "The destination could not be reached.",
+			"config": "The test was not sent: check this channel's settings."
+		}
+	},
+	"toast": {
+		"created": "Channel added",
+		"updated": "Channel saved",
+		"removed": "Channel removed",
+		"saveError": "Could not save the channel. Try again",
+		"testError": "Could not send the test. Try again.",
+		"removeError": "Could not remove the channel. Try again."
+	},
+	"remove": {
+		"title": "Remove channel?",
+		"description": "SDKDue will stop sending to {{name}}.",
+		"action": "Remove"
+	},
+	"form": {
+		"addTitle": "Add channel",
+		"editTitle": "Edit channel",
+		"description": "Destinations are stored encrypted and are not shown again.",
+		"type": "Type",
+		"name": "Name",
+		"recipients": "Extra recipients",
+		"recipientsHelp": "One address per line. Leave blank to send to your account address. Each new address receives a confirmation request.",
+		"tooMany_one": "Enter no more than {{count}} address.",
+		"tooMany_other": "Enter no more than {{count}} addresses.",
+		"webhookUrl": "Webhook URL",
+		"botToken": "Bot token",
+		"chatId": "Chat ID",
+		"url": "URL",
+		"keepHint": "Leave a field blank to keep its saved value.",
+		"save": "Save",
+		"add": "Add channel"
+	},
+	"secret": {
+		"title": "Signing secret",
+		"description": "Copy this now. You won't be able to see it again.",
+		"label": "Signing secret",
+		"done": "Done"
+	},
+	"builtIn": {
+		"title": "Your account email",
+		"active": "Active",
+		"note": "Every reminder goes to this address. It is built in, so there is nothing to set up or remove."
+	}
+}

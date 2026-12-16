@@ -1,0 +1,354 @@
+{
+	"toc": "En esta página",
+	"eyebrow": "Información legal",
+	"lastUpdated": "Última actualización: {{date}}",
+	"terms": {
+		"meta": {
+			"title": "Términos de uso: seguimiento con SDKDue",
+			"description": "Las condiciones de uso de SDKDue: qué hace y qué no hace el servicio, claves API, uso aceptable, responsabilidad y rescisión."
+		},
+		"title": "Términos de uso",
+		"intro": "Estos Términos de uso (los «Términos») regulan el uso de SDKDue («SDKDue», «el Servicio»), un servicio alojado que opera {{operator}} («nosotros»). SDKDue guarda un registro de las fichas de Google Play que usted introduce, las compara con los requisitos de nivel de API de destino, le avisa antes de que un requisito entre en vigor y exporta un registro con los resultados. Al crear una cuenta o usar el Servicio, usted acepta estos Términos.",
+		"sections": {
+			"acceptance": {
+				"title": "Aceptación",
+				"body": [
+					"Al crear una cuenta o usar el Servicio, usted confirma que tiene capacidad para celebrar un contrato vinculante y que acepta estos Términos y la Política de privacidad. Si usa SDKDue en nombre de una empresa o de un cliente, confirma que puede aceptar estos Términos en su nombre.",
+					"Si no está de acuerdo, no use el Servicio."
+				]
+			},
+			"service": {
+				"title": "Qué hace SDKDue",
+				"body": [
+					"SDKDue almacena las fichas, los tipos de dispositivo, los niveles de API de destino, las prórrogas, las exenciones y las pruebas que usted introduce o importa, calcula un estado de plazo para cada uno, envía los recordatorios que usted configura y genera exportaciones del registro.",
+					"SDKDue hace un seguimiento y envía recordatorios. No se conecta a Google Play Console, no envía ni modifica nada en Google Play y no cambia lo que Google decida sobre sus aplicaciones, sus solicitudes de prórroga o sus exenciones."
+				]
+			},
+			"statuses": {
+				"title": "Datos de las reglas y estados",
+				"body": [
+					"Cada estado se calcula a partir de datos de reglas que contrastamos con las páginas publicadas por Google en una fecha que se muestra junto a cada regla, y a partir de la información que usted introduce y confirma. Google puede cambiar sus requisitos, sus fechas o sus páginas en cualquier momento, y nuestros datos de reglas pueden ir con retraso respecto a ese cambio.",
+					"Un estado, un recordatorio o una exportación es una ayuda para su propia planificación, no un asesoramiento ni una garantía de cumplimiento. No garantizamos que una ficha siga visible, que se acepte una actualización ni que se conceda una prórroga o una exención. Consulte los avisos de Google y su Play Console antes de basarse en una fecha."
+				]
+			},
+			"accounts": {
+				"title": "Su cuenta",
+				"body": [
+					"Necesita una cuenta para usar el panel. Indique una dirección de correo electrónico válida, mantenga segura su contraseña y no comparta su cuenta.",
+					"Usted es responsable de todo lo que se haga a través de su cuenta, incluidos los cambios realizados con sus claves API o mediante importaciones CSV. Avísenos de inmediato si cree que su cuenta se ha visto comprometida."
+				]
+			},
+			"apiKeys": {
+				"title": "Claves API",
+				"body": [
+					"Puede crear claves API para actualizar fichas desde sus propios sistemas, por ejemplo desde una canalización de compilación. Cada clave se muestra una sola vez al crearla; manténgala en secreto, guárdela solo donde sea necesaria y revóquela de inmediato si ha podido quedar expuesta.",
+					"Los cambios realizados con una de sus claves cuentan como cambios hechos por usted. Podemos limitar la frecuencia de las solicitudes para mantener el Servicio disponible para todos."
+				]
+			},
+			"acceptableUse": {
+				"title": "Uso aceptable",
+				"body": [
+					"Use el Servicio de forma lícita y solo para su propia cartera o las carteras que gestiona. Usted no debe:"
+				],
+				"items": [
+					"Introducir datos personales, como direcciones de correo de responsables o destinatarios, que no esté autorizado a compartir con nosotros.",
+					"Añadir destinos de recordatorios o destinatarios que no controle o a los que no esté autorizado a contactar.",
+					"Enviar solicitudes diseñadas para sobrecargar el Servicio, su API o un destino que usted configure.",
+					"Intentar acceder a otras cuentas, a nuestros sistemas o a datos que no sean suyos.",
+					"Revender o sublicenciar el Servicio, ni copiar masivamente sus datos de reglas para ofrecerlos en otro lugar.",
+					"Subir contenido ilícito, infractor o malicioso."
+				],
+				"note": "Los límites anteriores sobre la reventa y la copia se aplican a este servicio alojado. No limitan los derechos que le otorga la licencia del código fuente de SDKDue."
+			},
+			"yourContent": {
+				"title": "Su contenido",
+				"body": [
+					"Usted conserva la titularidad de las fichas, notas, enlaces de pruebas y demás contenido que añada («Su contenido»). Nos permite almacenar y tratar Su contenido únicamente para prestarle el Servicio.",
+					"Usted es responsable de la exactitud de Su contenido y de tener derecho a introducirlo, incluidos los nombres y direcciones de correo de las personas que añada."
+				]
+			},
+			"thirdParty": {
+				"title": "Servicios de terceros",
+				"body": [
+					"Los recordatorios enviados a Slack, Discord, Telegram, un webhook o un buzón de correo los entregan esos servicios conforme a sus propios términos. No somos responsables de cómo trata un servicio de terceros un mensaje una vez que se lo entregamos, ni de sus interrupciones."
+				]
+			},
+			"availability": {
+				"title": "Disponibilidad y cambios en el Servicio",
+				"body": [
+					"Trabajamos para mantener el Servicio disponible y los recordatorios a tiempo, pero no prometemos un servicio ininterrumpido. El mantenimiento, las interrupciones y los retrasos de los proveedores de correo o mensajería pueden retrasar o impedir un recordatorio.",
+					"No use SDKDue como su única comprobación antes de un plazo. Podemos cambiar o retirar funciones; si un cambio reduce de forma sustancial el Servicio, se lo comunicaremos con antelación."
+				]
+			},
+			"disclaimers": {
+				"title": "Exención de garantías",
+				"body": [
+					"En la medida en que la ley lo permita, el Servicio se presta «tal cual» y «según disponibilidad», sin garantías de ningún tipo, expresas o implícitas, incluidas la idoneidad para un fin concreto, la exactitud de los datos de reglas y la no infracción."
+				]
+			},
+			"liability": {
+				"title": "Limitación de responsabilidad",
+				"body": [
+					"En la medida en que la ley lo permita, {{operatorName}} no responde de daños indirectos, incidentales, especiales o consecuentes, ni de la pérdida de beneficios, ingresos, datos o reputación, incluidas las pérdidas causadas por que una ficha quede oculta o se rechace una actualización.",
+					"En la medida en que la ley lo permita, nuestra responsabilidad total por todas las reclamaciones relacionadas con el Servicio se limita al importe que nos haya pagado por el Servicio en los 12 meses anteriores a la reclamación.",
+					"Nada de lo dispuesto en estos Términos limita una responsabilidad que no pueda limitarse conforme a la ley aplicable."
+				]
+			},
+			"termination": {
+				"title": "Rescisión",
+				"body": [
+					"Puede dejar de usar el Servicio en cualquier momento y eliminar su cuenta en Preferencias, como se describe en la Política de privacidad.",
+					"Podemos suspender o cerrar su cuenta si incumple estos Términos, si la ley lo exige o si dejamos de prestar el Servicio. Cuando se cierra una cuenta, sus datos se eliminan como se describe en la Política de privacidad."
+				]
+			},
+			"trademarks": {
+				"title": "Independencia y marcas",
+				"body": [
+					"SDKDue no está afiliado a Google ni cuenta con su respaldo o patrocinio. Google Play y Android son marcas comerciales de Google LLC.",
+					"Los demás nombres y marcas que aparecen en SDKDue pertenecen a sus titulares y se usan solo para describir con qué funciona el Servicio."
+				]
+			},
+			"changes": {
+				"title": "Cambios en estos Términos",
+				"body": [
+					"Podemos actualizar estos Términos. Cuando lo hagamos, cambiaremos la fecha de «Última actualización» indicada arriba y, si los cambios son sustanciales, se lo comunicaremos con antelación por correo electrónico o en el panel. Si sigue usando el Servicio después de que un cambio entre en vigor, acepta los Términos actualizados."
+				]
+			},
+			"governingLaw": {
+				"title": "Ley aplicable y controversias",
+				"body": [
+					"Estos Términos se rigen por las leyes del país donde estamos establecidos{{inCountry}}. Antes de iniciar cualquier procedimiento formal, póngase en contacto con nosotros para que podamos intentar resolver el asunto de forma amistosa.",
+					"Nada de lo dispuesto en estos Términos le priva de los derechos imperativos que tenga como consumidor según la ley del país en el que reside."
+				]
+			},
+			"contact": {
+				"title": "Contacto",
+				"body": [
+					"{{operator}}. Si tiene preguntas sobre estos Términos, escriba a:"
+				]
+			}
+		}
+	},
+	"privacy": {
+		"meta": {
+			"title": "Política de privacidad: qué recopila SDKDue",
+			"description": "Qué datos personales trata SDKDue, qué encargados intervienen solo si están configurados, cuánto tiempo se conservan y cómo solicitar acceso o supresión."
+		},
+		"title": "Política de privacidad",
+		"intro": "Esta Política de privacidad explica qué datos personales trata SDKDue cuando usted visita el sitio web o usa el Servicio, con qué fin, quién los recibe, cuánto tiempo se conservan y qué derechos tiene.",
+		"sections": {
+			"controller": {
+				"title": "Responsable del tratamiento",
+				"body": [
+					"SDKDue es operado por {{operator}} («nosotros»), responsable del tratamiento de los datos personales descritos en esta política.",
+					"SDKDue es un servicio alojado que hace un seguimiento de los requisitos de nivel de API de destino de Google Play para las fichas que usted introduce y le avisa antes de que entren en vigor. SDKDue no está afiliado a Google ni cuenta con su respaldo o patrocinio."
+				]
+			},
+			"dataWeCollect": {
+				"title": "Datos que recopilamos",
+				"body": [
+					"Tratamos los siguientes datos:"
+				],
+				"items": [
+					"Datos de la cuenta: su nombre, su dirección de correo electrónico, un hash unidireccional de su contraseña (nunca la contraseña en sí), su zona horaria y su idioma, y un registro de cada sesión iniciada con su dirección IP y los datos del navegador.",
+					"Datos de las fichas que usted introduce o importa: nombres de paquete, títulos, nombres de clientes y responsables, direcciones de correo de los responsables, niveles de API de destino, códigos y nombres de versión, fechas de los paquetes, solicitudes de prórroga y de exención y quién las confirmó, enlaces y notas de pruebas, etiquetas de cuentas de desarrollador y el historial de cambios de cada ficha.",
+					"Ajustes de notificación: los canales de recordatorio que configura, como destinatarios de correo adicionales, destinos de Slack, Discord o Telegram y direcciones de webhook. Sus secretos se cifran en reposo.",
+					"Historial de recordatorios y exportaciones: qué recordatorios se enviaron, a qué canal y con qué resultado, y las exportaciones del registro que realizó.",
+					"Claves API: el nombre, un breve prefijo visible y un hash unidireccional de cada clave. La clave completa se le muestra una sola vez y nunca se almacena.",
+					"Solicitudes de soporte: los mensajes que nos envía y su estado."
+				]
+			},
+			"notCollected": {
+				"title": "Lo que no recopilamos",
+				"body": [
+					"SDKDue no almacena credenciales de cuentas de Google y no se conecta a Google Play Console. Todo lo que SDKDue sabe de una ficha procede de lo que usted introduce, importa desde un archivo CSV o envía con una clave API.",
+					"La comprobación de plazos del sitio web público se ejecuta en su navegador. Lo que introduce allí permanece en su navegador hasta que lo guarda en una cuenta."
+				]
+			},
+			"howWeUse": {
+				"title": "Cómo usamos sus datos",
+				"body": [
+					"Usamos sus datos para:"
+				],
+				"items": [
+					"Prestar el Servicio: almacenar sus fichas, calcular sus estados, enviar los recordatorios que configura y generar sus exportaciones.",
+					"Permitirle iniciar sesión y mantener segura su cuenta.",
+					"Enviar correos del servicio: verificación de la dirección, restablecimiento de la contraseña, solicitudes de confirmación a los destinatarios adicionales y responsables de fichas que añada, y sus recordatorios.",
+					"Atender las solicitudes de soporte.",
+					"Detectar y prevenir abusos, fraudes y problemas técnicos."
+				]
+			},
+			"legalBases": {
+				"title": "Bases jurídicas",
+				"body": [
+					"Cuando se aplica el RGPD o una ley similar, nos basamos en estas bases jurídicas:"
+				],
+				"items": [
+					"Ejecución de un contrato: para prestar el Servicio que ha contratado, incluidos los recordatorios y las exportaciones.",
+					"Intereses legítimos: para proteger el Servicio y prevenir abusos. Puede oponerse en cualquier momento.",
+					"Obligación legal: para atender las solicitudes legítimas de las autoridades.",
+					"Consentimiento: para la confirmación que da un destinatario adicional o un responsable de ficha antes de recibir recordatorios."
+				]
+			},
+			"cookies": {
+				"title": "Cookies",
+				"body": [
+					"SDKDue usa una única cookie esencial, que mantiene su sesión iniciada, y el almacenamiento del navegador para sus preferencias. No usa cookies de analítica, publicidad ni seguimiento y no cuenta las visitas."
+				],
+				"cookiesLink": "Leer la Política de cookies"
+			},
+			"sharing": {
+				"title": "Encargados y destinatarios",
+				"body": [
+					"No vendemos datos personales. Solo los compartimos con estos encargados del tratamiento, cada uno solo si esta instalación lo usa, y solo en la medida necesaria:"
+				],
+				"items": [
+					"{{host}}: aloja los servidores y la base de datos que almacenan sus datos.",
+					"Resend (Resend, Inc.): entrega los correos de SDKDue, como la verificación, el restablecimiento de la contraseña, las confirmaciones y los recordatorios, si el envío de correo está configurado.",
+					"Destinos que usted elige: cuando añade Slack, Discord, Telegram o un webhook, sus recordatorios se entregan allí conforme a los términos propios de ese servicio.",
+					"Autoridades: cuando la ley nos obliga a comunicar datos."
+				]
+			},
+			"retention": {
+				"title": "Cuánto tiempo conservamos los datos",
+				"body": [
+					"Conservamos los datos solo el tiempo necesario:"
+				],
+				"items": [
+					"Datos de la cuenta, fichas, ajustes de notificación, historial de recordatorios y exportaciones, claves API y solicitudes de soporte: hasta que usted los elimine o se elimine su cuenta.",
+					"Registros de sesión: hasta que la sesión finaliza o caduca.",
+					"Registros del servidor: durante un periodo limitado, por motivos de seguridad y resolución de problemas."
+				]
+			},
+			"deletion": {
+				"title": "Eliminación de sus datos",
+				"body": [
+					"Puede eliminar usted mismo fichas, canales de notificación y claves API en cualquier momento desde el panel, y toda su cuenta en Preferencias. Si no puede iniciar sesión, escriba a la dirección indicada más abajo desde la dirección de correo de la cuenta.",
+					"Cuando se elimina una cuenta, se eliminan con ella sus fichas, tipos de dispositivo, prórrogas, pruebas, historial, canales de notificación, registros de recordatorios y exportaciones, claves API y sesiones. Atendemos cada solicitud sin demora indebida y dentro del plazo que fija la ley."
+				]
+			},
+			"yourRights": {
+				"title": "Sus derechos",
+				"body": [
+					"Según dónde resida, puede solicitar el acceso a sus datos personales, su rectificación, su supresión, la limitación del tratamiento y una copia portable, y puede oponerse al tratamiento basado en intereses legítimos. Los residentes en California pueden preguntar qué datos recopilamos y solicitar su eliminación; no vendemos ni compartimos datos personales a cambio de dinero para publicidad conductual entre contextos.",
+					"Para ejercer estos derechos, escríbanos a la dirección indicada más abajo. También puede presentar una reclamación ante la autoridad de protección de datos de su lugar de residencia. No le trataremos de forma diferente por ejercer sus derechos."
+				]
+			},
+			"security": {
+				"title": "Seguridad",
+				"body": [
+					"Las contraseñas y las claves API solo se almacenan como hashes unidireccionales. Los secretos de notificación se cifran en reposo con AES-256-GCM. Todas las conexiones a SDKDue usan HTTPS, y el acceso a sus datos está limitado a su cuenta.",
+					"Ningún sistema es perfectamente seguro, pero trabajamos para proteger sus datos y responder con rapidez a cualquier incidente."
+				]
+			},
+			"transfers": {
+				"title": "Transferencias internacionales",
+				"body": [
+					"Algunos de los encargados indicados arriba, como Resend, pueden tratar datos fuera de su país, incluso en Estados Unidos. Cuando la ley lo exige, estas transferencias se basan en garantías como las cláusulas contractuales tipo, según lo establecido en los términos propios de cada encargado."
+				]
+			},
+			"children": {
+				"title": "Menores",
+				"body": [
+					"SDKDue es un servicio para editores de aplicaciones y no está dirigido a menores de 16 años. No recopilamos a sabiendas sus datos personales. Si cree que un menor nos ha facilitado datos personales, contacte con nosotros y los eliminaremos."
+				]
+			},
+			"changes": {
+				"title": "Cambios en esta política",
+				"body": [
+					"Podemos actualizar esta Política de privacidad. Cuando lo hagamos, cambiaremos la fecha de «Última actualización» indicada arriba y, si los cambios son sustanciales, tomaremos medidas razonables para comunicárselo con antelación."
+				]
+			},
+			"contact": {
+				"title": "Contacto",
+				"body": [
+					"{{operator}}. Para consultas sobre privacidad o para ejercer sus derechos, escriba a:"
+				]
+			}
+		}
+	},
+	"cookies": {
+		"meta": {
+			"title": "Política de cookies: cookies y almacenamiento",
+			"description": "La única cookie esencial y el almacenamiento que usa SDKDue para la sesión, el idioma, el tema y las guías, y cómo borrarlos. Sin cookies de analítica."
+		},
+		"title": "Política de cookies",
+		"intro": "Esta Política de cookies enumera las cookies y el almacenamiento del navegador que usa SDKDue, con qué fin, durante cuánto tiempo y cómo puede controlarlos. Léala junto con la Política de privacidad.",
+		"table": {
+			"headers": [
+				"Nombre",
+				"Instalada por",
+				"Finalidad",
+				"Tipo y duración"
+			],
+			"rows": {
+				"session": {
+					"purpose": "Esencial: mantiene su sesión iniciada. Con HTTPS, el nombre empieza por __Secure-.",
+					"duration": "Cookie, hasta 3 días"
+				},
+				"theme": {
+					"purpose": "Recuerda el modo claro u oscuro.",
+					"duration": "Almacenamiento local, hasta que lo borre"
+				},
+				"language": {
+					"purpose": "Recuerda el idioma que eligió.",
+					"duration": "Almacenamiento local, hasta que lo borre"
+				},
+				"guide": {
+					"purpose": "Recuerda su progreso en las guías de la aplicación, por cuenta. Solo en el panel.",
+					"duration": "Almacenamiento local, hasta que cierre la sesión o lo borre"
+				},
+				"sidebar": {
+					"purpose": "Recuerda si la barra lateral del panel está contraída.",
+					"duration": "Almacenamiento local, hasta que lo borre"
+				},
+				"deadlineCheck": {
+					"purpose": "Conserva las aplicaciones que introdujo en la comprobación de plazos mientras se registra, para poder guardarlas en su cuenta. No se envía nada a SDKDue hasta que las guarda.",
+					"duration": "Almacenamiento de sesión, hasta que cierre la pestaña o guarde las aplicaciones"
+				}
+			}
+		},
+		"sections": {
+			"what": {
+				"title": "Cookies y almacenamiento del navegador",
+				"body": [
+					"Las cookies son pequeños archivos de texto que un sitio web guarda en su navegador. El almacenamiento local y el almacenamiento de sesión son funciones similares del navegador: el almacenamiento local conserva los datos hasta que se borran, el de sesión hasta que se cierra la pestaña.",
+					"SDKDue usa una cookie esencial para mantener su sesión iniciada y el almacenamiento del navegador para sus preferencias. No instala cookies de analítica, publicidad ni seguimiento."
+				]
+			},
+			"types": {
+				"title": "Qué guarda SDKDue",
+				"body": [
+					"La tabla enumera todas las cookies y claves de almacenamiento que SDKDue puede crear. Las claves que empiezan por sdkdue pertenecen a SDKDue."
+				]
+			},
+			"managing": {
+				"title": "Borrar las cookies y el almacenamiento",
+				"body": [
+					"Puede eliminar las cookies y borrar el almacenamiento desde los ajustes de su navegador. Si elimina la cookie de sesión, se cerrará su sesión."
+				]
+			},
+			"changes": {
+				"title": "Cambios en esta política",
+				"body": [
+					"Actualizamos esta Política de cookies cuando cambian las cookies o las claves de almacenamiento que usamos, y en ese caso cambiamos la fecha de «Última actualización» indicada arriba."
+				]
+			},
+			"contact": {
+				"title": "Contacto",
+				"body": [
+					"{{operator}}. Si tiene preguntas sobre esta Política de cookies, escriba a:"
+				]
+			}
+		}
+	},
+	"operator": {
+		"details": "{{name}}, {{address}}, {{country}}",
+		"unnamed": {
+			"agent": "la persona u organización responsable de este sitio",
+			"subject": "la persona u organización responsable de este sitio",
+			"host": "El proveedor de alojamiento de este sitio, que el operador no ha indicado"
+		},
+		"notice": "El operador de este sitio no ha añadido sus datos: aquí faltan su nombre, su dirección y su dirección de contacto."
+	}
+}

@@ -1,0 +1,162 @@
+{
+	"index": {
+		"description": "Cómo calcula SDKDue cada estado y cada fecha, y cómo darle tus datos.",
+		"topicsHeading": "Temas",
+		"filterLabel": "Filtrar temas",
+		"noMatch": "Ningún tema coincide con este filtro.",
+		"clearFilter": "Borrar filtro",
+		"results_one": "{{count}} tema",
+		"results_other": "{{count}} temas",
+		"results_many": "{{count}} temas",
+		"summary": {
+			"statuses": "Los siete estados, qué significa cada uno y qué hacer en cada caso.",
+			"rules": "De dónde sale cada fecha determinante, las versiones de las reglas y los ciclos que Google no ha publicado.",
+			"csv": "Cada columna de un archivo de importación, qué significa y qué formato tiene.",
+			"ci": "Envía la API de destino y el código de versión de cada versión publicada desde tu proceso de compilación.",
+			"reminders": "Cuándo se envían los recordatorios, a quién y cómo cambiar las etapas.",
+			"extensions": "Registrar el tiempo que concedió Google, qué cuenta y el plazo que permite cada regla.",
+			"evidence": "Enlaces y notas que muestran cómo se actualizó un tipo de dispositivo.",
+			"exemptions": "Declarar y confirmar que una ficha no tiene que cumplir las reglas."
+		}
+	},
+	"back": "Todos los temas de ayuda",
+	"statuses": {
+		"intro": "Cada tipo de dispositivo de una ficha recibe un estado, calculado a partir de la API de destino de su último bundle de producción y de las reglas de Google Play vigentes.",
+		"precedence": "Para un tipo de dispositivo, cuando se aplica más de un estado, gana el primero de esta lista.",
+		"status": "Estado",
+		"meaning": "Qué significa",
+		"next": "Qué hacer",
+		"provisional": "Una regla provisional, para un ciclo que Google aún no ha publicado, nunca deja una ficha en Vencido, Prorrogado o Actualización bloqueada. Solo añade una nota sobre el próximo ciclo.",
+		"confirmation": "Exento y Prorrogado dependen de tu confirmación: Google Play no se los comunica a SDKDue, así que la pantalla indica cuándo un estado depende de lo que has introducido.",
+		"listingOrder": "Una ficha muestra el peor estado de sus tipos de dispositivo, en este orden:",
+		"listingOrderWhy": "Un plazo real va antes que «Sin verificar»: introducir algo que aún no has confirmado nunca hace que una ficha parezca menos urgente. Un tipo de dispositivo sin verificar solo porque una declaración no está confirmada (una exención o una prórroga aprobada), o porque la fecha de fin de una prórroga queda fuera del plazo que Google permite, cuenta con el estado que tendría sin esa declaración. La ficha muestra entonces, por ejemplo, «Vencido · 1 dato por confirmar»."
+	},
+	"rules": {
+		"intro": "Cada fecha determinante procede de una regla de API de destino publicada por Google Play. Cada regla indica la página de la que procede y el día en que se comprobó por última vez, y cada estado, recordatorio y exportación nombra la versión de la regla que usó.",
+		"levels": "Una regla tiene dos niveles: el que deben usar como destino las apps nuevas y las actualizaciones, y el que deben usar las apps existentes para seguir visibles para los usuarios nuevos en versiones recientes de Android.",
+		"versions": "Cuando Google cambia una regla, SDKDue añade una versión nueva en lugar de modificar la anterior, de modo que una exportación anterior sigue nombrando la versión con la que se hizo.",
+		"provisional": "Cuando Google no ha publicado el próximo ciclo, SDKDue lo dice tal cual y no muestra ni nivel ni fecha. Un ciclo provisional solo aparece como nota y nunca cambia un estado.",
+		"disagree": "Cuando las propias páginas de Google se contradicen, la nota de la regla lo indica y SDKDue aplica la lectura más estricta.",
+		"extensions": "Las prórrogas se solicitan en Play Console. Ninguna API de Google las comunica, así que las introduces y confirmas aquí; una prórroga aprobada traslada la fecha determinante a su fecha de fin.",
+		"tableHeading": "Reglas vigentes",
+		"formFactor": "Tipo de dispositivo",
+		"rule": "Regla",
+		"updateMin": "Apps nuevas y actualizaciones",
+		"existingMin": "Apps existentes",
+		"dates": "Fechas",
+		"effective": "En vigor desde",
+		"extensionUntil": "Prórroga hasta",
+		"source": "Fuente",
+		"sourceLink": "Página de Google Play",
+		"checked": "Comprobada el {{date}}",
+		"notPublished": "Sin publicar",
+		"note": "Nota registrada con la regla (en inglés):",
+		"states": {
+			"published": "Publicada",
+			"provisional": "Provisoria",
+			"retired": "Retirada"
+		},
+		"empty": "Aún no hay ninguna regla publicada.",
+		"loadError": "No se pudieron cargar las reglas. Reintenta para volver a intentarlo.",
+		"levelsCaption": "Los niveles son niveles de API de Android. Las fechas son días naturales."
+	},
+	"csv": {
+		"intro": "Un archivo de importación es un archivo CSV en UTF-8 con una fila de encabezado. Las columnas pueden ir en cualquier orden; las dos marcadas con Sí en Obligatoria deben estar presentes. Cada fila describe un tipo de dispositivo de una ficha, así que una ficha con dos tipos de dispositivo ocupa dos filas.",
+		"limits": "Hasta {{rows}} filas y {{size}} por archivo.",
+		"emptyCell": "Una celda vacía deja el valor guardado tal como está.",
+		"planLimit": "Las fichas nuevas cuentan para el límite de fichas de la cuenta. La vista previa muestra las filas que lo superarían, y esas filas no se importan.",
+		"template": "La página de importación ofrece una plantilla con todas las columnas y una fila de ejemplo.",
+		"importLink": "Abrir la página de importación",
+		"column": "Columna",
+		"required": "Obligatoria",
+		"meaning": "Qué significa",
+		"format": "Formato",
+		"requiredValues": {
+			"yes": "Sí",
+			"new": "Para una ficha nueva",
+			"no": "Opcional"
+		},
+		"formats": {
+			"packageName": "Segmentos separados por puntos, cada uno empezando por una letra.",
+			"text_one": "Texto, hasta {{count}} carácter.",
+			"text_many": "Texto, hasta {{count}} de caracteres.",
+			"text_other": "Texto, hasta {{count}} caracteres.",
+			"email": "Una dirección de correo electrónico.",
+			"oneOf": "Uno de estos valores: {{values}}",
+			"whole": "Un número entero de {{min}} a {{max}}.",
+			"date": "Una fecha escrita como {{pattern}}."
+		},
+		"columns": {
+			"package_name": "El nombre de paquete Android de la app, tal como figura en Google Play.",
+			"title": "El nombre de la ficha en SDKDue.",
+			"client": "El cliente al que pertenece la app.",
+			"owner": "La persona responsable de la ficha.",
+			"owner_email": "La dirección de correo del responsable, que se usa cuando los recordatorios también se envían a los responsables.",
+			"developer_account": "La cuenta de desarrollador de Play Console. Un nombre nuevo añade la cuenta.",
+			"form_factor": "El tipo de dispositivo que describe esta fila.",
+			"target_sdk": "El nivel de API de destino que declara el último bundle de producción.",
+			"version_code": "El código de versión de ese bundle.",
+			"version_name": "El nombre de versión de ese bundle.",
+			"bundle_date": "El día en que ese bundle pasó a producción. Se rechaza un día que aún no ha empezado en ningún lugar.",
+			"extension_state": "La situación de una prórroga solicitada en Play Console para la regla actual.",
+			"extension_until": "El día en que termina una prórroga aprobada. Obligatoria cuando la situación es aprobada; debe estar entre la fecha de entrada en vigor de la regla y el último día en que Google concede prórrogas para ella.",
+			"exempt": "Si la aplicación es privada de una organización y solo se distribuye internamente. Un archivo solo lo declara: la exención cuenta cuando la confirmas en la ficha.",
+			"note": "Una nota sobre la ficha.",
+			"exempt_reason": "Por qué la aplicación está exenta, por ejemplo quién la usa. Solo con exempt en yes; un motivo cambiado necesita una nueva confirmación."
+		},
+		"claims": "Un archivo puede declarar una exención o una prórroga aprobada, nunca confirmarla. Hasta que la confirmes en la ficha, el destino aparece como sin verificar. Cambiar una declaración en un archivo anula su confirmación anterior. Si Play Console mostró un aviso de política se responde solo en la ficha."
+	},
+	"ci": {
+		"intro": "Tu proceso de compilación puede comunicar a SDKDue la API de destino y el código de versión de cada versión publicada, para que los estados y los recordatorios sigan tus publicaciones sin que nadie tenga que introducirlos.",
+		"needs": "Para ello se necesita una clave API con acceso completo.",
+		"docsLink": "Documentación de la API",
+		"keysLink": "Claves API"
+	},
+	"reminders": {
+		"governing": "La fecha determinante de un tipo de dispositivo es la fecha de entrada en vigor de una regla publicada que aún no cumple, o el fin de una prórroga aprobada.",
+		"stagesIntro": "De forma predeterminada, SDKDue te avisa en estos momentos antes de cada fecha determinante, y siempre el mismo día:",
+		"stage_one": "{{count}} día antes",
+		"stage_many": "{{count}} de días antes",
+		"stage_other": "{{count}} días antes",
+		"change": "Puedes cambiar las etapas, desactivar los recordatorios y elegir si también se envía un correo al responsable de cada ficha.",
+		"when": "Cada etapa se envía una sola vez, en la primera ejecución a partir de las {{time}} en la zona horaria de tu cuenta ({{zone}}) ese día.",
+		"grouped": "Recibes un mensaje por canal y ejecución. Enumera todas las fichas que han llegado a una etapa, agrupadas por cliente, nunca un mensaje por ficha.",
+		"missed": "Si se omitió una etapa y ya se ha alcanzado otra posterior, solo se envía la posterior.",
+		"channels": "Los mensajes van a la dirección de tu cuenta y a todos los canales activados: destinatarios de correo adicionales, Slack, Discord, Telegram y webhooks.",
+		"recipients": "Los destinatarios de correo adicionales no reciben nada hasta que confirman mediante el enlace que les envía SDKDue.",
+		"owner": "Con los correos a responsables activados, la dirección del responsable de cada ficha también recibe los recordatorios de esa ficha.",
+		"settingsLink": "Ajustes de recordatorios",
+		"channelsLink": "Canales",
+		"dayOf": "El mismo día",
+		"after": "Después de la fecha, una ficha que sigue con retraso se recuerda de nuevo cada {{every}} días de forma predeterminada (puedes elegir de {{min}} a {{max}}, o desactivarlo), hasta que se corrija o durante {{age}} días después de su fecha. Solo se envía el más reciente de estos recordatorios; los perdidos no se recuperan.",
+		"none": "Las fichas con actualización bloqueada, exentas o conformes, y los tipos de dispositivo sin API de destino, no reciben recordatorios. Una ficha que cuenta como con retraso hasta que se confirme una declaración se recuerda como con retraso."
+	},
+	"extensions": {
+		"intro": "Cuando un tipo de dispositivo no puede llegar a tiempo al nivel de API exigido, puedes pedir más tiempo a Google en Play Console. SDKDue registra la solicitud y la respuesta de Google en la ficha; nunca se dirige a Google por su cuenta.",
+		"statesIntro": "Una prórroga está en uno de estos estados:",
+		"confirm": "SDKDue no ve Play Console, así que una aprobación solo cuenta cuando una persona la confirma e indica hasta qué fecha dura. Mientras tanto, el tipo de dispositivo aparece como {{status}}.",
+		"cycle": "Una prórroga pertenece al ciclo de reglas para el que se pidió. Cubre ese ciclo y los anteriores, y una nueva versión de la misma regla la conserva.",
+		"windowIntro": "Google solo concede prórrogas hasta una fecha fijada en cada ciclo. Una aprobación cuya fecha de fin queda fuera de ese plazo no cuenta. Los plazos de las reglas en vigor:",
+		"window": "{{formFactor}}, regla {{cycle}}: hasta el {{date}}",
+		"claims": "Un archivo CSV o la API pueden registrar una solicitud o una aprobación, nunca confirmarla.",
+		"where": "Registra las prórrogas en la sección Prórrogas de una ficha. Cada cambio queda en su historial."
+	},
+	"evidence": {
+		"intro": "Las pruebas de actualización muestran a un cliente o a un auditor cómo un tipo de dispositivo alcanzó el nivel de API exigido. SDKDue guarda enlaces y notas, nunca archivos.",
+		"kindsIntro": "Cada entrada tiene un tipo:",
+		"links": "Un enlace debe empezar por https://. Una nota admite como máximo {{max}} caracteres.",
+		"scope": "Una entrada pertenece a toda la ficha o a uno de sus tipos de dispositivo.",
+		"raise": "Una entrada de un tipo de dispositivo puede registrar en un paso su nueva API de destino. No cambia nada hasta que la seleccionas.",
+		"register": "El registro de excepciones muestra la entrada más reciente de cada ficha.",
+		"where": "Añade pruebas en la sección Pruebas de una ficha."
+	},
+	"exemptions": {
+		"intro": "Las reglas de API de destino de Google Play no se aplican a todas las apps, por ejemplo a una app privada distribuida dentro de una sola organización. SDKDue lo llama una exención.",
+		"claim": "Marcar una ficha como exenta es una declaración. Solo con la declaración, sus tipos de dispositivo aparecen como {{status}}.",
+		"confirm": "Confirma la exención y SDKDue registra quién la confirmó y cuándo. La ficha aparece entonces como {{status}} y no recibe recordatorios.",
+		"change": "Cambiar una declaración más tarde anula su confirmación, así que hay que confirmarla de nuevo.",
+		"reason": "Escribe por qué no se aplican las reglas: el motivo aparece en el registro de excepciones.",
+		"claims": "Un archivo CSV (columnas exempt y exempt_reason) o la API pueden declarar una exención, nunca confirmarla.",
+		"register": "El pie del registro indica qué filas dependen de tu propia confirmación."
+	}
+}

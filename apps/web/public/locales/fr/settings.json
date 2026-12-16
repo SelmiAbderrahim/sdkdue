@@ -1,0 +1,125 @@
+{
+	"developerAccounts": {
+		"title": "Comptes développeur",
+		"description": "Regroupez les fiches selon le compte développeur Play Console qui les publie. Chaque fiche peut en porter un.",
+		"add": "Ajouter un compte développeur",
+		"empty": "Aucun compte développeur pour l’instant.",
+		"loadError": "Les comptes développeur n’ont pas pu être chargés.",
+		"importHint": "Un import CSV crée aussi les comptes développeur nommés dans sa colonne",
+		"importLink": "Importer des fiches",
+		"created": "Compte développeur ajouté",
+		"saved": "Compte développeur enregistré",
+		"saveError": "Le compte développeur n’a pas pu être enregistré. Vos modifications sont conservées",
+		"table": {
+			"caption": "Comptes développeur et nombre de fiches qui utilisent chacun",
+			"name": "Compte",
+			"listings": "Fiches",
+			"actions": "Gérer"
+		},
+		"remove": {
+			"title": "Supprimer ce compte développeur ?",
+			"action": "Supprimer",
+			"actionFor": "Supprimer {{name}}",
+			"description_one": "« {{name}} » est utilisé par {{count}} fiche. La fiche reste dans votre portefeuille sans compte développeur, et son historique consigne le changement.",
+			"description_many": "« {{name}} » est utilisé par {{count}} fiches. Les fiches restent dans votre portefeuille sans compte développeur, et l’historique de chaque fiche consigne le changement.",
+			"description_other": "« {{name}} » est utilisé par {{count}} fiches. Les fiches restent dans votre portefeuille sans compte développeur, et l’historique de chaque fiche consigne le changement.",
+			"descriptionUnused": "Aucune fiche n’utilise « {{name}} ». Le supprimer ne modifie aucune fiche.",
+			"done": "Compte développeur supprimé",
+			"error": "Le compte développeur n’a pas pu être supprimé"
+		},
+		"form": {
+			"addTitle": "Ajouter un compte développeur",
+			"editTitle": "Modifier le compte développeur",
+			"description": "Utilisez le nom sous lequel votre équipe connaît ce compte Play Console.",
+			"label": "Nom du compte",
+			"playId": "Identifiant développeur Play",
+			"playIdHint": "Le numéro que Play Console affiche comme identifiant de développeur : chiffres uniquement, {{max}} au plus. Conservé pour référence.",
+			"create": "Ajouter le compte",
+			"save": "Enregistrer le compte",
+			"saving": "Enregistrement…",
+			"playIdInvalid": "Utilisez uniquement des chiffres, {{max}} au plus, comme l’identifiant de développeur affiché dans Play Console."
+		},
+		"edit": "Modifier",
+		"editFor": "Modifier {{name}}",
+		"invalidPlayId": "Cet identifiant de développeur n’est pas valide. Modifiez le compte pour le corriger ou le retirer.",
+		"listingsFor_one": "Afficher la {{count}} fiche de {{name}} dans le portefeuille",
+		"listingsFor_many": "Afficher les {{count}} fiches de {{name}} dans le portefeuille",
+		"listingsFor_other": "Afficher les {{count}} fiches de {{name}} dans le portefeuille"
+	},
+	"reminders": {
+		"title": "Réglages des rappels",
+		"description": "SDKDue vous rappelle l’échéance de chaque fiche avant sa date (celle de la prochaine règle à respecter), le jour même, puis après tant que la fiche reste en retard.",
+		"channels": "Choisir où vont les rappels",
+		"loadError": "Les réglages des rappels n’ont pas pu être chargés.",
+		"enabled": "Envoyer des rappels",
+		"enabledHint": "Désactivé, aucun rappel n’est envoyé pour aucune fiche.",
+		"schedule": "Les rappels sont envoyés à {{time}} dans le fuseau horaire de votre compte, {{zone}}.",
+		"ownerEmail": "Envoyer aussi un e-mail au responsable de chaque fiche",
+		"ownerEmailHint": "L’adresse du responsable saisie sur une fiche reçoit le même rappel que vos canaux.",
+		"saving": "Enregistrement…",
+		"unsaved": "Modifications non enregistrées",
+		"saved": "Réglages des rappels enregistrés",
+		"saveError": "Les réglages des rappels n’ont pas pu être enregistrés. Vos modifications sont conservées",
+		"stages": {
+			"legend": "Quand rappeler",
+			"hint": "Jours avant la date déterminante, de {{min}} à {{max}} ; au plus {{limit}} rappels par date.",
+			"chip_one": "{{count}} jour avant",
+			"chip_many": "{{count}} jours avant",
+			"chip_other": "{{count}} jours avant",
+			"remove_one": "Retirer le rappel {{count}} jour avant",
+			"remove_many": "Retirer le rappel {{count}} jours avant",
+			"remove_other": "Retirer le rappel {{count}} jours avant",
+			"empty": "Plus aucune étape de rappel. Ajoutez-en au moins une.",
+			"addLabel": "Jours avant la date",
+			"add": "Ajouter un rappel",
+			"restore": "Utiliser les étapes par défaut",
+			"errorRange": "Saisissez un nombre entier de jours de {{min}} à {{max}}.",
+			"errorDuplicate": "Ce rappel figure déjà dans la liste.",
+			"errorFull": "Vous pouvez garder au plus {{limit}} rappels. Retirez-en un d’abord.",
+			"errorNone": "Gardez au moins une étape de rappel.",
+			"dayOf": "Le jour même",
+			"dayOfHint": "Un rappel est toujours envoyé le jour même de l’échéance."
+		},
+		"owners": {
+			"title": "Responsables des fiches",
+			"description": "Un responsable reçoit les rappels de ses fiches seulement après avoir confirmé son adresse via un lien à usage unique. Activez aussi l’envoi au responsable de chaque fiche ci-dessus.",
+			"empty": "Aucune fiche n’a encore d’e-mail de responsable. Ajoutez-en un sur une fiche pour le voir ici.",
+			"loadError": "Les adresses des responsables n’ont pas pu être chargées.",
+			"listings": "Fiches : {{listings}}",
+			"state": {
+				"unconfirmed": "Non confirmée",
+				"pending": "Lien envoyé",
+				"confirmed": "Confirmée"
+			},
+			"when": {
+				"sent": "Envoyé le {{date}}",
+				"confirmed": "Confirmée le {{date}}"
+			},
+			"send": "Envoyer le lien de confirmation",
+			"resend": "Renvoyer le lien",
+			"sent": "Lien de confirmation envoyé. Les rappels commencent dès la confirmation",
+			"sendError": "Le lien de confirmation n’a pas pu être envoyé",
+			"remove": "Retirer la confirmation",
+			"removeTitle": "Arrêter les rappels à ce responsable ?",
+			"removeBody": "Le responsable ne reçoit plus de rappels. Pour reprendre, il confirme un nouveau lien.",
+			"removed": "Confirmation retirée",
+			"removeError": "La confirmation n’a pas pu être retirée"
+		},
+		"sample": {
+			"title": "M’envoyer un exemple",
+			"description": "Un e-mail à l’adresse du compte avec la situation du jour, comme dans un rappel. Rien n’est enregistré comme envoyé.",
+			"action": "Envoyer l’exemple",
+			"sent": "Exemple envoyé à l’adresse du compte",
+			"logged": "L'envoi d'e-mails n'est pas disponible pour le moment : l'exemple n'a pas été remis. Réessayez plus tard",
+			"error": "L’exemple n’a pas pu être envoyé"
+		},
+		"overdue": {
+			"legend": "Après l’échéance",
+			"switch": "Continuer les rappels tant qu’une fiche est en retard",
+			"hint": "Les fiches en retard font l’objet d’un nouveau rappel à cet intervalle jusqu’à leur correction, pendant {{days}} jours au plus après leur échéance.",
+			"every": "Rappeler tous les (jours)",
+			"range": "Un nombre entier de jours de {{min}} à {{max}}.",
+			"errorRange": "Saisissez un nombre entier de jours de {{min}} à {{max}}."
+		}
+	}
+}

@@ -1,0 +1,162 @@
+{
+	"index": {
+		"description": "Comment SDKDue calcule chaque statut et chaque date, et comment lui fournir vos données.",
+		"topicsHeading": "Rubriques",
+		"filterLabel": "Filtrer les sujets",
+		"noMatch": "Aucun sujet ne correspond à ce filtre.",
+		"clearFilter": "Effacer le filtre",
+		"results_one": "{{count}} sujet",
+		"results_other": "{{count}} sujets",
+		"results_many": "{{count}} sujets",
+		"summary": {
+			"statuses": "Les sept statuts, ce que chacun signifie et ce qu’il faut faire.",
+			"rules": "L’origine de chaque date de référence, les versions des règles et les cycles que Google n’a pas publiés.",
+			"csv": "Chaque colonne d’un fichier d’import, ce qu’elle signifie et le format attendu.",
+			"ci": "Transmettez l’API cible et le code de version de chaque version depuis votre pipeline de build.",
+			"reminders": "Quand les rappels partent, à qui, et comment modifier les étapes.",
+			"extensions": "Enregistrer le délai accordé par Google, ce qui compte et la fenêtre que permet chaque règle.",
+			"evidence": "Les liens et notes qui montrent comment un format d’appareil a été mis à niveau.",
+			"exemptions": "Déclarer et confirmer qu’une fiche n’a pas à respecter les règles."
+		}
+	},
+	"back": "Toutes les rubriques d’aide",
+	"statuses": {
+		"intro": "Chaque format d’appareil d’une fiche reçoit un statut, calculé d’après l’API cible de son dernier bundle de production et les règles Google Play en vigueur.",
+		"precedence": "Pour un format d’appareil, quand plusieurs statuts s’appliquent, le premier de cette liste l’emporte.",
+		"status": "Statut",
+		"meaning": "Signification",
+		"next": "Que faire",
+		"provisional": "Une règle provisoire, pour un cycle que Google n’a pas encore publié, ne met jamais une fiche en retard, prolongée ou en mise à jour bloquée. Elle ajoute seulement une remarque sur le prochain cycle.",
+		"confirmation": "Exempté et Prolongé reposent sur votre confirmation : Google Play ne les communique pas à SDKDue, donc l’écran indique quand un statut dépend de ce que vous avez saisi.",
+		"listingOrder": "Une fiche affiche le pire statut de ses formats d’appareil, dans cet ordre :",
+		"listingOrderWhy": "Une vraie échéance passe avant « Non vérifié » : saisir une information que vous n’avez pas encore confirmée ne rend jamais une fiche moins urgente. Un format d’appareil non vérifié seulement parce qu’une déclaration n’est pas confirmée (une exemption ou une prolongation approuvée), ou parce que la date de fin d’une prolongation sort de la période autorisée par Google, compte avec le statut qu’il aurait sans cette déclaration. La fiche affiche alors par exemple « En retard · 1 élément à confirmer »."
+	},
+	"rules": {
+		"intro": "Chaque date de référence provient d’une règle d’API cible publiée par Google Play. Chaque règle indique la page dont elle provient et le jour de sa dernière vérification, et chaque statut, rappel et export nomme la version de règle utilisée.",
+		"levels": "Une règle a deux niveaux : celui que doivent cibler les nouvelles applications et les mises à jour, et celui que doivent cibler les applications existantes pour rester visibles des nouveaux utilisateurs sur les versions récentes d’Android.",
+		"versions": "Quand Google modifie une règle, SDKDue ajoute une nouvelle version au lieu de modifier l’ancienne : un export antérieur nomme donc toujours la version avec laquelle il a été produit.",
+		"provisional": "Quand Google n’a pas publié le prochain cycle, SDKDue le dit tel quel et n’affiche ni niveau ni date. Un cycle provisoire n’apparaît que sous forme de remarque et ne change jamais un statut.",
+		"disagree": "Quand les pages de Google se contredisent, la remarque de la règle le signale et SDKDue retient la lecture la plus stricte.",
+		"extensions": "Les prolongations se demandent dans la Play Console. Aucune API de Google ne les communique : vous les saisissez et les confirmez ici. Une prolongation approuvée reporte la date de référence à sa fin.",
+		"tableHeading": "Règles en vigueur",
+		"formFactor": "Format d’appareil",
+		"rule": "Règle",
+		"updateMin": "Nouvelles applications et mises à jour",
+		"existingMin": "Applications existantes",
+		"dates": "Dates",
+		"effective": "En vigueur le",
+		"extensionUntil": "Prolongation jusqu’au",
+		"source": "Origine",
+		"sourceLink": "Page Google Play",
+		"checked": "Vérifiée le {{date}}",
+		"notPublished": "Non publié",
+		"note": "Note enregistrée avec la règle (en anglais) :",
+		"states": {
+			"published": "Publiée",
+			"provisional": "Provisoire",
+			"retired": "Retirée"
+		},
+		"empty": "Aucune règle n’est encore publiée.",
+		"loadError": "Les règles n’ont pas pu être chargées. Réessayez.",
+		"levelsCaption": "Les niveaux sont des niveaux d’API Android. Les dates sont des jours calendaires."
+	},
+	"csv": {
+		"intro": "Un fichier d’import est un fichier CSV en UTF-8 avec une ligne d’en-tête. Les colonnes peuvent venir dans n’importe quel ordre ; les deux marquées Oui dans Obligatoire doivent être présentes. Chaque ligne décrit un format d’appareil d’une fiche : une fiche avec deux formats d’appareil occupe donc deux lignes.",
+		"limits": "Jusqu’à {{rows}} lignes et {{size}} par fichier.",
+		"emptyCell": "Une cellule vide conserve la valeur déjà enregistrée.",
+		"planLimit": "Les nouvelles fiches comptent dans la limite de fiches du compte. L’aperçu indique les lignes qui la dépasseraient, et elles ne sont pas importées.",
+		"template": "La page d’import propose un modèle avec toutes les colonnes et une ligne d’exemple.",
+		"importLink": "Ouvrir la page d’import",
+		"column": "Colonne",
+		"required": "Obligatoire",
+		"meaning": "Signification",
+		"format": "Format attendu",
+		"requiredValues": {
+			"yes": "Oui",
+			"new": "Pour une nouvelle fiche",
+			"no": "Non"
+		},
+		"formats": {
+			"packageName": "Des segments séparés par des points, chacun commençant par une lettre.",
+			"text_one": "Texte, {{count}} caractère au maximum.",
+			"text_many": "Texte, {{count}} caractères au maximum.",
+			"text_other": "Texte, {{count}} caractères au maximum.",
+			"email": "Une adresse e-mail.",
+			"oneOf": "Une valeur parmi : {{values}}",
+			"whole": "Un nombre entier de {{min}} à {{max}}.",
+			"date": "Une date au format {{pattern}}."
+		},
+		"columns": {
+			"package_name": "Le nom de package Android de l’application, tel que dans Google Play.",
+			"title": "Le nom de la fiche dans SDKDue.",
+			"client": "Le client auquel appartient l’application.",
+			"owner": "La personne responsable de la fiche.",
+			"owner_email": "L’adresse e-mail du responsable, utilisée quand les rappels sont aussi envoyés aux responsables.",
+			"developer_account": "Le compte développeur de la Play Console. Un nouveau nom ajoute le compte.",
+			"form_factor": "Le format d’appareil que décrit cette ligne.",
+			"target_sdk": "Le niveau d’API cible déclaré par le dernier bundle de production.",
+			"version_code": "Le code de version de ce bundle.",
+			"version_name": "Le nom de version de ce bundle.",
+			"bundle_date": "Le jour où ce bundle est passé en production. Un jour qui n’a encore commencé nulle part est refusé.",
+			"extension_state": "L’état d’une prolongation demandée dans la Play Console pour la règle actuelle.",
+			"extension_until": "Le jour où une prolongation approuvée prend fin. Obligatoire quand l’état est approuvé ; elle doit tomber entre la date d’effet de la règle et le dernier jour où Google accorde des prolongations pour celle-ci.",
+			"exempt": "Indique si l’application est privée à une organisation et distribuée uniquement en interne. Un fichier ne fait que le déclarer : l’exemption compte une fois confirmée sur la fiche.",
+			"note": "Une remarque sur la fiche.",
+			"exempt_reason": "Pourquoi l’application est exemptée, par exemple qui l’utilise. Seulement avec exempt à yes ; une raison modifiée demande une nouvelle confirmation."
+		},
+		"claims": "Un fichier peut déclarer une exemption ou une prolongation approuvée, jamais la confirmer. Tant que vous ne l’avez pas confirmée sur la fiche, la cible apparaît comme non vérifiée. Modifier une déclaration dans un fichier retire sa confirmation précédente. L’affichage d’un avertissement de règlement dans Play Console se renseigne uniquement sur la fiche."
+	},
+	"ci": {
+		"intro": "Votre pipeline de build peut transmettre à SDKDue l’API cible et le code de version de chaque version : les statuts et les rappels suivent vos publications sans que personne ait à les saisir.",
+		"needs": "Il faut une clé API avec accès complet.",
+		"docsLink": "Documentation de l’API",
+		"keysLink": "Clés API"
+	},
+	"reminders": {
+		"governing": "La date de référence d’un format d’appareil est la date d’entrée en vigueur d’une règle publiée qu’il ne respecte pas encore, ou la fin d’une prolongation approuvée.",
+		"stagesIntro": "Par défaut, SDKDue vous prévient à ces moments avant chaque date déterminante, et toujours le jour même :",
+		"stage_one": "{{count}} jour avant",
+		"stage_many": "{{count}} jours avant",
+		"stage_other": "{{count}} jours avant",
+		"change": "Vous pouvez modifier les étapes, désactiver les rappels et choisir si le responsable de chaque fiche reçoit aussi un e-mail.",
+		"when": "Chaque étape est envoyée une seule fois, lors du premier passage ce jour-là à {{time}} ou après, dans le fuseau horaire de votre compte ({{zone}}).",
+		"grouped": "Vous recevez un message par canal et par passage. Il liste toutes les fiches qui ont atteint une étape, regroupées par client, jamais un message par fiche.",
+		"missed": "Si une étape a été manquée et qu’une étape ultérieure est déjà atteinte, seule l’étape ultérieure est envoyée.",
+		"channels": "Les messages partent vers l’adresse de votre compte et vers chaque canal activé : destinataires e-mail supplémentaires, Slack, Discord, Telegram et webhooks.",
+		"recipients": "Les destinataires e-mail supplémentaires ne reçoivent rien tant qu’ils n’ont pas confirmé via le lien que SDKDue leur envoie.",
+		"owner": "Quand les e-mails aux responsables sont activés, l’adresse du responsable de chaque fiche reçoit aussi les rappels de cette fiche.",
+		"settingsLink": "Réglages des rappels",
+		"channelsLink": "Canaux",
+		"dayOf": "Le jour même",
+		"after": "Après l’échéance, une fiche toujours en retard fait l’objet d’un nouveau rappel tous les {{every}} jours par défaut (de {{min}} à {{max}} au choix, ou désactivé), jusqu’à sa correction ou pendant {{age}} jours après sa date. Seul le plus récent de ces rappels est envoyé ; les rappels manqués ne sont pas rattrapés.",
+		"none": "Les fiches avec mise à jour bloquée, exemptées ou conformes, et les formats d’appareil sans API cible, ne reçoivent aucun rappel. Une fiche qui compte comme en retard tant qu’une déclaration n’est pas confirmée reçoit les rappels d’une fiche en retard."
+	},
+	"extensions": {
+		"intro": "Quand un format d’appareil ne peut pas atteindre à temps le niveau d’API requis, vous pouvez demander un délai à Google dans Play Console. SDKDue enregistre la demande et la réponse de Google sur la fiche ; il ne s’adresse jamais lui-même à Google.",
+		"statesIntro": "Une prolongation est dans l’un de ces états :",
+		"confirm": "SDKDue ne voit pas Play Console : une approbation ne compte que lorsqu’une personne la confirme et saisit la date jusqu’à laquelle elle court. D’ici là, le format d’appareil apparaît comme {{status}}.",
+		"cycle": "Une prolongation appartient au cycle de règles pour lequel elle a été demandée. Elle couvre ce cycle et les précédents, et une nouvelle version de la même règle la conserve.",
+		"windowIntro": "Google n’accorde de prolongation que jusqu’à une date fixée pour chaque cycle. Une approbation dont la date de fin sort de cette fenêtre ne compte pas. Les fenêtres des règles en vigueur :",
+		"window": "{{formFactor}}, règle {{cycle}} : jusqu’au {{date}}",
+		"claims": "Un fichier CSV ou l’API peut enregistrer une demande ou une approbation, jamais la confirmer.",
+		"where": "Enregistrez les prolongations dans l’onglet Prolongations d’une fiche. Chaque changement est conservé dans son historique."
+	},
+	"evidence": {
+		"intro": "Les preuves de mise à niveau montrent à un client ou à un auditeur comment un format d’appareil a atteint le niveau d’API requis. SDKDue conserve des liens et des notes, jamais de fichiers.",
+		"kindsIntro": "Chaque entrée a un type :",
+		"links": "Un lien doit commencer par https://. Une note contient au plus {{max}} caractères.",
+		"scope": "Une entrée concerne toute la fiche ou l’un de ses formats d’appareil.",
+		"raise": "Une entrée liée à un format d’appareil peut enregistrer en une étape la nouvelle API cible de ce format. Rien ne change tant que vous ne l’avez pas sélectionnée.",
+		"register": "Le registre des exceptions indique la dernière entrée de chaque fiche.",
+		"where": "Ajoutez des preuves dans l’onglet Preuves d’une fiche."
+	},
+	"exemptions": {
+		"intro": "Les règles d’API cible de Google Play ne s’appliquent pas à toutes les apps, par exemple une app privée distribuée au sein d’une seule organisation. SDKDue appelle cela une exemption.",
+		"claim": "Marquer une fiche comme exemptée est une déclaration. Avec la seule déclaration, ses formats d’appareil apparaissent comme {{status}}.",
+		"confirm": "Confirmez l’exemption et SDKDue enregistre qui l’a confirmée et quand. La fiche apparaît alors comme {{status}} et ne reçoit plus de rappels.",
+		"change": "Modifier une déclaration par la suite retire sa confirmation : il faut la confirmer de nouveau.",
+		"reason": "Indiquez pourquoi les règles ne s’appliquent pas : la raison figure dans le registre des exceptions.",
+		"claims": "Un fichier CSV (colonnes exempt et exempt_reason) ou l’API peut déclarer une exemption, jamais la confirmer.",
+		"register": "Le pied du registre indique quelles lignes reposent sur votre propre confirmation."
+	}
+}

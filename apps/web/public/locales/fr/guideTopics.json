@@ -1,0 +1,339 @@
+{
+	"add-your-first-listing": {
+		"metaTitle": "Ajouter votre première fiche Google Play | SDKDue",
+		"metaDescription": "Ajoutez une application à SDKDue : donnez-lui un titre et un nom du package, saisissez l’API cible de chaque format d’appareil et voyez son statut d’échéance.",
+		"intro": "Une fiche correspond à une application sur Google Play. Indiquez à SDKDue son nom du package et l’API cible de chaque format d’appareil sur lequel elle est distribuée : il en déduit la date déterminante et le statut de chacun.",
+		"before": "Il vous faut le nom du package de l’application et l’API cible déclarée par son dernier bundle de production (targetSdkVersion).",
+		"steps": {
+			"open": {
+				"title": "Ouvrir la fenêtre d’ajout",
+				"text": "Dans le portefeuille, sélectionnez <ui>portfolio:actions.add</ui>. Si le portefeuille est vide, le même bouton se trouve au milieu de la page."
+			},
+			"details": {
+				"title": "Nommer l’application",
+				"text": "Remplissez les champs <ui>portfolio:form.title</ui> et <ui>portfolio:form.packageName</ui>, c’est-à-dire l’ID d’application tel que Google Play l’affiche, par exemple com.example.app. Le client, le propriétaire et le compte développeur sont facultatifs."
+			},
+			"form-factors": {
+				"title": "Saisir l’API cible",
+				"text": "Pour chaque format d’appareil sur lequel l’application est distribuée, renseignez le champ <ui>portfolio:form.targetSdk</ui> avec la valeur de son dernier bundle de production. Ajoutez un format d’appareil avec <ui>portfolio:form.addFormFactor</ui> et retirez ceux sur lesquels l’application n’est pas distribuée."
+			},
+			"add": {
+				"title": "Ajouter la fiche",
+				"text": "Sélectionnez <ui>portfolio:form.add</ui>. SDKDue compare aussitôt l’API cible aux règles Google Play en vigueur."
+			},
+			"result": {
+				"title": "Lire son statut",
+				"text": "La fiche apparaît dans le portefeuille avec son statut, la date déterminante et le nombre de jours restants. Une fiche sans API cible porte le statut <ui>common:deadlineStatus.unverified</ui>."
+			}
+		},
+		"live": {
+			"title": "Saisissez le nom de l’application dans le champ <ui>portfolio:form.title</ui>.",
+			"package": "Saisissez le nom du package dans le champ <ui>portfolio:form.packageName</ui>, par exemple com.example.app.",
+			"open-present": "Votre portefeuille est vide : sélectionnez <ui>portfolio:actions.add</ui> pour ajouter la première fiche.",
+			"open-absent": "Sélectionnez <ui>portfolio:actions.add</ui> en haut du portefeuille."
+		},
+		"liveTitle": {
+			"package": "Saisir le nom du package"
+		},
+		"trouble": "Le nom du package est refusé. Vérifiez qu’il comporte au moins deux parties séparées par des points, chacune commençant par une lettre. Si le message indique que la liste est pleine, le compte a atteint sa limite de fiches : supprimez une fiche dont vous n’avez plus besoin.",
+		"result": "Votre fiche est dans le portefeuille, avec un statut et une date déterminante pour chaque format d’appareil."
+	},
+	"import-a-portfolio-from-csv": {
+		"metaTitle": "Importer des fiches Google Play depuis un CSV | SDKDue",
+		"metaDescription": "Importez de nombreuses fiches Google Play dans SDKDue depuis un fichier CSV : partez du modèle, prévisualisez les lignes sans rien enregistrer, puis appliquez.",
+		"intro": "L’import ajoute ou met à jour de nombreuses fiches à partir d’un seul fichier CSV. Chaque ligne décrit un format d’appareil d’une fiche. La prévisualisation n’enregistre rien : vous pouvez donc vérifier chaque ligne avant de l’appliquer.",
+		"before": "Il vous faut un fichier CSV en UTF-8 avec une ligne d’en-tête, ou le modèle rempli. La page d’import indique ses limites de lignes et de taille.",
+		"steps": {
+			"open": {
+				"title": "Ouvrir l’import",
+				"text": "Dans la navigation, sélectionnez <ui>common:nav.import</ui>. Le bouton <ui>portfolio:actions.import</ui> du portefeuille ouvre la même page."
+			},
+			"template": {
+				"title": "Partir du modèle",
+				"text": "Sélectionnez <ui>imports:template.download</ui> pour obtenir un fichier avec toutes les colonnes et une ligne d’exemple. La page d’aide <ui>common:helpTopics.csv</ui> explique chaque colonne."
+			},
+			"file": {
+				"title": "Ajouter votre fichier",
+				"text": "Sélectionnez <ui>imports:file.upload</ui>, ou passez par le champ <ui>imports:file.pasteLabel</ui>."
+			},
+			"preview": {
+				"title": "Prévisualiser les lignes",
+				"text": "Sélectionnez <ui>imports:preview.action</ui>. La prévisualisation compte les fiches qu’elle créerait, mettrait à jour ou ignorerait, et liste chaque ligne avec ses erreurs. Rien n’est encore enregistré."
+			},
+			"apply": {
+				"title": "Appliquer l’import",
+				"text": "Sélectionnez le bouton d’application sous la prévisualisation : il indique combien de lignes il écrit. Les lignes en erreur sont ignorées. Une prévisualisation expire au bout d’un moment, et si le portefeuille a changé depuis, une nouvelle prévisualisation est demandée."
+			},
+			"result": {
+				"title": "Lire le résultat",
+				"text": "Le récapitulatif <ui>imports:result.heading</ui> compte ce qui a été créé et mis à jour, et nomme tout nouveau compte développeur. Sélectionnez <ui>imports:result.open</ui> pour voir les fiches."
+			}
+		},
+		"live": {
+			"review": "Vérifiez les totaux et les lignes. Une ligne en erreur est ignorée : corrigez-la dans votre fichier et prévisualisez à nouveau."
+		},
+		"liveTitle": {
+			"review": "Vérifier la prévisualisation"
+		},
+		"trouble": "Une ligne est refusée, ou aucun bouton d’application n’est proposé. L’erreur de chaque ligne nomme la colonne en cause : corrigez le fichier et sélectionnez <ui>imports:preview.again</ui>. Sans bouton d’application, toutes les lignes sont en erreur ou les nouvelles fiches dépasseraient la limite de fiches du compte.",
+		"result": "Vos fiches sont dans le portefeuille, chacune avec un statut calculé à partir de son API cible."
+	},
+	"read-a-deadline-status": {
+		"metaTitle": "Lire un statut d’échéance d’API cible Google Play | SDKDue",
+		"metaDescription": "Ce que signifie chaque statut SDKDue, d’en retard à conforme : lisez les totaux, la date déterminante, la règle et la cible de chaque format d’appareil.",
+		"intro": "Chaque format d’appareil d’une fiche reçoit un statut, calculé à partir de l’API cible de son dernier bundle de production et des règles Google Play en vigueur. Une fiche affiche le plus urgent.",
+		"before": "Il vous faut au moins une fiche dans le portefeuille.",
+		"steps": {
+			"counts": {
+				"title": "Lire les totaux",
+				"text": "En haut de la page <ui>common:nav.portfolio</ui>, un total par statut va du plus urgent au moins urgent : <ui>common:deadlineStatus.overdue</ui>, <ui>common:deadlineStatus.due</ui>, <ui>common:deadlineStatus.update_blocked</ui> et ainsi de suite jusqu’à <ui>common:deadlineStatus.compliant</ui>. Sélectionnez un total pour n’afficher que ces fiches."
+			},
+			"column": {
+				"title": "Lire une ligne",
+				"text": "La colonne <ui>portfolio:table.status</ui> affiche le statut de chaque fiche. À côté, la colonne de date donne la date déterminante, les jours restants et la règle dont elle découle."
+			},
+			"open": {
+				"title": "Ouvrir une fiche",
+				"text": "Sélectionnez le nom d’une fiche pour ouvrir sa page."
+			},
+			"header": {
+				"title": "Lire l’en-tête",
+				"text": "Sous le nom, l’en-tête indique quel format d’appareil détermine le statut et pourquoi, avec la date déterminante et la version de la règle dont elle découle."
+			},
+			"targets": {
+				"title": "Lire chaque format d’appareil",
+				"text": "La section <ui>listing:overview.targetsTitle</ui> affiche le statut propre à chaque format d’appareil, son API cible face au niveau exigé par la règle, et le prochain cycle lorsque Google en a annoncé un."
+			},
+			"help": {
+				"title": "Comprendre les statuts",
+				"text": "Sélectionnez <ui>common:helpTopics.statuses</ui> pour voir chaque statut, ce qu’il signifie et ce qu’il faut faire."
+			}
+		},
+		"live": {
+			"portfolio": "Sélectionnez <ui>common:nav.portfolio</ui> dans la navigation.",
+			"empty": "Votre portefeuille n’a encore aucune fiche : il n’y a donc aucun statut à lire. Ajoutez d’abord une fiche ou importez un fichier CSV."
+		},
+		"liveTitle": {
+			"portfolio": "Ouvrir le portefeuille",
+			"empty": "Rien à lire pour l’instant"
+		},
+		"trouble": "Une fiche porte le statut <ui>common:deadlineStatus.unverified</ui>. SDKDue ne connaît pas son API cible : modifiez la fiche pour la saisir. Les statuts Exempté et Prolongé reposent sur votre confirmation, et la page le précise.",
+		"result": "Vous savez quelles fiches traiter en premier, et pourquoi."
+	},
+	"record-an-extension": {
+		"metaTitle": "Enregistrer une prolongation Play Console | SDKDue",
+		"metaDescription": "Notez la prolongation demandée dans la Play Console : choisissez la règle prolongée, son état et sa date de fin, confirmez-la, et SDKDue décale l’échéance.",
+		"intro": "Google Play vous permet de demander un délai supplémentaire pour respecter une règle d’API cible, dans la Play Console. SDKDue n’a pas accès à la Play Console : vous enregistrez donc chaque demande ici. Une prolongation approuvée repousse la date déterminante à sa date de fin dès que vous la confirmez.",
+		"before": "Il vous faut la fiche dans le portefeuille et, depuis la Play Console, l’état de la prolongation et le jour où se termine une prolongation approuvée.",
+		"steps": {
+			"open": {
+				"title": "Ouvrir la fiche",
+				"text": "Dans <ui>common:nav.portfolio</ui>, sélectionnez le nom de la fiche."
+			},
+			"tab": {
+				"title": "Ouvrir les prolongations",
+				"text": "Sélectionnez l’onglet <ui>listing:tabs.extensions</ui>. Il liste chaque format d’appareil avec les prolongations enregistrées pour lui."
+			},
+			"add": {
+				"title": "Commencer une entrée",
+				"text": "Sélectionnez <ui>listing:extensions.add</ui> sur le format d’appareil concerné par la prolongation."
+			},
+			"details": {
+				"title": "Décrire la prolongation",
+				"text": "Renseignez les champs <ui>listing:extensions.form.rule</ui> et <ui>listing:extensions.form.state</ui>. Pour une prolongation approuvée, renseignez le champ <ui>listing:extensions.form.until</ui> avec la date affichée dans la Play Console."
+			},
+			"confirm": {
+				"title": "La confirmer",
+				"text": "Cochez la case <ui>listing:extensions.form.confirmed</ui>. Une prolongation approuvée ne compte qu’une fois confirmée, et SDKDue enregistre qui l’a confirmée et quand."
+			},
+			"save": {
+				"title": "Enregistrer l’entrée",
+				"text": "Sélectionnez <ui>listing:extensions.form.submit</ui>. Le statut et la date déterminante sont mis à jour aussitôt."
+			}
+		},
+		"live": {
+			"empty": "Votre portefeuille n’a encore aucune fiche. Ajoutez d’abord une fiche, puis enregistrez sa prolongation.",
+			"rule": "Renseignez le champ <ui>listing:extensions.form.rule</ui>. La liste contient les règles publiées pour ce format d’appareil.",
+			"state": "Renseignez le champ <ui>listing:extensions.form.state</ui> avec l’état affiché dans la Play Console.",
+			"until": "Renseignez le champ <ui>listing:extensions.form.until</ui> : le dernier jour de la prolongation approuvée."
+		},
+		"liveTitle": {
+			"empty": "Rien à enregistrer pour l’instant",
+			"rule": "Choisir la règle",
+			"state": "Choisir l’état",
+			"until": "Saisir la date de fin"
+		},
+		"trouble": "Le statut ne change pas après l’enregistrement. Vérifiez que la prolongation est approuvée, confirmée et qu’elle a une date de fin. Si la fenêtre indique qu’il n’y a aucune règle à prolonger, ce format d’appareil n’a pas encore de règle publiée.",
+		"result": "La prolongation est enregistrée. Une fois approuvée et confirmée, la date déterminante est repoussée à sa date de fin et la fiche porte le statut Prolongé."
+	},
+	"add-upgrade-evidence": {
+		"metaTitle": "Ajouter la preuve d’une montée d’API cible | SDKDue",
+		"metaDescription": "Gardez la preuve que l’API cible d’une application a été relevée : ajoutez à une fiche un lien de pull request, de note de version ou de build, et une remarque.",
+		"intro": "Une preuve est un lien ou une remarque qui montre qu’une API cible a été relevée : une pull request, une note de version, un build ou une page de la Play Console. Le registre des exceptions affiche la dernière preuve à côté de chaque statut, pour un client ou un auditeur.",
+		"before": "Il vous faut la fiche dans le portefeuille et un lien https ou une courte remarque.",
+		"steps": {
+			"open": {
+				"title": "Ouvrir la fiche",
+				"text": "Dans <ui>common:nav.portfolio</ui>, sélectionnez le nom de la fiche."
+			},
+			"tab": {
+				"title": "Ouvrir les preuves",
+				"text": "Sélectionnez l’onglet <ui>listing:tabs.evidence</ui>."
+			},
+			"add": {
+				"title": "Commencer une entrée",
+				"text": "Sélectionnez <ui>listing:evidence.add</ui>."
+			},
+			"details": {
+				"title": "Décrire la preuve",
+				"text": "Choisissez son <ui>listing:evidence.form.kind</ui>, puis saisissez un <ui>listing:evidence.form.url</ui> (https uniquement), une <ui>listing:evidence.form.note</ui>, ou les deux. Si elle indique un niveau, saisissez-le dans le champ <ui>listing:evidence.form.targetSdk</ui>."
+			},
+			"save": {
+				"title": "Enregistrer l’entrée",
+				"text": "Sélectionnez <ui>listing:evidence.form.submit</ui> en bas de la fenêtre. L’entrée indique le jour de son ajout. SDKDue conserve le lien sous forme de texte et ne l’ouvre jamais."
+			}
+		},
+		"live": {
+			"empty": "Votre portefeuille n’a encore aucune fiche. Ajoutez d’abord une fiche, puis sa preuve.",
+			"kind": "Choisissez le <ui>listing:evidence.form.kind</ui> de preuve.",
+			"link": "Collez un <ui>listing:evidence.form.url</ui> qui commence par https, ou rédigez plutôt une <ui>listing:evidence.form.note</ui>.",
+			"level": "Si la preuve indique la nouvelle API cible, saisissez-la dans le champ <ui>listing:evidence.form.targetSdk</ui>."
+		},
+		"liveTitle": {
+			"empty": "Rien à compléter pour l’instant",
+			"kind": "Choisir le type",
+			"link": "Ajouter un lien ou une remarque",
+			"level": "Saisir le niveau indiqué"
+		},
+		"trouble": "Le lien est refusé. Vérifiez qu’il commence par https://. Une entrée a besoin d’un lien, d’une remarque ou des deux.",
+		"result": "La preuve figure sur la fiche et dans le prochain registre que vous exporterez."
+	},
+	"set-reminder-stages-and-a-channel": {
+		"metaTitle": "Régler les étapes et le canal des rappels | SDKDue",
+		"metaDescription": "Choisissez combien de jours avant chaque échéance SDKDue vous prévient, activez les rappels et ajoutez un canal : e-mail, Slack, Discord, Telegram ou webhook.",
+		"intro": "Les rappels partent un nombre de jours donné avant la date déterminante de chaque fiche et le jour même, le matin, dans le fuseau horaire de votre compte. Tant qu’une fiche reste en retard après sa date, ils reviennent à l’intervalle que vous choisissez. Un seul message par canal liste toutes les fiches qui ont atteint une étape. Ils sont envoyés à l’e-mail de votre compte et aux canaux que vous ajoutez.",
+		"before": "Il faut au moins une fiche avec une date déterminante pour qu’un rappel soit envoyé.",
+		"steps": {
+			"open": {
+				"title": "Ouvrir les réglages des rappels",
+				"text": "Dans la navigation, sélectionnez <ui>common:nav.reminders</ui>."
+			},
+			"switch": {
+				"title": "Activer les rappels",
+				"text": "Vérifiez que l’option <ui>settings:reminders.enabled</ui> est activée. En dessous, la page indique à quelle heure les rappels partent dans votre fuseau horaire."
+			},
+			"stages": {
+				"title": "Choisir les étapes",
+				"text": "Sous <ui>settings:reminders.stages.legend</ui>, chaque étape est un nombre de jours avant la date. Saisissez un nombre dans le champ <ui>settings:reminders.stages.addLabel</ui> et sélectionnez <ui>settings:reminders.stages.add</ui>, ou retirez une étape avec sa croix. Le bouton <ui>settings:reminders.stages.restore</ui> rétablit les valeurs par défaut."
+			},
+			"save": {
+				"title": "Enregistrer le calendrier",
+				"text": "Sélectionnez <ui>common:actions.save</ui> en bas de la page. Le bouton est proposé dès que quelque chose a changé."
+			},
+			"channels": {
+				"title": "Ouvrir les canaux",
+				"text": "Sélectionnez <ui>common:nav.channels</ui> dans la navigation, ou <ui>settings:reminders.channels</ui> sur la page des rappels."
+			},
+			"add": {
+				"title": "Ajouter un canal",
+				"text": "Sélectionnez <ui>channels:add</ui>."
+			},
+			"details": {
+				"title": "Décrire le canal",
+				"text": "Choisissez son <ui>channels:form.type</ui>, donnez-lui un <ui>channels:form.name</ui>, puis indiquez où il envoie : des adresses e-mail, une adresse de webhook Slack ou Discord, un jeton de bot Telegram et un chat, ou une URL de webhook."
+			},
+			"create": {
+				"title": "Créer le canal",
+				"text": "Sélectionnez <ui>channels:form.add</ui>. Un canal webhook affiche ensuite son secret de signature une seule fois : copiez-le avant de fermer la fenêtre."
+			}
+		},
+		"live": {
+			"type": "Choisissez le <ui>channels:form.type</ui>.",
+			"name": "Donnez au canal un <ui>channels:form.name</ui> que vous reconnaîtrez, puis indiquez où il envoie."
+		},
+		"liveTitle": {
+			"type": "Choisir le type",
+			"name": "Nommer le canal"
+		},
+		"trouble": "Aucun rappel n’arrive. Vérifiez que l’option <ui>settings:reminders.enabled</ui> est activée et que la date déterminante d’une fiche tombe sur l’une de vos étapes. Sur un canal, sélectionnez <ui>channels:test.button</ui> pour vérifier qu’il reçoit les messages.",
+		"result": "Les rappels partent à vos étapes, vers l’e-mail de votre compte et vers le canal que vous avez ajouté."
+	},
+	"push-from-ci-with-an-api-key": {
+		"metaTitle": "Envoyer chaque version depuis la CI par clé API | SDKDue",
+		"metaDescription": "Créez une clé API SDKDue avec accès complet, gardez-la en secret dans votre système de build et transmettez l’API cible et le code de version de chaque version.",
+		"intro": "Votre pipeline de build peut transmettre à SDKDue l’API cible et le code de version de chaque version de production : les statuts et les rappels suivent ainsi vos versions sans que personne ait à les saisir.",
+		"before": "Il vous faut un accès aux secrets de votre système de build.",
+		"steps": {
+			"open": {
+				"title": "Ouvrir les clés API",
+				"text": "Dans la navigation, sélectionnez <ui>common:nav.apiKeys</ui>."
+			},
+			"create": {
+				"title": "Créer la clé",
+				"text": "Sélectionnez <ui>apiKeys:create.button</ui>, renseignez le champ <ui>apiKeys:create.nameLabel</ui>, choisissez <ui>apiKeys:permissions.full</ui> sous <ui>apiKeys:permissions.scope</ui>, puis sélectionnez <ui>apiKeys:create.submit</ui>."
+			},
+			"copy": {
+				"title": "Copier la clé maintenant",
+				"text": "Sélectionnez <ui>apiKeys:create.copy</ui> et conservez la clé comme secret de votre système de build, puis sélectionnez <ui>apiKeys:create.done</ui>. Elle n’est affichée qu’une seule fois."
+			},
+			"pipeline": {
+				"title": "Ajouter l’étape au pipeline",
+				"text": "Sélectionnez <ui>apiKeys:docsLink</ui>. Sous la section <ui>apiKeys:docs.ci.heading</ui>, copiez l’étape dans votre pipeline après le job qui envoie le bundle sur Google Play, puis renseignez ses variables."
+			}
+		},
+		"live": {
+			"name": "Saisissez dans le champ <ui>apiKeys:create.nameLabel</ui> un nom qui indique où la clé est utilisée, par exemple le nom de votre pipeline.",
+			"scope": "Choisissez <ui>apiKeys:permissions.full</ui> : le pipeline écrit chaque version.",
+			"submit": "Sélectionnez <ui>apiKeys:create.submit</ui>.",
+			"docs": "Sélectionnez <ui>apiKeys:docsLink</ui>."
+		},
+		"liveTitle": {
+			"name": "Nommer la clé",
+			"scope": "Autoriser l’écriture",
+			"submit": "La créer",
+			"docs": "Ouvrir la documentation de l’API"
+		},
+		"trouble": "Le pipeline reçoit une erreur 401 ou 403. Une erreur 401 signifie que la clé est absente, révoquée ou expirée. Une erreur 403 signifie que la clé ne peut que lire : créez-en une avec <ui>apiKeys:permissions.full</ui>.",
+		"result": "Chaque version met désormais à jour l’API cible et le code de version de sa fiche, et le statut suit."
+	},
+	"export-the-exception-register": {
+		"metaTitle": "Exporter le registre des exceptions d’API cible | SDKDue",
+		"metaDescription": "Exportez pour un client le registre des cibles Google Play non conformes : pourquoi, pour quand, qui corrige et la dernière preuve, en CSV ou en PDF.",
+		"intro": "Le registre des exceptions liste chaque cible non conforme de la vue actuelle : pourquoi, pour quand, qui corrige et la dernière preuve, avec le jeu de règles utilisé pour la vérification. Il s’exporte en CSV ou en document PDF.",
+		"before": "Il vous faut des fiches dans le portefeuille.",
+		"steps": {
+			"filter": {
+				"title": "Choisir le contenu",
+				"text": "Sur la page <ui>common:nav.portfolio</ui>, utilisez <ui>portfolio:actions.filters</ui> et les totaux par statut pour afficher les fiches que le registre doit couvrir. Le client, le compte développeur, le format d’appareil et le statut sont repris."
+			},
+			"open": {
+				"title": "Ouvrir l’export",
+				"text": "Sélectionnez <ui>portfolio:actions.export</ui>."
+			},
+			"format": {
+				"title": "Choisir le format",
+				"text": "Sous <ui>portfolio:register.format.label</ui>, choisissez <ui>portfolio:register.format.csv</ui> pour travailler dans un tableur ou <ui>portfolio:register.format.pdf</ui> pour un document à envoyer."
+			},
+			"prepared-for": {
+				"title": "Indiquer le destinataire",
+				"text": "Si vous le souhaitez, renseignez le champ <ui>portfolio:register.preparedFor</ui>, par exemple avec le nom du client. La section <ui>portfolio:register.filtersLabel</ui> liste les filtres utilisés par le registre."
+			},
+			"download": {
+				"title": "Le télécharger",
+				"text": "Sélectionnez <ui>portfolio:register.export.csv</ui> ou <ui>portfolio:register.export.pdf</ui>. Le fichier se télécharge aussitôt."
+			}
+		},
+		"live": {
+			"portfolio": "Sélectionnez <ui>common:nav.portfolio</ui> dans la navigation.",
+			"empty": "Votre portefeuille n’a encore aucune fiche : le registre serait vide. Ajoutez ou importez d’abord des fiches.",
+			"filters": "La section <ui>portfolio:register.filtersLabel</ui> liste les filtres utilisés par le registre. La recherche, le propriétaire et la vue des archives ne le restreignent pas."
+		},
+		"liveTitle": {
+			"portfolio": "Ouvrir le portefeuille",
+			"empty": "Rien à exporter pour l’instant",
+			"filters": "Vérifier les filtres"
+		},
+		"trouble": "Il manque des fiches dans le registre. Effacez les filtres avant d’ouvrir l’export.",
+		"result": "Le registre est téléchargé, avec les filtres utilisés et le jeu de règles derrière chaque statut."
+	}
+}

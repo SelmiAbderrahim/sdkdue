@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<link rel="icon" href="/favicon.ico" sizes="32x32" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+		<link rel="manifest" href="/manifest.webmanifest" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="theme-color" media="(prefers-color-scheme: light)" content="#1D3F6E" />
+		<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0E1620" />
+		<!-- Title, description, canonical, hreflang, OG/Twitter, and JSON-LD are
+		     injected here at build time by the prerender step (one document per
+		     page and language) and managed at runtime by react-helmet-async. -->
+		<!--app-head-->
+		<!-- App shells only: the prerender removes this block from public documents. -->
+		<style data-app-shell-style>
+			html[data-locale-pending] #root { display: none; }
+			html[data-locale-pending] #locale-loading { display: grid; min-height: 100dvh; place-content: center; padding: 1rem; box-sizing: border-box; font: 1rem system-ui; overflow-wrap: anywhere; }
+		</style>
+		<script>
+			/* Pre-paint theme, so it does not flash. */
+			(function () {
+				var root = document.documentElement;
+				var stored; try { stored = localStorage.getItem("sdkdue-theme"); } catch (e) {}
+				var dark = stored === "dark" || (stored !== "light" && window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches);
+				root.classList.toggle("dark", dark); root.style.colorScheme = dark ? "dark" : "light";
+			})();
+		</script>
+		<script data-locale-bootstrap></script>
+	</head>
+	<body>
+		<div id="locale-loading" role="status" hidden><span aria-hidden="true" style="display:block;width:12rem;height:1rem;background:currentColor;opacity:.12;border-radius:.25rem"></span></div>
+		<div id="root"><!--app-html--></div>
+		<script type="module" src="/src/main.tsx"></script>
+	</body>
+</html>

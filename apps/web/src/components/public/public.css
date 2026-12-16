@@ -1,0 +1,984 @@
+/*
+ * SDKDue public site — one editorial system for the landing page and every
+ * public route. Everything is scoped under `.sdkdue-public`, so the
+ * authenticated app is unaffected. The entrance motion here is an
+ * exception to the app's rules (docs/frontend.md).
+ *
+ * Existing tokens keep their roles; this file only adds new ones.
+ */
+
+/* Faces come from styles/fonts.css (the app's theme), so public and signed-in pages share one type system. */
+
+/*
+ * Metric-matched local faces. Until a web face arrives, text is laid out in a system face; when
+ * that face had another width, the swap wrapped the first screen again (CLS 0.130 on /terms in Arabic, 0.27 on a phone).
+ * Each size-adjust is the width of the public pages' words in the web face divided by their width in the local one.
+ * Spaces have faces of their own: Plex's is 15% narrower than Arial's while its letters are 2% wider, so one average was
+ * wrong for every line. The signed-in app keeps the simpler faces of fonts.css.
+ */
+@font-face { font-family: "Text Space"; src: local("Arial"), local("Helvetica"), local("Liberation Sans"); size-adjust: 85%; ascent-override: 120.6%; descent-override: 32.4%; line-gap-override: 0%; unicode-range: U+0020, U+00A0; }
+@font-face { font-family: "Text Fallback"; font-weight: 400; src: local("Arial"), local("Helvetica"), local("Liberation Sans"); size-adjust: 101.7%; ascent-override: 100.8%; descent-override: 27.0%; line-gap-override: 0%; unicode-range: U+0021-009F, U+00A1-02FF, U+2010-203A, U+20AC; }
+@font-face { font-family: "Text Fallback"; font-weight: 500; src: local("Arial"), local("Helvetica"), local("Liberation Sans"); size-adjust: 104%; ascent-override: 98.6%; descent-override: 26.4%; line-gap-override: 0%; unicode-range: U+0021-009F, U+00A1-02FF, U+2010-203A, U+20AC; }
+@font-face { font-family: "Text Fallback"; font-weight: 600; src: local("Arial"), local("Helvetica"), local("Liberation Sans"); size-adjust: 105.5%; ascent-override: 97.2%; descent-override: 26.1%; line-gap-override: 0%; unicode-range: U+0021-009F, U+00A1-02FF, U+2010-203A, U+20AC; }
+@font-face { font-family: "Display Space"; src: local("Times New Roman"), local("Liberation Serif"); size-adjust: 89.8%; ascent-override: 98.2%; descent-override: 27.5%; line-gap-override: 0%; unicode-range: U+0020, U+00A0; }
+@font-face { font-family: "Display Fallback Georgia"; src: local("Georgia"); size-adjust: 98.4%; ascent-override: 89.6%; descent-override: 25.4%; line-gap-override: 0%; unicode-range: U+0021-009F, U+00A1-02FF, U+2010-203A, U+20AC; }
+@font-face { font-family: "Display Fallback Times"; src: local("Times New Roman"), local("Liberation Serif"); size-adjust: 108.6%; ascent-override: 81.2%; descent-override: 22.7%; line-gap-override: 0%; unicode-range: U+0021-009F, U+00A1-02FF, U+2010-203A, U+20AC; }
+@font-face { font-family: "Arabic Fallback Naskh"; src: local("Noto Naskh Arabic"), local("Noto Naskh Arabic Regular"), local("NotoNaskhArabic-Regular"); size-adjust: 103.5%; unicode-range: U+0600-06FF, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: "Arabic Fallback Sans"; src: local("Noto Sans Arabic"), local("Noto Sans Arabic Regular"), local("NotoSansArabic-Regular"); size-adjust: 93.5%; unicode-range: U+0600-06FF, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: "Arabic Fallback DejaVu"; src: local("DejaVu Sans"), local("DejaVuSans"); size-adjust: 90%; unicode-range: U+0600-06FF, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: "Arabic Fallback Free"; src: local("FreeSerif"); size-adjust: 114.5%; unicode-range: U+0600-06FF, U+FB50-FDFF, U+FE70-FEFC; }
+.sdkdue-public {
+	--font-display: Newsreader, "Display Space", "Display Fallback Georgia", "Display Fallback Times", Georgia, "Times New Roman", serif;
+	--font-sans: "IBM Plex Sans", "Text Space", "Text Fallback", "IBM Plex Sans Fallback", "Segoe UI", system-ui, sans-serif;
+	font-family: var(--font-sans);
+}
+/* Every element, because styles/globals.css sets the three stacks on every :lang(ar) element. */
+:is(.sdkdue-public, .sdkdue-public *):lang(ar) {
+	--arabic-fallback: "Arabic Fallback Naskh", "Arabic Fallback Sans", "Arabic Fallback DejaVu", "Arabic Fallback Free", "Segoe UI", Tahoma;
+	--font-display: "IBM Plex Sans Arabic", var(--arabic-fallback), sans-serif;
+	--font-sans: "IBM Plex Sans Arabic", "IBM Plex Sans", "Text Space", "Text Fallback", var(--arabic-fallback), sans-serif;
+	--font-mono: "IBM Plex Mono", "IBM Plex Sans Arabic", var(--arabic-fallback), ui-monospace, monospace;
+}
+
+/* ── Tokens ─────────────────────────────────────────────────────────────── */
+.sdkdue-public {
+	/* Light sky: --background with a faint primary-tinted haze. */
+	--sky-0: 222 30% 96.4%;
+	--sky-1: 221 28% 97.2%;
+	--sky-2: 224 42% 98%;
+	--sky-3: 225 46% 97.9%;
+	--sky-4: 221 28% 97.1%;
+	--sky-5: 222 30% 96.2%;
+	--sky-haze: radial-gradient(120% 70% at 50% 82%, hsl(var(--primary) / 0.09), transparent 70%);
+	--hairline: hsl(var(--foreground) / 0.12);
+	--hairline-strong: hsl(var(--foreground) / 0.19);
+	--card-sky: hsl(var(--card) / 0.86);
+	--glow-primary: 0 24px 64px -32px hsl(var(--primary) / 0.45);
+	--link-quiet: color-mix(in srgb, hsl(var(--primary)) 77%, hsl(var(--foreground)));
+	--ease-quint: cubic-bezier(0.22, 1, 0.36, 1);
+	--ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+	--ease-sweep: cubic-bezier(0.7, 0, 0.2, 1);
+	/* Heroes redefine the scale unit; elsewhere (footer) 1u = 1px. */
+	--u: 1px;
+	--pp-sky: var(--sky-haze), linear-gradient(90deg, hsl(var(--sky-0)) 0%, hsl(var(--sky-1)) 22%, hsl(var(--sky-2)) 45%, hsl(var(--sky-3)) 62%, hsl(var(--sky-4)) 80%, hsl(var(--sky-5)) 100%);
+
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	background: hsl(var(--background));
+	color: hsl(var(--foreground));
+	font-family: var(--font-sans);
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	text-rendering: geometricPrecision;
+	font-kerning: normal;
+	overflow-x: clip;
+}
+/* Dark sky: six stops within ±2% lightness of --background (216.9 37.1% 6.9%), cooler at the edges. */
+.dark .sdkdue-public {
+	--sky-0: 221 41% 5.4%;
+	--sky-1: 219 39% 6.2%;
+	--sky-2: 217 37% 7.4%;
+	--sky-3: 216 36% 7.9%;
+	--sky-4: 218 38% 6.8%;
+	--sky-5: 222 42% 5.2%;
+	--sky-haze: radial-gradient(90% 55% at 50% 80%, hsl(var(--primary) / 0.07), transparent 70%);
+	--card-sky: hsl(var(--card) / 0.78);
+}
+/* Negative tracking breaks Arabic cursive joins; Arabic uses IBM Plex Sans Arabic (styles/globals.css). */
+html[lang="ar"] .sdkdue-public,
+html[lang="ar"] .sdkdue-public * {
+	letter-spacing: 0 !important;
+}
+html[lang="ar"] .sdkdue-public {
+	font-family: var(--font-sans);
+}
+.sdkdue-public main {
+	flex: 1 0 auto;
+}
+.sdkdue-public .font-mono,
+.sdkdue-public code,
+.sdkdue-public pre,
+.sdkdue-public kbd {
+	font-family: var(--font-mono);
+}
+
+/* ── Focus (site-wide on public pages) ──────────────────────────────────── */
+.sdkdue-public :focus {
+	outline: none;
+}
+.sdkdue-public :is(a, summary, [role="link"]):focus-visible {
+	outline: 2px solid hsl(var(--ring));
+	outline-offset: 4px;
+	border-radius: 2px;
+}
+.sdkdue-public :is(button, select, input, [role="radio"], [role="tab"], .pp-cta, .pp-btn):focus-visible {
+	outline: 2px solid hsl(var(--ring));
+	outline-offset: 3px;
+	box-shadow: none;
+}
+.sdkdue-public [tabindex="0"]:focus-visible {
+	outline: 2px solid hsl(var(--ring));
+	outline-offset: 3px;
+}
+.pp-skip {
+	position: fixed;
+	inset-block-start: 8px;
+	inset-inline-start: 8px;
+	z-index: 60;
+	padding: 10px 14px;
+	border-radius: 4px;
+	background: hsl(var(--primary));
+	color: hsl(var(--primary-foreground));
+	font-size: 14px;
+	font-weight: 500;
+	transform: translateY(-160%);
+}
+.pp-skip:focus-visible {
+	transform: none;
+}
+
+/* ── Scale system (§1): --u = 1px at 1280×800 ───────────────────────────── */
+.pp-page-hero  {
+	--u: min(100vh / 800, max(100vw / 1280, min(100vw / 640, 0.75px)));
+}
+@supports (height: 100dvh) {
+	.pp-page-hero  {
+		--u: min(100dvh / 800, max(100vw / 1280, min(100vw / 640, 0.75px)));
+	}
+}
+@media (min-width: 600px) and (max-width: 1099.98px) and (min-height: 541px) {
+	.pp-page-hero  {
+		--u: min(100vh / 800, 1px, max(100vw / 1280, 100vh / 1190, 0.86px));
+	}
+	@supports (height: 100dvh) {
+		.pp-page-hero  {
+			--u: min(100dvh / 800, 1px, max(100vw / 1280, 100dvh / 1190, 0.86px));
+		}
+	}
+}
+@media (max-width: 599.98px) {
+	@supports (height: 100svh) {
+		.pp-page-hero  {
+			--u: min(100svh / 800, max(100vw / 1280, min(100vw / 640, 0.75px)));
+		}
+	}
+}
+
+/* ── Hero shell ─────────────────────────────────────────────────────────── */
+
+.sdkdue-public main > .pp-section.pp-product-section {
+	padding-block: 24px 64px;
+}
+@media (min-width: 768px) {
+	.sdkdue-public main > .pp-section.pp-product-section {
+		padding-block: 32px 96px;
+	}
+}
+
+/* ── Masthead ───────────────────────────────────────────────────────────── */
+.pp-mast {
+	position: relative;
+	z-index: 3;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding-block-start: calc(env(safe-area-inset-top, 0px) + 40.5 * var(--u));
+}
+.pp-mark {
+	display: inline-flex;
+	color: hsl(var(--foreground));
+	border-radius: 2px;
+}
+.pp-mark svg {
+	display: block;
+	height: max(calc(23.5 * var(--u)), 17px);
+	width: auto;
+	fill: currentColor;
+}
+.pp-rule {
+	width: max(calc(284 * var(--u)), 252px);
+	height: 1px;
+	margin-block-start: calc(24 * var(--u));
+	background: var(--hairline-strong);
+	transform-origin: 50% 50%;
+}
+.pp-nav {
+	width: max(calc(284 * var(--u)), 252px);
+	display: flex;
+	justify-content: space-between;
+	margin-block-start: calc(17.4 * var(--u));
+	padding-inline: calc(8.9 * var(--u));
+}
+.pp-nav[data-count="1"] {
+	justify-content: center;
+}
+.pp-nav a {
+	font-size: max(calc(15 * var(--u)), 13px);
+	line-height: 1.25;
+	letter-spacing: -0.033em;
+	color: hsl(var(--foreground) / 0.9);
+	transition: color 150ms ease;
+}
+.pp-nav a:hover {
+	color: hsl(var(--foreground));
+}
+
+.pp-menu-button {
+	position: absolute;
+	z-index: 4;
+	inset-block-start: calc(env(safe-area-inset-top, 0px) + 10px);
+	inset-inline-end: 10px;
+}
+@media (min-width: 1200px) {
+	
+	.pp-menu-button {
+		display: none;
+	}
+}
+.pp-menu {
+	position: fixed;
+	z-index: 50;
+	inset-block-start: calc(env(safe-area-inset-top, 0px) + 60px);
+	inset-inline: 12px;
+	max-height: calc(100dvh - 72px);
+	overflow-y: auto;
+	padding: 8px;
+	border: 1px solid var(--hairline-strong);
+	border-radius: var(--radius);
+	background: hsl(var(--popover));
+	color: hsl(var(--popover-foreground));
+	box-shadow: 0 1px 2px rgb(0 0 0 / 0.08);
+}
+.pp-menu a.pp-menu-link {
+	display: flex;
+	align-items: center;
+	min-height: 44px;
+	padding-inline: 12px;
+	border-radius: 6px;
+	font-size: 15px;
+	color: hsl(var(--foreground) / 0.9);
+	transition: background-color 150ms ease;
+}
+.pp-menu a.pp-menu-link:hover {
+	background: hsl(var(--accent));
+}
+
+/* ── Hero copy (§2) ─────────────────────────────────────────────────────── */
+.pp-copy {
+	position: relative;
+	z-index: 2;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	max-width: 100%;
+	padding-inline: 24px;
+	text-align: center;
+}
+.pp-eyebrow {
+	font-family: var(--font-mono);
+	font-size: max(calc(11 * var(--u)), 10px);
+	font-weight: 500;
+	line-height: 1.35;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: hsl(var(--primary));
+}
+.pp-copy > .pp-eyebrow {
+	margin-block-end: calc(18 * var(--u));
+}
+.pp-h1 {
+	margin: 0;
+	font-size: max(calc(68 * var(--u)), 34px);
+	font-weight: 400;
+	line-height: 0.9559;
+	letter-spacing: -0.0279em;
+	white-space: nowrap;
+	color: hsl(var(--foreground));
+}
+/* Masked lines: the clip sits at the line box; padding keeps descenders and accents. */
+.pp-mask .l {
+	display: block;
+	overflow: hidden;
+	padding-block: 0.1em 0.14em;
+	margin-block: -0.1em -0.14em;
+}
+.pp-mask .li {
+	display: inline-block;
+	max-width: 100%;
+	vertical-align: top;
+}
+.pp-h1 .l:nth-child(2) .li {
+	letter-spacing: -0.0294em;
+}
+html:not([dir="rtl"]) .pp-h1 .l:nth-child(2) {
+	translate: calc(2.6 * var(--u)) 0;
+}
+.pp-mask[data-wrap] {
+	white-space: normal;
+	text-wrap: balance;
+}
+.pp-sub {
+	margin-block-start: calc(18.98 * var(--u));
+	max-width: 34em;
+	font-size: max(calc(21 * var(--u)), 15px);
+	line-height: 1.3;
+	letter-spacing: -0.005em;
+	color: hsl(var(--muted-foreground));
+	text-wrap: balance;
+}
+/* English joins each sentence so the only wrap point is between sentences, where it fits. */
+@media (min-width: 1100px) {
+	.pp-sub[data-sentences] {
+		max-width: 46em;
+	}
+	.pp-sub[data-sentences] .s {
+		white-space: nowrap;
+	}
+}
+.pp-cta {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.4em;
+	min-width: max(calc(216 * var(--u)), 196px);
+	min-height: max(calc(46 * var(--u)), 44px);
+	padding: 0.5em 1.15em;
+	border-radius: max(calc(4.5 * var(--u)), 4px);
+	background: hsl(var(--primary));
+	color: hsl(var(--primary-foreground));
+	font-size: max(calc(17 * var(--u)), 15px);
+	font-weight: 500;
+	line-height: 1.15;
+	letter-spacing: -0.0265em;
+	text-align: center;
+	transition: background-color 150ms ease, box-shadow 150ms ease;
+}
+.pp-cta:hover {
+	background: color-mix(in oklab, hsl(var(--primary)) 88%, white);
+	box-shadow: 0 0 0 max(calc(4 * var(--u)), 3px) hsl(var(--primary) / 0.12);
+}
+
+.pp-copy .pp-cta {
+	margin-block-start: calc(25.64 * var(--u));
+}
+
+.pp-arrow {
+	width: 0.68em;
+	height: 0.85em;
+	flex: none;
+	transition: transform 200ms var(--ease-quint);
+}
+.pp-cta:hover .pp-arrow  {
+	transform: translateX(0.12em);
+}
+html[dir="rtl"] .pp-arrow {
+	scale: -1 1;
+}
+html[dir="rtl"] .pp-cta:hover .pp-arrow  {
+	transform: translateX(-0.12em);
+}
+
+/* ── Page hero (compact, shared by public routes) ───────────────────────── */
+.pp-page-hero {
+	position: relative;
+	isolation: isolate;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	overflow: hidden;
+	background: var(--pp-sky);
+}
+.pp-page-hero .pp-copy {
+	padding-block: calc(56 * var(--u)) calc(28 * var(--u));
+	width: 100%;
+	max-width: calc(var(--public-width) + 48px);
+}
+.pp-page-hero .pp-h1 {
+	font-size: clamp(32px, calc(52 * var(--u)), 60px);
+	line-height: 1;
+	white-space: normal;
+	/* In em: `ch` follows the face in use, so a late face wrapped the title again. 12.25em (and 42em for .pp-sub) keeps every
+	   title's and subtitle's lines clear of the limit in five languages: at 11.75em and 40em several ended right on it. */
+	max-width: 12.25em;
+	text-wrap: balance;
+}
+.pp-page-hero .pp-h1:lang(ar) {
+	max-width: 20ch;
+}
+.pp-page-hero .pp-sub {
+	font-size: max(calc(18 * var(--u)), 16px);
+	line-height: 1.45;
+	max-width: 42em;
+}
+.pp-page-hero .pp-actions {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 12px 16px;
+	margin-block-start: calc(26 * var(--u));
+}
+.pp-page-hero .pp-actions .pp-cta {
+	min-width: 0;
+}
+.pp-page-hero[data-variant="legal"] {
+	min-height: 0;
+}
+.pp-page-hero[data-variant="legal"] .pp-copy {
+	padding-block-end: calc(48 * var(--u));
+}
+.pp-hero-meta {
+	max-width: 46rem;
+	text-wrap: balance;
+	margin-block-start: calc(18 * var(--u));
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 4px 20px;
+	font-family: var(--font-mono);
+	font-size: 12px;
+	color: hsl(var(--muted-foreground));
+}
+.pp-hero-extra {
+	position: relative;
+	z-index: 2;
+	width: 100%;
+	max-width: calc(var(--public-width) + 48px);
+	padding-inline: 24px;
+	margin-block-start: calc(12 * var(--u));
+}
+
+/* ── Buttons (secondary) ────────────────────────────────────────────────── */
+.pp-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.45em;
+	min-height: 44px;
+	padding: 0.55em 1.1em;
+	border: 1px solid var(--hairline-strong);
+	border-radius: 4px;
+	font-size: 15px;
+	font-weight: 500;
+	letter-spacing: -0.02em;
+	color: hsl(var(--foreground));
+	transition: border-color 150ms ease, background-color 150ms ease;
+}
+.pp-btn:hover {
+	border-color: hsl(var(--foreground) / 0.4);
+	background: hsl(var(--foreground) / 0.04);
+}
+
+/* ── Sections & headings ────────────────────────────────────────────────── */
+.sdkdue-public main > .pp-section  {
+	padding-block: 64px;
+}
+@media (min-width: 768px) {
+	.sdkdue-public main > .pp-section  {
+		padding-block: 96px;
+	}
+}
+.pp-heading {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+.pp-heading .pp-eyebrow {
+	font-size: 12px;
+}
+.pp-heading[data-align="center"] {
+	align-items: center;
+	text-align: center;
+}
+.pp-h2 {
+	margin: 0;
+	width: 100%;
+	max-width: 22ch;
+	font-size: clamp(30px, 3.5vw, 48px);
+	font-weight: 400;
+	line-height: 1.02;
+	letter-spacing: -0.025em;
+	text-wrap: balance;
+	overflow-wrap: break-word;
+}
+.pp-heading[data-align="center"] .pp-h2 {
+	max-width: 24ch;
+}
+.pp-lede {
+	max-width: 42rem;
+	font-size: 17px;
+	line-height: 1.6;
+	color: hsl(var(--muted-foreground));
+	text-wrap: pretty;
+}
+
+.pp-card {
+	position: relative;
+	border: 1px solid var(--hairline);
+	border-radius: var(--radius);
+	background: var(--card-sky);
+	color: hsl(var(--card-foreground));
+	box-shadow: inset 0 1px 0 hsl(var(--foreground) / 0.05);
+}
+a.pp-card {
+	transition: border-color 150ms ease, background-color 150ms ease;
+}
+a.pp-card:hover {
+	border-color: var(--hairline-strong);
+	background: hsl(var(--card));
+}
+
+/* ── Reveal on scroll (progressive enhancement: only with html.js-reveal) ─ */
+html.js-reveal .sdkdue-public [data-reveal] {
+	transition: opacity 700ms var(--ease-quint) var(--reveal-delay, 0ms), transform 700ms var(--ease-quint) var(--reveal-delay, 0ms);
+}
+html.js-reveal .sdkdue-public [data-reveal]:not(.is-in) {
+	opacity: 0;
+	transform: translateY(14px);
+}
+html.js-reveal .sdkdue-public .pp-mask[data-reveal-mask] .li {
+	transition: transform 800ms var(--ease-expo);
+	transition-delay: calc(var(--i, 0) * 70ms);
+}
+html.js-reveal .sdkdue-public .pp-mask[data-reveal-mask]:not(.is-in) .li {
+	transform: translateY(104%);
+}
+
+/* ── Hero entrance pre-state (html[data-intro=pending], set pre-paint) ──── */
+
+html[data-intro="pending"] .sdkdue-public [data-intro="rule"] {
+	transform: scaleX(0);
+}
+html[data-intro="pending"] .sdkdue-public [data-intro^="line"] {
+	transform: translateY(104%);
+}
+
+/* ── FAQ disclosure ─────────────────────────────────────────────────────── */
+.pp-faq {
+	border-block-start: 1px solid var(--hairline);
+}
+.pp-faq-item {
+	border-block-end: 1px solid var(--hairline);
+}
+.pp-faq-q {
+	display: flex;
+	width: 100%;
+	align-items: center;
+	justify-content: space-between;
+	gap: 24px;
+	min-height: 56px;
+	padding-block: 18px;
+	font-size: 17px;
+	font-weight: 500;
+	letter-spacing: -0.015em;
+	text-align: start;
+}
+.pp-faq-glyph {
+	position: relative;
+	flex: none;
+	width: 14px;
+	height: 14px;
+	color: hsl(var(--primary));
+}
+.pp-faq-glyph::before,
+.pp-faq-glyph::after {
+	content: "";
+	position: absolute;
+	inset-block-start: 50%;
+	inset-inline: 0;
+	height: 1.5px;
+	margin-block-start: -0.75px;
+	background: currentColor;
+	transition: transform 250ms var(--ease-quint);
+}
+.pp-faq-glyph::after {
+	transform: rotate(90deg);
+}
+.pp-faq-item[data-open="true"] .pp-faq-glyph::after {
+	transform: rotate(0deg);
+}
+.pp-faq-a {
+	display: grid;
+	grid-template-rows: 0fr;
+	visibility: hidden;
+	transition: grid-template-rows 300ms var(--ease-quint), visibility 0s linear 300ms;
+}
+.pp-faq-item[data-open="true"] .pp-faq-a {
+	grid-template-rows: 1fr;
+	visibility: visible;
+	transition: grid-template-rows 300ms var(--ease-quint), visibility 0s;
+}
+.pp-faq-a > div {
+	overflow: hidden;
+}
+.pp-faq-a p {
+	max-width: 46rem;
+	padding-block-end: 22px;
+	font-size: 15.5px;
+	line-height: 1.7;
+	color: hsl(var(--muted-foreground));
+}
+
+/* ── Docs-style prose (legal) ────────────────── */
+
+/* Legal: sticky TOC on wide screens. */
+.pp-legal {
+	display: grid;
+	gap: 40px;
+	max-width: calc(var(--prose-width) + 18rem + 64px);
+	margin-inline: auto;
+}
+@media (min-width: 1100px) {
+	.pp-legal {
+		grid-template-columns: 16rem minmax(0, var(--prose-width));
+		gap: 64px;
+		align-items: start;
+	}
+	.pp-legal-toc {
+		position: sticky;
+		inset-block-start: 88px;
+		max-height: calc(100dvh - 120px);
+		overflow-y: auto;
+	}
+	.pp-legal-toc ol {
+		grid-template-columns: minmax(0, 1fr) !important;
+	}
+}
+
+/* The cookie table keeps whole words and scrolls in its own region where the page is narrower. */
+.pp-legal table {
+	min-width: 40rem;
+	overflow-wrap: break-word;
+}
+.pp-legal table th:first-child {
+	min-width: 11rem;
+}
+
+/* ── Footer ─────────────────────────────────────────────────────────────── */
+.pp-footer {
+	border-block-start: 1px solid var(--hairline);
+	padding-block: 64px 40px;
+}
+.pp-footer-brand {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 18px;
+	text-align: center;
+}
+.pp-footer-brand .pp-rule {
+	margin-block-start: 0;
+	width: min(284px, 70vw);
+}
+.pp-footer-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 40px 24px;
+	margin-block-start: 56px;
+}
+@media (min-width: 900px) {
+	.pp-footer-grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+.pp-footer h3 {
+	font-family: var(--font-mono);
+	font-size: 11px;
+	font-weight: 500;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: hsl(var(--muted-foreground));
+}
+.pp-footer ul {
+	display: grid;
+	gap: 2px;
+	margin-block-start: 14px;
+}
+.pp-footer li a {
+	display: inline-flex;
+	align-items: center;
+	min-height: 32px;
+	font-size: 14px;
+	color: hsl(var(--foreground) / 0.82);
+	hyphens: auto;
+	transition: color 150ms ease;
+}
+.pp-footer li a:hover {
+	color: hsl(var(--foreground));
+}
+.pp-footer-base {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	margin-block-start: 56px;
+	padding-block-start: 24px;
+	border-block-start: 1px solid var(--hairline);
+	font-size: 13px;
+	color: hsl(var(--muted-foreground));
+}
+@media (pointer: coarse) {
+	.pp-footer li a {
+		min-height: 44px;
+	}
+}
+
+/* ── Responsive (§5) ────────────────────────────────────────────────────── */
+
+/* Tablet: larger tap targets via negative margins, so layout does not shift. */
+@media (min-width: 600px) and (max-width: 1099.98px) and (min-height: 541px) {
+	
+	.pp-nav a {
+		padding: 14px 8px;
+		margin: -14px -8px;
+	}
+	
+}
+
+/* Portrait phones: svh-based --u, fitted nowrap H1 lines. */
+@media (max-width: 599.98px) {
+	.pp-copy {
+		padding-inline: 24px;
+	}
+	
+	.pp-sub {
+		font-size: max(16px, min(calc(21 * var(--u)), 3.345vw));
+		line-height: 1.25;
+		overflow-wrap: break-word;
+	}
+	.pp-page-hero .pp-sub {
+		line-height: 1.45;
+	}
+	.pp-rule,
+	.pp-nav {
+		width: min(max(calc(284 * var(--u)), 252px), 100vw - 32px);
+	}
+	
+	
+	
+	.pp-plan,
+	.pp-offer {
+		padding: 22px;
+	}
+}
+/* Short landscape: desktop proportions with lower floors. */
+@media (max-height: 539.98px) and (min-width: 600px) {
+	.pp-mark svg {
+		height: 13px;
+	}
+	.pp-rule,
+	.pp-nav {
+		width: 210px;
+	}
+	.pp-nav a {
+		font-size: 11px;
+	}
+	
+	
+	
+	
+	
+	
+	
+	.pp-menu {
+		inset-block-start: 52px;
+		max-height: calc(100dvh - 60px);
+	}
+}
+@media (max-height: 539.98px) and (min-width: 600px) and (pointer: coarse) {
+	.pp-nav a  {
+		position: relative;
+	}
+	.pp-nav a::after  {
+		content: "";
+		position: absolute;
+		inset: -6px -4px;
+	}
+}
+
+/* ── Reduced motion: everything static and visible ──────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+	.sdkdue-public *,
+	.sdkdue-public *::before,
+	.sdkdue-public *::after {
+		animation: none !important;
+		transition: none !important;
+		scroll-behavior: auto !important;
+	}
+	.sdkdue-public [data-reveal],
+	.sdkdue-public .pp-mask .li,
+	.sdkdue-public .pp-steps > *  {
+		opacity: 1 !important;
+		transform: none !important;
+	}
+	.sdkdue-public .pp-draw path[pathLength] {
+		stroke-dashoffset: 0 !important;
+	}
+}
+
+@media print {
+	.pp-mast,
+	.pp-footer,
+	.pp-menu-button,
+	.pp-skip   {
+		display: none !important;
+	}
+	.pp-page-hero {
+		background: none;
+	}
+}
+
+/* Public redesign shell: one header at every scroll position. */
+.sdkdue-public .pp-mast {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 50;
+  width: 100%;
+  min-height: 64px;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 8px max(16px, calc((100vw - var(--public-width)) / 2));
+  border-block-end: 1px solid hsl(var(--foreground) / 0.08);
+  background: hsl(var(--background));
+}
+.sdkdue-public .pp-mast .pp-mark svg { height: 24px; }
+.sdkdue-public .pp-mast .pp-nav {
+  width: auto;
+  margin: 0;
+  padding: 0;
+  justify-content: center;
+  gap: clamp(14px, 2vw, 28px);
+}
+.sdkdue-public .pp-mast .pp-nav a { font-size: 14px; letter-spacing: 0; color: hsl(var(--muted-foreground)); }
+.sdkdue-public .pp-mast .pp-nav a:hover { color: hsl(var(--foreground)); }
+/* The section the page belongs to: ink and an underline in the rule colour, never colour alone. */
+.sdkdue-public .pp-mast .pp-nav a[aria-current="page"] { color: hsl(var(--foreground)); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; text-decoration-color: hsl(var(--primary)); }
+.sdkdue-public .pp-menu a.pp-menu-link[aria-current="page"] { background: hsl(var(--accent)); color: hsl(var(--accent-foreground)); font-weight: 600; }
+.sdkdue-public .pp-mast-actions { display: flex; align-items: center; gap: 4px; }
+.sdkdue-public .pp-mast-actions .pp-quiet { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 10px; color: hsl(var(--muted-foreground)); font-size: 14px; }
+.sdkdue-public .pp-menu-button { position: static; display: none; min-height: 44px; min-width: 44px; border: 1px solid var(--hairline); border-radius: var(--control-radius); background: transparent; }
+.sdkdue-public .pp-menu { position: fixed; inset: 0; z-index: 60; max-height: none; margin: 0; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+.sdkdue-public .pp-menu-backdrop { position: absolute; inset: 0; background: hsl(222 30% 6% / 0.48); }
+.sdkdue-public .pp-menu-sheet { position: absolute; inset-block: 0; inset-inline-end: 0; width: min(24rem, 88vw); overflow-y: auto; padding: 88px 24px 24px; background: hsl(var(--background)); box-shadow: 0 1px 2px hsl(0 0% 0% / 0.05); }
+.sdkdue-public .pp-menu a.pp-menu-link { min-height: 48px; font-size: 16px; }
+.sdkdue-public .pp-cta { min-height: 48px; padding-inline: 18px; border-radius: 10px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); display: inline-flex; align-items: center; justify-content: center; gap: 10px; font-size: 15px; font-weight: 600; }
+.sdkdue-public .pp-cta:hover { background: hsl(var(--primary) / 0.9); }
+.sdkdue-public .pp-cta--secondary { border: 1px solid hsl(var(--foreground) / 0.18); background: transparent; color: hsl(var(--foreground)); }
+.sdkdue-public .pp-cta--secondary:hover { background: hsl(var(--accent)); }
+/* Secondary action on a primary-coloured band (final CTA): keep AA contrast. */
+.sdkdue-public .pp-cta--secondary.pp-cta--on-primary { border-color: hsl(var(--primary-foreground) / 0.6); color: hsl(var(--primary-foreground)); }
+.sdkdue-public .pp-cta--secondary.pp-cta--on-primary:hover { background: hsl(var(--primary-foreground) / 0.1); }
+.sdkdue-public .pp-cta--text { min-height: 44px; min-width: 0; padding-inline: 0; justify-content: flex-start; background: transparent; color: hsl(var(--primary)); text-underline-offset: 4px; }
+.sdkdue-public .pp-cta--text:hover { background: transparent; box-shadow: none; text-decoration: underline; }
+.dark .sdkdue-public .pp-cta--text { color: hsl(var(--foreground)); }
+.sdkdue-public .pp-code-block { overflow: hidden; border: 1px solid var(--hairline); border-radius: 12px; background: hsl(var(--muted) / 0.35); }
+.sdkdue-public .pp-code-block pre { margin: 0; white-space: pre; }
+.sdkdue-public .pp-faq-a[hidden] { display: none; }
+.sdkdue-public .pp-faq-a:not([hidden]) { padding: 0 18px 18px; color: hsl(var(--muted-foreground)); line-height: 1.65; }
+.sdkdue-public .pp-card { border: 1px solid var(--hairline); border-radius: 8px; background: hsl(var(--card)); box-shadow: 0 1px 2px hsl(0 0% 0% / 0.05); }
+/* New reveal behavior: content is visible before and after JS. */
+.sdkdue-public [data-reveal], .sdkdue-public [data-reveal-mask] { opacity: 1 !important; transform: none !important; }
+@media (max-width: 767px) {
+  .sdkdue-public .pp-mast { min-height: 60px; padding-inline: 16px; }
+  .sdkdue-public .pp-mast .pp-nav, .sdkdue-public .pp-mast-actions > :not(:last-child), .sdkdue-public .pp-mast-actions .pp-quiet { display: none; }
+  .sdkdue-public .pp-mast-actions { margin-inline-start: auto; }
+  .sdkdue-public .pp-mast-actions > a:last-child { min-height: 44px; padding-inline: 14px; }
+  .sdkdue-public .pp-menu-button { display: inline-grid; place-items: center; }
+}
+/* Narrow phones: the sign-up button gives way (tighter, then two lines), never the menu button, which a long label pushed off the
+   screen in French and German. */
+@media (max-width: 399.98px) {
+  .sdkdue-public .pp-mast { gap: 12px; }
+  .sdkdue-public .pp-mast > .pp-mark, .sdkdue-public .pp-menu-button { flex: none; }
+  .sdkdue-public .pp-mast-actions { min-width: 0; }
+  .sdkdue-public .pp-mast-actions > a:last-child { min-width: 0; padding-inline: 12px; line-height: 1.2; text-align: center; white-space: normal; }
+}
+@media (min-width: 768px) {
+  .sdkdue-public .pp-mast .pp-nav { display: flex; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .sdkdue-public .pp-mast-actions > :not(:last-child),
+  .sdkdue-public .pp-mast-actions .pp-quiet { display: none; }
+  .sdkdue-public .pp-mast-actions { margin-inline-start: auto; }
+  .sdkdue-public .pp-menu-button { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sdkdue-public *, .sdkdue-public *::before, .sdkdue-public *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+}
+
+/* Prerendered marketing copy must never be hidden while the optional intro script runs. */
+html[data-intro="pending"] .sdkdue-public [data-intro] { opacity: 1 !important; transform: none !important; }
+
+/* Text remains readable before observer setup and under reduced motion. */
+.sdkdue-public .pp-mask[data-reveal-mask] .li { transform: none !important; }
+
+/* ── Touch targets ─────────────────────────────────────────────────
+   Every public interactive target reaches 44 × 44 px. Compact text links keep
+   their visual size and grow their hit area with padding offset by negative
+   margins, so the layout does not move. Links inside running text are exempt
+   (WCAG 2.5.8 inline exception). */
+.sdkdue-public .pp-mark {
+	align-items: center;
+	min-height: 44px;
+}
+.sdkdue-public .pp-nav a {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 44px;
+	min-height: 44px;
+	margin-block: -13px;
+}
+
+.sdkdue-public .pp-footer ul {
+	gap: 0;
+}
+.sdkdue-public .pp-footer li a {
+	justify-content: flex-start;
+	min-width: 44px;
+	min-height: 44px;
+}
+
+
+/*
+ * The rule table (`components/requirements/rule-table.tsx`, home page and /requirements): from
+ * 1024 px a table whose headings and cells wrap, so every column fits its container in every language; below it one
+ * card per form factor with the same content and links. Switched by CSS only (the pages are prerendered).
+ */
+.sdkdue-public .pp-rule-table thead th { white-space: normal; vertical-align: bottom; }
+.sdkdue-public .pp-rule-table :is(th, td) { padding-inline: 12px; }
+.sdkdue-public .pp-rule-cards { display: flex; flex-direction: column; }
+@media (max-width: 1023.98px) {
+	.sdkdue-public .pp-rule-wide { display: none; }
+}
+@media (min-width: 1024px) {
+	.sdkdue-public .pp-rule-cards { display: none; }
+}
+
+/*
+ * Arabic labels: the eyebrows, the hero's meta line and the footer headings are words, not
+ * data: the interface face, at least 12 px, without letter-spacing or uppercase.
+ */
+.sdkdue-public :is(.pp-eyebrow, .pp-hero-meta, .pp-footer h3, [data-legal-toc-label]):lang(ar) {
+	font-family: var(--font-sans);
+	font-size: max(12px, calc(12 * var(--u)));
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+/* The deadline check's form factor field: the full row where the form is half the page. */
+@media (min-width: 1024px) {
+	.sdkdue-public .pp-check-form-factor { grid-column: 1 / -1; }
+}
+
+/*
+ * Footer links: one column at the narrowest widths, so a long word ("Datenschutzerklärung")
+ * fits its column; where it still would not, the language's hyphenation breaks it (`<html lang>` is set), never a
+ * break without a hyphen.
+ */
+@media (max-width: 419.98px) {
+	.sdkdue-public .pp-footer-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+}

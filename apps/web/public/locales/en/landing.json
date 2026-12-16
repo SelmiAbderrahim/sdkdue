@@ -1,0 +1,134 @@
+{
+	"meta": {
+		"title": "Google Play target API level deadline tracker | SDKDue",
+		"description": "Track the Google Play target API level of every app and form factor, get staged reminders before each deadline and export a client-ready exception register."
+	},
+	"hero": {
+		"eyebrow": "Target API levels on Google Play",
+		"title": "Every Play listing's target API deadline, in one register",
+		"description": "Agencies and multi-app publishers lose track of target API levels across dozens of Play listings, developer accounts and form factors. SDKDue keeps them in one register, checks each one against Google's current rule and reminds you before a listing falls behind.",
+		"check": "Check your apps now",
+		"signUp": "Create a free account",
+		"dashboard": "Open dashboard"
+	},
+	"ruleNow": {
+		"eyebrow": "In force now",
+		"title": "The rule as it stands",
+		"lede": "Google Play sets a minimum target API level for each form factor and raises it every year. Listings below the level for existing apps are already hidden from new users on newer Android versions, and updates below the level for new apps are rejected.",
+		"checkedOn": "Rules checked on {{date}}.",
+		"more": "Requirements for every form factor"
+	},
+	"how": {
+		"eyebrow": "How it works",
+		"title": "One register instead of a spreadsheet per client",
+		"lede": "SDKDue does not build or upload anything. It keeps the facts in one place and tells you, in time, which listing needs work.",
+		"portfolio": {
+			"title": "A portfolio of every listing",
+			"body": "Each listing with its package name, client, developer account, owner and the target API of its latest production bundle, per form factor. Add them by hand, import a CSV or push them from CI."
+		},
+		"reminders": {
+			"title": "Staged reminders",
+			"body": "Before each date that matters, one message per channel lists every listing that reached a stage, grouped by client. Nothing is sent twice, and the schedule is yours to set."
+		},
+		"register": {
+			"title": "An exception register",
+			"body": "Every listing that is not compliant, with the required level, date, owner, extension and evidence, as a file you can hand to a client. It names the rule set and the date it was checked."
+		}
+	},
+	"sample": {
+		"eyebrow": "Sample",
+		"title": "What the register looks like",
+		"lede": "A rendered sample with fictional listings. Each status, required level and date is computed today from the published rules, the same way the app computes yours.",
+		"badge": "Fictional data",
+		"caption": "Sample exception register: fictional listings, statuses computed from the published rules",
+		"client": "Client {{name}}",
+		"columns": {
+			"listing": "Listing",
+			"client": "Client",
+			"formFactor": "Form factor",
+			"target": "Target API",
+			"required": "Required API",
+			"status": "Status",
+			"date": "Date"
+		}
+	},
+	"audience": {
+		"eyebrow": "Who it is for",
+		"title": "For the people who answer for many apps",
+		"agencies": {
+			"title": "Agency release leads",
+			"body": "You ship apps for several clients, each with its own developer account. You need to know which client's listings fall behind before the client hears it from Google."
+		},
+		"publishers": {
+			"title": "Multi-app publishers",
+			"body": "You run ten or more listings across developer accounts and form factors: phones and tablets, Wear OS, Android TV, Android Automotive OS and Android XR. You need one list of what must move, and who owns it."
+		}
+	},
+	"check": {
+		"title": "Check your apps in under a minute",
+		"body": "Enter a few apps with their form factor and target API level. The answer appears at once, in your browser: no account, and nothing you type is sent anywhere.",
+		"cta": "Open the deadline check"
+	},
+	"faq": {
+		"title": "Questions",
+		"items": {
+			"whatItDoes": {
+				"q": "What does SDKDue do, and what does it not do?",
+				"a": "It keeps a register of your Play listings and their target API levels per form factor, computes each one's status against the rule in force, sends staged reminders and exports an exception register. It does not build, upload or change your apps, and it does not change what Google decides."
+			},
+			"ruleData": {
+				"q": "Where does the rule data come from?",
+				"a": "From Google's own pages: the Android developer guide on target API levels and the Play Console Help articles. Each rule records its source and the date it was checked, and the rule set is reviewed by hand when Google changes it. SDKDue never shows a level or date Google has not published."
+			},
+			"googleAccess": {
+				"q": "Does SDKDue connect to my Google Play account?",
+				"a": "No. SDKDue never asks for access to Play Console or to any Google account. You enter target API levels by hand, import them from a CSV file, or push them from your CI through the SDKDue API with an API key after each release."
+			},
+			"extensions": {
+				"q": "Does SDKDue handle extensions and exemptions?",
+				"a": "It records them. Extensions are requested in Play Console from the policy warning, and no Google API exposes them, so you enter the request, the approval and its end date, and confirm them. A confirmed exemption, for an app kept private to one organisation, is shown as exempt. SDKDue never requests an extension for you."
+			},
+			"affiliation": {
+				"q": "Is SDKDue affiliated with Google?",
+				"a": "No. SDKDue is an independent tool. It is not affiliated with, endorsed by or sponsored by Google, and it cannot change what Google Play decides about your apps."
+			}
+		}
+	},
+	"final": {
+		"title": "Know which listings need work before the next cutoff",
+		"body": "Put every listing, form factor and owner in one register, or try the deadline check first without an account.",
+		"signUp": "Create a free account",
+		"check": "Check your apps"
+	},
+	"nav": {
+		"start": "Start free",
+		"deadlineCheck": "Deadline check",
+		"requirements": "Requirements",
+		"signIn": "Sign in",
+		"openMenu": "Open menu",
+		"closeMenu": "Close menu",
+		"language": "Language",
+		"home": "SDKDue home",
+		"guide": "How-to guide"
+	},
+	"footer": {
+		"productHeading": "Product",
+		"requirementsHeading": "Requirements",
+		"legalHeading": "Legal",
+		"product": {
+			"deadlineCheck": "Deadline check",
+			"requirements": "Requirements by form factor",
+			"guide": "How-to guide"
+		},
+		"legal": {
+			"terms": "Terms of Use",
+			"privacy": "Privacy Policy",
+			"cookies": "Cookie Policy",
+			"contact": "Contact"
+		},
+		"tagline": "Target API deadlines for Google Play app portfolios.",
+		"nonAffiliation": "SDKDue is not affiliated with, endorsed by or sponsored by Google. Google Play and Android are trademarks of Google LLC.",
+		"confirmation": "App details, target SDK values and extension status rely on what you enter and confirm. SDKDue does not read your Play Console.",
+		"copyright": "© {{year}} SDKDue"
+	}
+}

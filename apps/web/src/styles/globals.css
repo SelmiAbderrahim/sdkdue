@@ -1,0 +1,312 @@
+@import "./fonts.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+	:root {
+		--background: 210.0 22.2% 96.5%;
+		--foreground: 212.3 39.4% 12.9%;
+		--card: 0.0 0.0% 100.0%;
+		--card-foreground: 212.3 39.4% 12.9%;
+		--popover: 0.0 0.0% 100.0%;
+		--popover-foreground: 212.3 39.4% 12.9%;
+		--primary: 214.8 58.3% 27.3%;
+		--primary-foreground: 0.0 0.0% 100.0%;
+		--secondary: 213.3 22.0% 92.0%;
+		--secondary-foreground: 212.3 39.4% 12.9%;
+		--muted: 213.3 22.0% 92.0%;
+		--muted-foreground: 212.0 16.9% 34.9%;
+		--accent: 215.3 43.6% 92.4%;
+		--accent-foreground: 212.3 39.4% 12.9%;
+		--destructive: 4.2 76.5% 40.0%;
+		--destructive-foreground: 0.0 0.0% 100.0%;
+		--success: 149.3 64.1% 25.1%;
+		--success-foreground: 0.0 0.0% 100.0%;
+		--warning: 36.4 100.0% 23.9%;
+		--warning-foreground: 0.0 0.0% 100.0%;
+		--border: 211.8 19.5% 82.9%;
+		--input: 213.1 11.6% 49.2%;
+		--ring: 214.8 58.3% 27.3%;
+		/* Marigold: the logo, the underline under "Due", at most one highlight per view. Never body text on paper. */
+		--brand: 40.2 82.0% 50.0%;
+		--brand-foreground: 212.3 39.4% 12.9%;
+		--radius: 0.375rem;
+		--control-radius: 0.25rem;
+		--chip-radius: 0.1875rem;
+		/* The seven deadline statuses (`DeadlineStatus` is the only place they are drawn). */
+		--status-compliant: 144.7 43.6% 92.4%; --status-compliant-foreground: 149.6 65.8% 22.9%;
+		--status-due: 41.1 82.6% 91.0%; --status-due-foreground: 36.4 100.0% 23.9%;
+		--status-overdue: 6.9 76.5% 93.3%; --status-overdue-foreground: 4.0 78.2% 34.1%;
+		--status-extended: 249.0 66.7% 94.1%; --status-extended-foreground: 247.2 52.7% 43.1%;
+		--status-update-blocked: 184.8 49.0% 90.0%; --status-update-blocked-foreground: 184.8 80.0% 21.6%;
+		--status-exempt: 213.3 22.0% 92.0%; --status-exempt-foreground: 212.0 16.9% 34.9%;
+		--status-unverified: 0.0 0.0% 100.0%; --status-unverified-foreground: 212.0 16.9% 34.9%;
+		--font-display: Newsreader, "Newsreader Fallback", Georgia, "Times New Roman", serif;
+		--font-sans: "IBM Plex Sans", "IBM Plex Sans Fallback", "Segoe UI", system-ui, sans-serif;
+		--font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", monospace;
+		--control-height: 2.75rem;
+		--app-width: 90rem;
+		--content-width: var(--app-width);
+		--management-drawer-width: 48rem;
+		--settings-width: 52rem;
+		--status-width: 60rem;
+		--prose-width: 46rem;
+		--public-width: 75rem;
+		--auth-width: 27.5rem;
+		--sidebar-width: 14rem;
+		--header-height: 3.5rem;
+		--page-gutter: 1rem;
+		--dialog-simple: 30rem;
+		--dialog-standard: 42rem;
+		--dialog-large: 58rem;
+		--field-gap: 0.5rem;
+		--field-row-gap: 1.5rem;
+		--field-column-gap: 1rem;
+	}
+
+	.dark {
+		--background: 213.3 39.1% 9.0%;
+		--foreground: 210.0 27.8% 92.9%;
+		--card: 212.5 35.3% 13.3%;
+		--card-foreground: 210.0 27.8% 92.9%;
+		--popover: 213.1 34.9% 16.3%;
+		--popover-foreground: 210.0 27.8% 92.9%;
+		--primary: 215.1 65.9% 73.5%;
+		--primary-foreground: 213.3 39.1% 9.0%;
+		--secondary: 212.1 31.8% 17.3%;
+		--secondary-foreground: 210.0 27.8% 92.9%;
+		--muted: 212.1 31.8% 17.3%;
+		--muted-foreground: 212.9 20.3% 70.0%;
+		--accent: 213.2 34.5% 21.6%;
+		--accent-foreground: 210.0 27.8% 92.9%;
+		--destructive: 5.0 100.0% 79.0%;
+		--destructive-foreground: 3.6 64.7% 10.0%;
+		--success: 144.9 53.3% 67.3%;
+		--success-foreground: 146.7 55.1% 9.6%;
+		--warning: 39.6 84.4% 67.3%;
+		--warning-foreground: 40.5 100.0% 8.4%;
+		--border: 212.7 27.3% 23.7%;
+		--input: 213.8 15.7% 51.2%;
+		--ring: 215.1 65.9% 73.5%;
+		--brand: 41.9 86.9% 55.1%;
+		--brand-foreground: 213.3 39.1% 9.0%;
+		--status-compliant: 143.6 47.8% 13.5%; --status-compliant-foreground: 144.9 53.3% 67.3%;
+		--status-due: 40.8 75.8% 12.9%; --status-due-foreground: 39.6 84.4% 67.3%;
+		--status-overdue: 4.0 55.6% 15.9%; --status-overdue-foreground: 5.0 100.0% 79.0%;
+		--status-extended: 246.5 42.6% 21.2%; --status-extended-foreground: 246.8 100.0% 84.5%;
+		--status-update-blocked: 184.5 58.8% 13.3%; --status-update-blocked-foreground: 183.9 57.1% 68.0%;
+		--status-exempt: 212.1 31.8% 17.3%; --status-exempt-foreground: 212.9 20.3% 70.0%;
+		--status-unverified: 212.5 35.3% 13.3%; --status-unverified-foreground: 212.9 20.3% 70.0%;
+	}
+}
+
+@media (min-width: 1024px) {
+	.app-brand.sidebar-is-collapsed > .app-brand-full { display: none; }
+	.app-brand.sidebar-is-collapsed > .app-brand-compact { display: inline-flex; }
+	.app-sidebar { transition: width 200ms ease-in-out; }
+	.app-main-shell { margin-inline-start: var(--sidebar-width); transition: margin-inline-start 200ms ease-in-out; }
+	.app-main-shell.sidebar-is-collapsed { margin-inline-start: 4rem; }
+	/* A long label ("Cuentas de desarrollador") shrinks and wraps to a second line inside its item. */
+	.app-sidebar nav [data-sidebar-label] { display: inline-block; flex: 0 1 auto; min-width: 0; max-width: 12rem; line-height: 1.25; overflow-wrap: break-word; hyphens: auto; opacity: 1; transition: opacity 180ms ease-in-out, transform 180ms ease-in-out, max-width 200ms ease-in-out; }
+	.app-sidebar nav.sidebar-collapsed [data-sidebar-label] { max-width: 0; margin-inline-start: 0; overflow: hidden; opacity: 0; transform: translateX(-0.25rem); }
+	.app-sidebar nav.sidebar-collapsed [data-sidebar-heading] { overflow: hidden; height: 1px; margin: 0.35rem 0.5rem; padding: 0; border-top: 1px solid hsl(var(--border)); color: transparent; }
+	.app-sidebar nav.sidebar-collapsed [data-sidebar-scroll] { padding-inline-end: 0.25rem; scrollbar-width: none; }
+	.app-sidebar nav.sidebar-collapsed [data-sidebar-scroll] > div { gap: 0.5rem; }
+	.app-sidebar nav.sidebar-collapsed :is(a, button) { justify-content: center; gap: 0; padding-inline: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.app-sidebar, .app-main-shell, [data-guide-launcher],
+	.app-sidebar nav [data-sidebar-label] { transition: none !important; }
+}
+
+@layer base {
+	* {
+		@apply border-border;
+	}
+	/* A dashed (empty-state) border uses --input, 3:1 or more against card, page and muted in both
+	   themes; an explicit border colour utility still wins. */
+	.border-dashed { border-color: hsl(var(--input)); }
+
+	body {
+		@apply bg-background text-foreground;
+		font-family: var(--font-sans);
+		font-feature-settings: "rlig" 1, "calt" 1;
+	}
+	/* Newsreader has no Arabic: display and text share IBM Plex Sans Arabic there; data stays Plex Mono with Latin digits. */
+	:lang(ar) {
+		--font-display: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+		--font-sans: "IBM Plex Sans Arabic", "IBM Plex Sans", "Segoe UI", Tahoma, sans-serif;
+		/* The mono faces cover Latin only (unicode-range), so Arabic letters in a mono label or a
+		   data cell take the interface face, never a thin system fallback. */
+		--font-mono: "IBM Plex Mono", "IBM Plex Sans Arabic", ui-monospace, monospace;
+	}
+	h1, .font-display { font-family: var(--font-display); }
+	:lang(ar) :is(h1, .font-display, .app-title) { letter-spacing: 0 !important; }
+}
+
+@layer base {
+  @media (min-width: 768px) { :root { --page-gutter: 1.5rem; } }
+  @media (min-width: 1200px) { :root { --page-gutter: 2rem; } }
+  :focus-visible { outline: 2px solid hsl(var(--ring)); outline-offset: 2px; }
+  input, select, textarea { min-width: 0; }
+  input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="true"] { border-color: hsl(var(--destructive)); }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  }
+}
+@layer components {
+  .app-brand-compact { display: none; }
+  .app-content { width: 100%; min-width: 0; max-width: var(--content-width); margin-inline: auto; padding: 1.5rem var(--page-gutter); }
+  .app-page, .app-page-wide { width: 100%; min-width: 0; max-width: var(--content-width); }
+  .app-title { font-family: var(--font-display); font-size: clamp(1.5rem, 7.5vw, 1.75rem); line-height: 2.25rem; font-weight: 500; letter-spacing: -0.015em; overflow-wrap: anywhere; hyphens: auto; }
+  /* Data: package names, API levels, version codes, rule versions, dates in tables. */
+  .data { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+  /* Ruled register tables ("Ledger"): a 1 px rule under every row, a muted header with small uppercase labels. */
+  .ledger-table { width: 100%; border-collapse: collapse; font-size: .875rem; }
+  .ledger-table thead th { background: hsl(var(--muted)); color: hsl(var(--muted-foreground)); font-size: 11.5px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; white-space: nowrap; }
+  /* Zero specificity, so a column's own `text-end` lines its header up with its cells. */
+  :where(.ledger-table thead th) { text-align: start; }
+  :lang(ar) .ledger-table thead th { letter-spacing: 0; text-transform: none; font-size: .75rem; }
+  /* One heading style: a sort button takes its heading's capitals and spacing (none in Arabic). */
+  .ledger-table thead th button { letter-spacing: inherit; text-transform: inherit; }
+  .ledger-table :is(th, td) { padding: 12px 14px; border-bottom: 1px solid hsl(var(--border)); vertical-align: middle; }
+  .ledger-table tbody tr:last-child td { border-bottom: 0; }
+  .ledger-table tbody tr[data-selected="true"] { background: hsl(var(--accent)); }
+  /* Filter chips: 3 px corners; selected = accent fill with primary border and text. */
+  .filter-chip { display: inline-flex; min-height: 2.75rem; align-items: center; gap: .5rem; border: 1px solid hsl(var(--border)); border-radius: var(--chip-radius); background: hsl(var(--card)); padding: 0 .75rem; font-size: .875rem; transition: background-color 150ms, border-color 150ms, color 150ms; }
+  .filter-chip:hover { background: hsl(var(--muted)); }
+  .filter-chip[aria-pressed="true"], .filter-chip[data-selected="true"] { background: hsl(var(--accent)); border-color: hsl(var(--primary)); color: hsl(var(--primary)); }
+  .form-field { display: grid; min-width: 0; align-content: start; gap: var(--field-gap); }
+  .form-grid { display: grid; min-width: 0; align-items: start; gap: var(--field-row-gap) var(--field-column-gap); }
+  form:has([data-sticky-form-footer]) { padding-block-end: calc(var(--sticky-footer-height, 6rem) + 1rem); }
+  form:has([data-sticky-form-footer]) :is(input, textarea, select, button, [tabindex]) { scroll-margin-block-end: calc(var(--sticky-footer-height, 6rem) + 1rem); }
+  @media (min-width: 768px) { .app-title { font-size: 2rem; line-height: 2.5rem; } }
+}
+@layer utilities {
+  @media (max-width: 767px) { input:not([type=checkbox]):not([type=radio]), select, textarea, [role=combobox] { font-size: 1rem; } }
+}
+
+@layer components {
+  /* Only the body scrolls. Hidden overflow also allows focus/scrollIntoView to
+     scroll this outer panel and move its close control above the viewport. */
+  .dialog-panel { max-height: calc(100dvh - max(2rem, 10dvh)) !important; overflow: clip !important; padding: 0 !important; }
+  /* overflow-anchor: none: content that arrives after opening never scrolls the window away from its top. */
+  .dialog-scroll { --dialog-padding: 1rem; display: grid; min-height: 0; gap: 1rem; overflow-y: auto; overflow-anchor: none; overscroll-behavior: contain; padding: var(--dialog-padding); scroll-padding-block: 7rem; }
+  .dialog-scroll > * { min-width: 0; }
+  /* Sticky header and footer: opaque and above anything the scrolling body draws (a switch, a positioned chip). */
+  .dialog-header { position: sticky; top: calc(-1 * var(--dialog-padding)); z-index: 20; margin: calc(-1 * var(--dialog-padding)) calc(-1 * var(--dialog-padding)) 0; padding: var(--dialog-padding); padding-inline-end: 3.5rem; border-bottom: 1px solid hsl(var(--border)); background: hsl(var(--card)); }
+  .dialog-panel .dialog-footer { position: sticky; bottom: calc(-1 * var(--dialog-padding)); z-index: 20; margin: 0 calc(-1 * var(--dialog-padding)) calc(-1 * var(--dialog-padding)); padding: var(--dialog-padding); padding-bottom: max(var(--dialog-padding), env(safe-area-inset-bottom)); background: hsl(var(--card)); border-top: 1px solid hsl(var(--border)); }
+  .dialog-panel [data-sticky-form-footer] { z-index: 20; background: hsl(var(--card)); }
+  .dialog-scroll input, .dialog-scroll select, .dialog-scroll textarea { scroll-margin-block: 7rem; }
+  .dialog-scroll:has(> .dialog-form) { overflow: hidden; padding: 0; display: flex; flex-direction: column; }
+  .dialog-form { display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
+  .dialog-form > .dialog-body { min-height: 0; overflow-y: auto; isolation: isolate; padding: var(--dialog-padding); }
+  .dialog-form > .dialog-header, .dialog-form > .dialog-footer { position: relative; inset: auto; flex-shrink: 0; margin: 0; z-index: 20; }
+  @media (min-width: 640px) { .dialog-scroll { --dialog-padding: 1.5rem; } }
+  /* Centred by inset + auto margins, never by a transform: a transformed panel would be the containing block of the
+     live guide's fixed card inside it (its focus scope) and pull the card into the dialog's flow. */
+  @media (max-width: 639px) { .dialog-panel:has(form) { top: 0; width: 100%; height: 100dvh; max-height: 100dvh !important; border-radius: 0; } }
+  /* The live guide's card docked to an edge of a phone while it stands in such a window: the window takes the room
+     beside it, so no field of the form is under the card (the first field of a form whose Save is lit, QA walk). */
+  @media (max-width: 639px) {
+    html[data-guide-sheet="top"] .dialog-panel:has(form):has([data-guide-card-host]) { top: var(--guide-sheet-size, 0px); height: calc(100dvh - var(--guide-sheet-size, 0px)); max-height: calc(100dvh - var(--guide-sheet-size, 0px)) !important; }
+    html[data-guide-sheet="bottom"] .dialog-panel:has(form):has([data-guide-card-host]) { height: calc(100dvh - var(--guide-sheet-size, 0px)); max-height: calc(100dvh - var(--guide-sheet-size, 0px)) !important; }
+  }
+  .app-navigation [aria-current=page] { background-color: hsl(var(--accent)); color: hsl(var(--foreground)); font-weight: 600; }
+}
+
+@layer components {
+  .help-prose { min-width: 0; font-size: 1rem; line-height: 1.625; overflow-wrap: anywhere; }
+  .help-prose > * + *, .help-body > * + * { margin-block-start: 1.25rem; }
+  .help-prose h1 { font-size: 1.75rem; line-height: 2.25rem; font-weight: 600; }
+  .help-prose h2 { font-size: 1.25rem; line-height: 1.75rem; font-weight: 600; margin-block-start: 2rem; }
+  .help-prose h3 { font-size: 1.125rem; line-height: 1.75rem; font-weight: 600; }
+  .help-prose :is(h1,h2,h3,h4) { scroll-margin-top: 5rem; }
+  .help-prose :is(ul,ol) { padding-inline-start: 1.5rem; }
+  .help-prose ul { list-style: disc; } .help-prose ol { list-style: decimal; }
+  .help-prose li + li { margin-block-start: .5rem; }
+  .help-prose a { color: hsl(var(--primary)); text-decoration: underline; text-underline-offset: 3px; }
+  .help-prose code { font-size: .8125rem; line-height: 1.25rem; direction: ltr; unicode-bidi: isolate; }
+  .help-prose pre { max-width: 100%; overflow-x: auto; padding: 1rem; border: 1px solid hsl(var(--border)); border-radius: var(--control-radius); background: hsl(var(--muted)); direction: ltr; }
+  .help-table { max-width: 100%; overflow-x: auto; border: 1px solid hsl(var(--border)); border-radius: var(--control-radius); }
+  .help-prose table { width: 100%; border-collapse: collapse; font-size: .875rem; }
+  .help-prose :is(th,td) { padding: .75rem 1rem; border-bottom: 1px solid hsl(var(--border)); text-align: start; }
+  .help-prose th { background: hsl(var(--muted)); font-weight: 600; }
+  .help-prose blockquote { border-inline-start: 3px solid hsl(var(--input)); padding-inline-start: 1rem; color: hsl(var(--muted-foreground)); }
+}
+
+/* Legal documents retain their operative text and dates when printed. */
+@media print {
+  .legal-document { background: white; color: black; min-height: 0; }
+  .legal-document > header, .legal-document > footer { display: none; }
+  .legal-document main { padding: 0; }
+  .legal-document main > div { max-width: none; padding-inline: 0; }
+  .legal-document main * { color: inherit; background: transparent; box-shadow: none; }
+  .legal-document h1, .legal-document h2, .legal-document h3 { break-after: avoid; }
+  .legal-document p, .legal-document li { orphans: 3; widows: 3; }
+  .legal-document a { text-decoration: underline; }
+}
+
+/* Invalid fields use the same semantic border across native and Radix controls. */
+[aria-invalid="true"] { border-color: hsl(var(--destructive)); }
+
+/* Keep toast dismissal inside the padded logical end in either direction. */
+[data-sonner-toaster] [data-sonner-toast][data-styled="true"] { padding-inline-end: 3rem; }
+[data-sonner-toaster] [data-sonner-toast][data-styled="true"] [data-close-button] {
+  inset-inline-start: auto; inset-inline-end: .5rem; top: .5rem;
+  transform: none; width: 1.75rem; height: 1.75rem;
+}
+
+/* Numeric fields share a quiet text-field appearance; native keyboard stepping remains. */
+input[type="number"] { appearance: textfield; -moz-appearance: textfield; }
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+
+/* Feedback sits within the current focus scope. Modal feedback reserves space,
+   so it cannot intercept form footers; page feedback clears the bulk toolbar. */
+:root { --z-toast: 80; --toast-bottom-offset: max(96px, calc(var(--bulk-toolbar-height, 0px) + 2rem), calc(var(--bottom-bar-height, 0px) + var(--guide-launcher-height, 44px) + 2.5rem)); }
+/* The live guide (lib/guide): two named values above the alert dialog (z-[60]) and below the toasts, so a toast's
+   Undo stays in reach. The dim bands and the ring use --z-guide; the card has its own, higher value, so a dim band
+   never covers the card whatever the order of their nodes. The dim bands take the pointer;
+   the lit parts let presses through to the real control. While the step's own dialog or sheet is open the card stands
+   inside it (its focus scope), like the toast host, and is fixed over the viewport: it takes no room there. */
+:root { --z-guide: 70; --z-guide-card: 75; }
+[data-guide-layer] { z-index: var(--z-guide); }
+[data-guide-dim], [data-guide-card] { pointer-events: auto; }
+[data-guide-card] { z-index: var(--z-guide-card); }
+/* The card's host inside a dialog: out of the dialog's flow, so it adds no row, gap or
+   scroll height there; the card inside is fixed and places itself. */
+/* Positioned, the host makes its own stacking context: it takes the card's value, never the layer's, or the page dim
+   mounted after it (a window just closed) would stand over the card at the same value. */
+[data-guide-card-host] { position: absolute; inset-block-start: 0; inset-inline-start: 0; width: 0; height: 0; overflow: visible; z-index: var(--z-guide-card); }
+/* The "Guide me" button's zone and a phone card docked at the bottom: the page keeps that room at its end, so neither
+   ever covers a page's last control. */
+/* While a bulk selection exists the list keeps the toolbar's room at its end, and keyboard focus scrolls a row clear
+   of it (--bulk-toolbar-height includes the toolbar's offset from the bottom edge and a gap). */
+[data-bulk-active] * { scroll-margin-block-end: var(--bulk-toolbar-height, 0px); }
+html[data-guide-launcher-zone] .app-content { padding-bottom: calc(max(1rem, env(safe-area-inset-bottom)) + var(--guide-launcher-height, 44px) + 0.5rem); }
+html[style*="--guide-sheet-height"] .app-content { padding-bottom: calc(var(--guide-sheet-height) + 1rem); }
+/* The bottom-docked card also lifts the corner notifications above it (sonner's bottom offset). */
+html[data-guide-sheet="bottom"] { --toast-bottom-offset: calc(var(--guide-sheet-size, 0px) + 16px); }
+/* The button is not drawn while a dialog or sheet is open or the bulk toolbar shows: CSS only, no observer. */
+/* An open menu or list is a layer over the page too: the button does not squeeze beside it. */
+body:has([role="dialog"][data-state="open"], [role="alertdialog"][data-state="open"], [role="menu"][data-state="open"], [role="listbox"][data-state="open"], [data-bulk-toolbar]) [data-guide-launcher] { display: none; }
+/* "Guide me" has one place, the bottom end corner. Only a bottom bar lifts it
+   (--bottom-bar-height, lib/bottom-bars.ts); over a control or message it stands aside (data-covering): transparent and
+   out of the pointer's way, still in the Tab order and drawn again while it has the focus. The lift is a transform, not
+   a new offset: a fixed button moving by its offsets counts as a layout shift (CLS). */
+[data-guide-launcher] { bottom: max(1rem, env(safe-area-inset-bottom)); transform: translateY(calc(-1 * var(--bottom-bar-height, 0px))); transition: transform 150ms, opacity 150ms, background-color 150ms; }
+[data-guide-launcher][data-covering]:not(:focus-visible) { opacity: 0; pointer-events: none; }
+[data-toast-host] { pointer-events: none; z-index: var(--z-toast); }
+[data-sonner-toaster] { pointer-events: auto !important; z-index: var(--z-toast) !important; }
+[data-toast-host][data-modal="true"] { flex-shrink: 0; max-height: 30dvh; overflow: auto; padding-inline-end: 44px; }
+[data-toast-host][data-modal="true"] [data-sonner-toaster] { position: relative; inset: auto; transform: none; width: auto; margin: .5rem; }
+[data-toast-host][data-modal="true"] [data-sonner-toast] { position: relative; inset: auto; transform: none !important; width: 100%; max-width: none; height: auto !important; margin-block: .5rem; }
+[data-sonner-toast][data-styled="true"] [data-button] { min-height: 44px; }
+[data-sonner-toaster] [data-sonner-toast][data-styled="true"] [data-close-button] { width: 44px; height: 44px; inset-inline-end: 0; top: 0; }
+/* Phones keep the page toaster fixed in the bottom end corner like every width: it used
+   to sit in the page's flow at the top of the content, so a toast raised after scrolling (Archive with its Undo) was
+   off screen. A guide card docked to the bottom of a phone moves the stack above it (`--toast-bottom-offset`, above). */

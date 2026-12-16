@@ -1,0 +1,121 @@
+# Defaults for one stack per machine. To run a second one beside it, set COMPOSE_PROJECT_NAME (network and
+# volumes), SDKDUE_CONTAINER_PREFIX (container names), SDKDUE_SERVER_IMAGE / SDKDUE_WEB_IMAGE, WEB_PORT and SERVER_PORT.
+name: sdkdue
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: ${SDKDUE_CONTAINER_PREFIX:-sdkdue}-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-sdkdue}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set in .env}
+      POSTGRES_DB: ${POSTGRES_DB:-sdkdue}
+    # Small defaults for a shared host. Each value can be set in .env; shared_buffers
+    # needs a restart of the container.
+    command:
+      - postgres
+      - -c
+      - shared_buffers=${PG_SHARED_BUFFERS:-128MB}
+      - -c
+      - effective_cache_size=${PG_EFFECTIVE_CACHE_SIZE:-1GB}
+      - -c
+      - work_mem=${PG_WORK_MEM:-8MB}
+      - -c
+      - maintenance_work_mem=${PG_MAINTENANCE_WORK_MEM:-256MB}
+      - -c
+      - random_page_cost=${PG_RANDOM_PAGE_COST:-1.1}
+      - -c
+      - max_connections=${PG_MAX_CONNECTIONS:-100}
+      - -c
+      - autovacuum_vacuum_scale_factor=${PG_AUTOVACUUM_VACUUM_SCALE_FACTOR:-0.05}
+      - -c
+      - autovacuum_vacuum_insert_scale_factor=${PG_AUTOVACUUM_VACUUM_INSERT_SCALE_FACTOR:-0.05}
+      - -c
+      - autovacuum_analyze_scale_factor=${PG_AUTOVACUUM_ANALYZE_SCALE_FACTOR:-0.02}
+    # Not published on the host: only the server reaches it on the Compose network.
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-sdkdue} -d ${POSTGRES_DB:-sdkdue}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  server:
+    init: true
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.server
+    # The default is the name Compose gives the build anyway; `make deploy` pins a
+    # tagged build here so a concurrent retag of :latest cannot change what ships.
+    image: ${SDKDUE_SERVER_IMAGE:-sdkdue-server}
+    container_name: ${SDKDUE_CONTAINER_PREFIX:-sdkdue}-server
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    env_file:
+      - ../.env
+    environment:
+      # Override DB host so the server reaches the compose postgres service.
+      DATABASE_URL: postgres://${POSTGRES_USER:-sdkdue}:${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set in .env}@postgres:5432/${POSTGRES_DB:-sdkdue}
+      SERVER_PORT: "4000"
+      # Scale and hygiene. Defaults are safe;
+      # SERVER_WORKERS ≥ 2 runs N − 1 API workers and one scheduler worker.
+      SERVER_WORKERS: ${SERVER_WORKERS:-1}
+      NOTIFICATION_SEND_CONCURRENCY: ${NOTIFICATION_SEND_CONCURRENCY:-32}
+      DATABASE_STATEMENT_TIMEOUT_MS: ${DATABASE_STATEMENT_TIMEOUT_MS:-30000}
+      DATABASE_LOCK_TIMEOUT_MS: ${DATABASE_LOCK_TIMEOUT_MS:-10000}
+      DATABASE_IDLE_IN_TRANSACTION_TIMEOUT_MS: ${DATABASE_IDLE_IN_TRANSACTION_TIMEOUT_MS:-60000}
+    expose:
+      - "4000"
+    ports:
+      - "127.0.0.1:${SERVER_PORT:-4620}:4000"
+    # Healthy once the schema is applied and the server answers; `make start` waits for it.
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4000/health').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 900s
+      start_interval: 2s
+
+  web:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.web
+      args:
+        # `assets` = serve the Vite build without re-running web typecheck +
+        # Vitest (fast `make build` / `make start`). `make typecheck`,
+        # `make test` and `make build-checked` build the gated `build` stage.
+        WEB_DIST_STAGE: ${WEB_DIST_STAGE:-assets}
+        # Baked into the bundle by Vite at build time.
+        VITE_SERVER_URL: ${VITE_SERVER_URL:-}
+        # Canonical origin of the public pages (SEO).
+        VITE_APP_URL: ${VITE_APP_URL:-${PUBLIC_WEB_URL:-}}
+        # Who runs this site, for the legal pages and the footer.
+        VITE_OPERATOR_NAME: ${VITE_OPERATOR_NAME:-}
+        VITE_OPERATOR_ADDRESS: ${VITE_OPERATOR_ADDRESS:-}
+        VITE_OPERATOR_COUNTRY: ${VITE_OPERATOR_COUNTRY:-}
+        VITE_HOSTING_PROVIDER: ${VITE_HOSTING_PROVIDER:-}
+        VITE_HOSTING_COUNTRY: ${VITE_HOSTING_COUNTRY:-}
+        VITE_SUPPORT_EMAIL: ${VITE_SUPPORT_EMAIL:-}
+        VITE_SOURCE_REPOSITORY_URL: ${VITE_SOURCE_REPOSITORY_URL:-}
+    # See `server.image`: pinned by `make deploy`, otherwise the usual build name.
+    image: ${SDKDUE_WEB_IMAGE:-sdkdue-web}
+    container_name: ${SDKDUE_CONTAINER_PREFIX:-sdkdue}-web
+    volumes:
+      - web_assets:/var/cache/sdkdue
+    restart: unless-stopped
+    depends_on:
+      - server
+    environment:
+      # Not used by nginx at runtime; surfaced for inspection/parity.
+      VITE_SERVER_URL: ${VITE_SERVER_URL:-}
+    ports:
+      - "127.0.0.1:${WEB_PORT:-3620}:80"
+
+volumes:
+  web_assets:
+  pgdata:

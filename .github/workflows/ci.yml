@@ -1,0 +1,139 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# A new push to a pull request stops the older run. Runs on main all finish.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+# No job needs a secret, so everything also runs on forks. `make setup` writes a .env with random values for the run.
+jobs:
+  check:
+    name: Types, lint, translations, documents
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: make setup
+      - run: make docs-check
+      - run: make translations-check
+      - run: make eslint-check
+      - run: make lint
+      - run: make typecheck
+
+  test:
+    name: Server, database and web tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: make setup
+      - run: make test
+      - run: make qa-db-test
+
+  build:
+    name: Checked images
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: make setup
+      - run: make build-checked
+
+  seo:
+    name: SEO of the public pages
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: make setup
+      - run: make seo-audit-test
+      - run: make seo-check
+
+  security:
+    name: Secrets, advisories, licenses
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: make secrets-check
+      - run: make dependencies-check
+
+  browser:
+    name: Browser (${{ matrix.suite }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - suite: app
+            targets: qa-browser
+          - suite: responsive
+            targets: qa-responsive
+          - suite: translations
+            targets: qa-translations
+          - suite: public-pages
+            targets: qa-public-pages
+          - suite: journeys
+            targets: qa-journeys
+          - suite: dashboard
+            targets: qa-dashboard
+          - suite: guide
+            targets: guide-check qa-guide
+          - suite: reminders
+            targets: qa-reminders register-pdf-check
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: make setup
+      - name: Run the suite
+        env:
+          TARGETS: ${{ matrix.targets }}
+        run: |
+          for target in $TARGETS; do make "$target"; done
+      # Logs and pictures leave the runner only after the scan found no secret in them.
+      - name: Check the evidence for secrets
+        id: evidence
+        if: ${{ !cancelled() && hashFiles('artifacts/qa/**') != '' }}
+        run: make qa-evidence-check
+      - name: Keep the evidence
+        if: ${{ !cancelled() && steps.evidence.outcome == 'success' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: browser-${{ matrix.suite }}
+          path: artifacts/qa/
+          retention-days: 7
+
+  ci-ok:
+    name: ci-ok
+    if: always()
+    needs: [check, test, build, seo, security, browser]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Every job passed
+        env:
+          NEEDS: ${{ toJSON(needs) }}
+        run: |
+          printf '%s\n' "$NEEDS" | jq -r 'to_entries[] | "\(.key): \(.value.result)"'
+          printf '%s\n' "$NEEDS" | jq -e 'all(.[]; .result == "success")' > /dev/null

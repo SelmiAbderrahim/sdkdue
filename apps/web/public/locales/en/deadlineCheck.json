@@ -1,0 +1,73 @@
+{
+	"meta": {
+		"title": "Target API level deadline check for Google Play | SDKDue",
+		"description": "Check up to three Android apps against Google Play's target API level rules: status, required level and deadline per form factor, free in your browser."
+	},
+	"breadcrumb": {
+		"home": "Home",
+		"page": "Deadline check"
+	},
+	"hero": {
+		"eyebrow": "Free deadline check",
+		"title": "Check your target API level deadline",
+		"lede": "Enter up to three apps with their form factor and target API level. The answer comes from Google Play's published rules as you type, and nothing you enter leaves this page."
+	},
+	"form": {
+		"title": "Your apps",
+		"intro_one": "Check up to {{count}} app at a time. Use the target API level of the release your users install now.",
+		"intro_other": "Check up to {{count}} apps at a time. Use the target API level of the release your users install now.",
+		"app": "App {{index}}",
+		"name": "App name (optional)",
+		"formFactor": "Form factor",
+		"level": "Target API level",
+		"levelHint": "The targetSdkVersion of your latest production release.",
+		"levelError": "Enter a whole number from {{min}} to {{max}}.",
+		"add": "Add app",
+		"remove": "Remove",
+		"removeLabel": "Remove app {{index}}",
+		"limit_one": "You can check up to {{count}} app at a time.",
+		"limit_other": "You can check up to {{count}} apps at a time."
+	},
+	"results": {
+		"title": "Results",
+		"empty": "Enter a target API level to see where the app stands.",
+		"newUpdate": "New apps and updates need",
+		"existing": "Stays visible to new users from",
+		"inForceSince": "In force since",
+		"takesEffect": "Takes effect on",
+		"level": "API {{level}}",
+		"notPublished": "Not published",
+		"meaning": {
+			"overdue": "Below the level existing apps need: Google Play already hides this app from new users on newer Android versions and rejects updates below API {{level}}.",
+			"update_blocked": "Still visible to new users, but Google Play rejects any update below API {{level}}, so raise the target API level before your next release.",
+			"due": "A published rule takes effect on {{date}}: raise the target API level to API {{level}} and ship an update before then.",
+			"compliant": "Meets every published rule for this form factor; keep the target API level current with each yearly cycle.",
+			"no_rule": "No published rule is on record for this form factor yet; the rules are being verified, so check Google's pages below.",
+			"other": "This result cannot be confirmed from the published rules; check Google's pages below."
+		}
+	},
+	"rules": {
+		"checkedOn": "Rules checked on {{date}}.",
+		"basis": "Results apply Google Play's published rules without exemptions or extensions. SDKDue tracks deadlines and sends reminders; it does not decide what Google Play accepts.",
+		"sources": "Google's pages",
+		"verifying": "The rules are being verified, so no result is shown yet. Google's pages below state the current requirements."
+	},
+	"save": {
+		"title": "Keep these apps and get reminders",
+		"body": "Save them to a free account to track each deadline and get email reminders before the next one.",
+		"open": "Save these to a free account",
+		"packageIntro": "A listing needs its package name: the application ID from your build file.",
+		"packageName": "Package name of {{app}}",
+		"packageHint": "For example com.example.app.",
+		"packageError": {
+			"required": "Enter the package name.",
+			"format": "Use two or more parts separated by dots, each starting with a letter, such as com.example.app.",
+			"duplicate": "Each app needs its own package name."
+		},
+		"privacy": "The apps stay in this browser tab until you sign in, then become listings in your portfolio. Until then they are not put in the address or sent to our server.",
+		"storageFailed": "This browser did not let the page keep the apps. Sign up, then add them in your dashboard.",
+		"continueSignup": "Continue to sign-up",
+		"continueDashboard": "Continue to your dashboard",
+		"cancel": "Cancel"
+	}
+}

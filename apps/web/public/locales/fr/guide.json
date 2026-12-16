@@ -1,0 +1,206 @@
+{
+	"live": {
+		"stepCount": "Étape {{n}} sur {{total}}",
+		"announce": "Étape {{n}} sur {{total}}. {{title}}",
+		"readFull": "Lire le guide complet",
+		"newTab": "(s’ouvre dans un nouvel onglet)",
+		"stop": "Arrêter le guide",
+		"alreadyDone_one": "{{count}} étape était déjà faite.",
+		"alreadyDone_many": "{{count}} étapes étaient déjà faites.",
+		"alreadyDone_other": "{{count}} étapes étaient déjà faites.",
+		"commitWait": "Vous seul pouvez faire cette étape. Le guide passe à la suite une fois qu’elle est faite.",
+		"back": "Retour",
+		"skip": "Passer cette étape",
+		"later": "Je le ferai plus tard",
+		"doIt": "Le faire pour moi",
+		"next": "Suivant",
+		"finish": "Terminer",
+		"via": "Ouvrez {{opener}}, puis {{control}}.",
+		"awayText": "Cette étape se trouve sur un autre écran.",
+		"awayMissing": "Ce dont cette étape a besoin n’est pas apparu sur cet écran.",
+		"takeMe": "M’y emmener",
+		"backToStep": "Revenir à l’étape {{m}}",
+		"doneTitle": "Terminé",
+		"doneLabel": "Guide terminé : {{title}}",
+		"close": "Fermer",
+		"stoppedToast": "Guide arrêté : {{title}}",
+		"continueFrom": "Reprendre à l’étape {{n}}",
+		"paused": "Le guide est en pause tant que cette fenêtre est ouverte. Il revient quand elle se ferme.",
+		"viaOnly": "Ouvrez {{opener}}.",
+		"awayLoop": "Le guide a fait des allers-retours entre deux étapes. Revenez à l’étape précédente ou arrêtez le guide.",
+		"awayMissingPart": "{{part}} n’est pas apparu sur cet écran.",
+		"awayScreen": "Cette étape se trouve sur un autre écran : {{screen}}.",
+		"reviewPast": "Me montrer ces étapes",
+		"opened": "Ouvert :",
+		"pausedLabel": "Guide en pause : {{title}}",
+		"pausedTitle": "Pas encore terminé",
+		"pausedCount": "Étapes faites : {{done}} sur {{total}}.",
+		"pausedRest": "Ce que vous avez enregistré le reste. Les étapes restantes sont encore à faire.",
+		"pausedNothing": "Rien n’a été envoyé ni enregistré. Les étapes restantes sont encore à faire.",
+		"doneNextShort": "Guide suivant",
+		"navIcon": "Dans la navigation repliée, c’est l’icône mise en évidence."
+	},
+	"picker": {
+		"title": "Que voulez-vous faire ?",
+		"description": "Choisissez une tâche : le guide vous montre chaque étape sur la page.",
+		"search": "Rechercher un guide",
+		"suggested": "Suggéré pour vous maintenant",
+		"all": "Tous les guides",
+		"results": "Guides correspondants",
+		"empty": "Aucun guide ne correspond à « {{q}} ».",
+		"readAll": "Lire tous les guides",
+		"steps_one": "{{count}} étape",
+		"steps_many": "{{count}} étapes",
+		"steps_other": "{{count}} étapes",
+		"inProgress": "En cours · Reprendre à l’étape {{n}}",
+		"doneSteps_one": "{{count}} étape · Terminé",
+		"doneSteps_many": "{{count}} étapes · Terminé",
+		"doneSteps_other": "{{count}} étapes · Terminé",
+		"restart": "Recommencer",
+		"stoppedAt": "En cours · arrêté à l’étape {{n}}",
+		"startAgain": "Recommencer depuis le début"
+	},
+	"groups": {
+		"start": "Premiers pas",
+		"portfolio": "Votre portefeuille",
+		"reminders": "Rappels",
+		"developers": "Développeurs"
+	},
+	"keywords": {
+		"listing": "fiche",
+		"first": "première",
+		"package": "nom du package",
+		"create": "créer",
+		"csv": "CSV",
+		"import": "importer",
+		"bulk": "en masse",
+		"spreadsheet": "tableur",
+		"status": "statut",
+		"deadline": "échéance",
+		"overdue": "en retard",
+		"target-api": "API cible",
+		"extension": "prolongation",
+		"play-console": "Play Console",
+		"approved": "approuvée",
+		"evidence": "preuve",
+		"pull-request": "demande de fusion",
+		"audit": "audit de conformité",
+		"reminder": "rappel",
+		"email": "e-mail",
+		"slack": "Slack",
+		"channel": "canal",
+		"api-key": "clé API",
+		"ci": "CI",
+		"pipeline": "pipeline de build",
+		"token": "jeton",
+		"register": "registre",
+		"export": "exporter",
+		"pdf": "PDF",
+		"client": "clients"
+	},
+	"topics": {
+		"add-your-first-listing": {
+			"title": "Ajouter votre première fiche",
+			"summary": "Ajoutez une application avec son nom du package et l’API cible de chaque format d’appareil, puis lisez son premier statut.",
+			"keywords": "ajouter, nouvelle, application, appli, nom du package, format d’appareil, SDK cible, targetSdkVersion"
+		},
+		"import-a-portfolio-from-csv": {
+			"title": "Importer un portefeuille depuis un CSV",
+			"summary": "Ajoutez ou mettez à jour de nombreuses fiches à partir d’un seul fichier CSV, avec une prévisualisation qui n’enregistre rien tant que vous ne l’appliquez pas.",
+			"keywords": "CSV, importer, import, téléverser, envoyer un fichier, modèle, en masse, plusieurs applications, tableur, Excel"
+		},
+		"read-a-deadline-status": {
+			"title": "Lire un statut d’échéance",
+			"summary": "Ce que signifient en retard, à échéance, mise à jour bloquée, prolongé, non vérifié, conforme et exempté, et d’où vient chaque date.",
+			"keywords": "statut, en retard, à échéance, échéance, date limite, conforme, exempté, non vérifié, date déterminante, règle"
+		},
+		"record-an-extension": {
+			"title": "Enregistrer une prolongation",
+			"summary": "Enregistrez une prolongation demandée dans la Play Console, confirmez-la et laissez la date déterminante passer à sa date de fin.",
+			"keywords": "prolongation, délai supplémentaire, plus de temps, Play Console, approuvée, demandée, refusée"
+		},
+		"add-upgrade-evidence": {
+			"title": "Ajouter une preuve de mise à niveau",
+			"summary": "Conservez un lien ou une remarque qui prouve qu’une API cible a été relevée, pour le registre et pour un audit.",
+			"keywords": "preuve, justificatif, pull request, demande de fusion, note de version, build, lien"
+		},
+		"set-reminder-stages-and-a-channel": {
+			"title": "Régler les étapes de rappel et un canal",
+			"summary": "Choisissez combien de jours avant chaque échéance vous êtes prévenu, et envoyez les rappels par e-mail, sur Slack ou vers un autre canal.",
+			"keywords": "rappel, notification, alerte, jours avant, e-mail, courriel, Slack, Discord, Telegram, webhook"
+		},
+		"push-from-ci-with-an-api-key": {
+			"title": "Envoyer depuis la CI avec une clé API",
+			"summary": "Créez une clé API avec accès complet et transmettez l’API cible de chaque version depuis votre pipeline de build.",
+			"keywords": "clé API, CI, intégration continue, pipeline, build, GitHub Actions, curl, automatisation"
+		},
+		"export-the-exception-register": {
+			"title": "Exporter le registre des exceptions",
+			"summary": "Téléchargez le registre des cibles non conformes, en CSV ou en PDF, pour un client ou un auditeur.",
+			"keywords": "registre, exporter, export, rapport, PDF, CSV, télécharger, client, auditeur"
+		}
+	},
+	"search": {
+		"unsupported": {
+			"playconsole": {
+				"terms": "synchroniser play console, synchronisation play console, connecter play console, lier play console, api google play, play developer api",
+				"text": "SDKDue ne peut pas lire la Play Console : aucune API Google ne communique les prolongations ni les avertissements d’API cible. Enregistrez vous-même une prolongation, ou transmettez chaque version depuis votre pipeline de build."
+			},
+			"google": {
+				"terms": "connexion google, se connecter avec google, login google, compte google, sso, oauth",
+				"text": "SDKDue ne propose pas de connexion avec Google : les comptes se connectent avec une adresse e-mail et un mot de passe."
+			},
+			"team": {
+				"terms": "équipe, équipes, membre de l’équipe, coéquipier, collègue, utilisateurs, rôle, rôles, droits des utilisateurs, permissions",
+				"text": "Un compte SDKDue n’a qu’un seul utilisateur : il n’y a ni équipes ni rôles. Pour montrer à un client ou à un collègue où en sont les choses, exportez le registre des exceptions."
+			},
+			"sms": {
+				"terms": "sms, texto, message texte, appel téléphonique, appelez-moi, whatsapp",
+				"text": "SDKDue n’envoie ni SMS ni appels. Les rappels partent par e-mail, sur Slack, Discord, Telegram ou vers un webhook."
+			},
+			"twofactor": {
+				"terms": "2fa, double authentification, authentification à deux facteurs, mfa, authentificateur, otp, code à usage unique",
+				"text": "SDKDue n’a pas de réglage d’authentification à deux facteurs : les comptes se connectent avec une adresse e-mail et un mot de passe."
+			}
+		},
+		"ignore": "comment, je, j, peux, faire, un, une, le, la, les, l, d, de, des, du, mon, ma, mes, pour, dans, sur, est, ce, que, qu, quoi, où, veux, voudrais, il, y",
+		"closest": "Guides les plus proches",
+		"nearest": "Ouvrir : {{title}}",
+		"emptyHint": "Essayez moins de mots, ou un autre mot pour la même chose."
+	},
+	"page": {
+		"home": "Accueil",
+		"breadcrumbLabel": "Fil d’Ariane",
+		"breadcrumb": "Guide pratique",
+		"index": {
+			"metaTitle": "Guide pratique : chaque tâche SDKDue pas à pas | SDKDue",
+			"metaDescription": "Des guides pas à pas pour SDKDue : ajouter des fiches, importer un portefeuille, lire un statut d’échéance, noter une prolongation et exporter le registre.",
+			"eyebrow": "Guide pratique",
+			"h1": "Chaque tâche SDKDue, pas à pas",
+			"intro": "De courts guides pour le travail que vous faites avec SDKDue. Chacun liste les étapes, ce que vous voyez à l’écran et que faire quand quelque chose ne fonctionne pas. Dans l’application, « Guidez-moi » vous accompagne dans ces mêmes étapes.",
+			"filter": "Trouver un guide",
+			"filterHint": "Tapez un mot, par exemple fiche, prolongation, rappel ou clé API.",
+			"groups": "Groupes de guides",
+			"noMatch": "Aucun guide ne correspond à « {{query}} ».",
+			"browse": "Parcourir les groupes"
+		},
+		"topic": {
+			"before": "Avant de commencer",
+			"steps": "Étapes",
+			"next": "Et ensuite",
+			"readNext": "À lire ensuite : {{title}}",
+			"trouble": "Si quelque chose ne fonctionne pas",
+			"related": "Guides associés",
+			"actions": "Dans l’application",
+			"showMe": "Me montrer dans l’application",
+			"openPage": "Ouvrir {{page}} dans l’application",
+			"openApp": "Ouvrir SDKDue",
+			"noAccount": "Pas encore de compte ?",
+			"createOne": "Créez-en un",
+			"updated": "Mis à jour le {{date}}",
+			"shotCaption": "Étape {{step}} : {{title}}.",
+			"fullSize": "Ouvrir l’image en taille réelle",
+			"shotAlt": "SDKDue à l’étape {{step}}, « {{title}} », avec la commande à utiliser encadrée."
+		}
+	}
+}

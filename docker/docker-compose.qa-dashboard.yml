@@ -1,0 +1,13 @@
+# Override for the dashboard QA suite (`make qa-dashboard`), layered on docker-compose.qa.yml and
+# docker-compose.qa-journeys.yml under the disposable project `sdkdue-qa-dashboard`. The server keeps the provider doubles
+# (no message leaves the host) and requires email verification, so the verify-email banner
+# and its Resend button can be pressed; the fixture seed runs without it (its accounts are created verified, one is
+# then marked unverified).
+services:
+  server:
+    entrypoint: [sh, -ec, 'pnpm --filter @sdkdue/db migrate; REQUIRE_EMAIL_VERIFICATION=false pnpm --filter @sdkdue/server exec tsx qa-seed.ts; exec pnpm --filter @sdkdue/server exec tsx qa-server.ts']
+    environment:
+      REQUIRE_EMAIL_VERIFICATION: 'true'
+  browser:
+    environment:
+      QA_DASHBOARD_PART: '${QA_DASHBOARD_PART:-}'

@@ -1,0 +1,115 @@
+{
+	"page": {
+		"title": "Importar fichas desde un CSV",
+		"description": "Añade o actualiza muchas fichas a la vez. Revisa primero la vista previa del archivo: nada cambia hasta que lo apliques."
+	},
+	"template": {
+		"heading": "Empezar con la plantilla",
+		"body": "La plantilla tiene todas las columnas que lee SDKDue y una fila de ejemplo. En tu archivo, una celda vacía conserva el valor ya guardado.",
+		"download": "Descargar la plantilla",
+		"error": "No se pudo descargar la plantilla. Inténtalo de nuevo"
+	},
+	"file": {
+		"heading": "Añadir tu archivo",
+		"limits": "Hasta {{size}} MB y {{rows}} filas, con los nombres de las columnas en la primera fila.",
+		"upload": "Elegir un archivo CSV",
+		"chosen": "Cargado: {{name}}",
+		"pasteLabel": "O pega el texto CSV",
+		"notCsv": "Elige un archivo cuyo nombre termine en .csv.",
+		"tooLarge": "El archivo supera los {{size}} MB. Divídelo e importa cada parte.",
+		"readError": "No se pudo leer el archivo. Inténtalo de nuevo o pega su texto.",
+		"required": "Elige un archivo CSV o pega texto CSV.",
+		"drop": "o suéltalo aquí"
+	},
+	"preview": {
+		"action": "Vista previa",
+		"running": "Comprobando el archivo…",
+		"again": "Volver a comprobar",
+		"errorTitle": "El archivo no se puede importar",
+		"error": "No se pudo comprobar el archivo. Inténtalo de nuevo.",
+		"heading": "Vista previa",
+		"description": "Todavía no ha cambiado nada. Revisa cada fila y luego aplica.",
+		"accounts_one": "Al aplicar también se crea {{count}} cuenta de desarrollador:",
+		"accounts_many": "Al aplicar también se crean {{count}} cuentas de desarrollador:",
+		"accounts_other": "Al aplicar también se crean {{count}} cuentas de desarrollador:",
+		"stale": "El texto cambió después de la vista previa. Vuelve a comprobarlo antes de aplicarlo.",
+		"expired": "Esta vista previa caducó a las {{time}}. Vuelve a comprobar el archivo para aplicarlo.",
+		"validUntil": "Esta vista previa se puede aplicar hasta las {{time}}."
+	},
+	"counts": {
+		"create": "Para crear",
+		"update": "Para actualizar",
+		"unchanged": "Sin cambios",
+		"error": "Con errores",
+		"over_limit": "Superan el límite de fichas"
+	},
+	"table": {
+		"caption": "Filas del archivo",
+		"onlyErrors": "Solo filas con errores",
+		"line": "Línea",
+		"package": "Paquete",
+		"formFactor": "Tipo de dispositivo",
+		"action": "Resultado",
+		"details": "Cambios o problemas",
+		"onlyOverLimit": "Solo filas que superan el límite de fichas"
+	},
+	"action": {
+		"create": "Crear",
+		"update": "Actualizar",
+		"unchanged": "Sin cambios",
+		"error": "No importada",
+		"over_limit": "Supera el límite de fichas"
+	},
+	"limit": {
+		"title": "Algunas filas superan el límite de fichas de la cuenta",
+		"body_one": "Una cuenta admite hasta {{limit}} fichas, incluidas las archivadas, y {{active}} está en uso. Las filas que caben se aplican; las que añadirían más fichas se omiten. Elimina las fichas que ya no necesites para importar el resto.",
+		"body_many": "Una cuenta admite hasta {{limit}} fichas, incluidas las archivadas, y {{active}} están en uso. Las filas que caben se aplican; las que añadirían más fichas se omiten. Elimina las fichas que ya no necesites para importar el resto.",
+		"body_other": "Una cuenta admite hasta {{limit}} fichas, incluidas las archivadas, y {{active}} están en uso. Las filas que caben se aplican; las que añadirían más fichas se omiten. Elimina las fichas que ya no necesites para importar el resto.",
+		"rows_one": "{{rows}} fila supera el límite, en la línea:",
+		"rows_many": "{{rows}} de filas superan el límite, en las líneas:",
+		"rows_other": "{{rows}} filas superan el límite, en las líneas:"
+	},
+	"apply": {
+		"action_one": "Aplicar {{count}} fila",
+		"action_many": "Aplicar {{count}} filas",
+		"action_other": "Aplicar {{count}} filas",
+		"running": "Aplicando…",
+		"conflictTitle": "Tu cartera cambió",
+		"conflict": "Tu cartera cambió después de esta vista previa, así que el resultado podría ser distinto. Vuelve a comprobar el archivo y luego aplícalo.",
+		"error": "No se pudo aplicar la importación"
+	},
+	"blocked": {
+		"lines": "Líneas con errores:",
+		"nothing": "Cada fila ya coincide con tu cartera. No hay nada que aplicar.",
+		"onlyErrors_one": "{{count}} fila tiene un error y ninguna otra fila crea ni actualiza una ficha. Corrige el archivo y vuelve a comprobar.",
+		"onlyErrors_many": "{{count}} filas tienen errores y ninguna otra fila crea ni actualiza una ficha. Corrige el archivo y vuelve a comprobar.",
+		"onlyErrors_other": "{{count}} filas tienen errores y ninguna otra fila crea ni actualiza una ficha. Corrige el archivo y vuelve a comprobar.",
+		"overLimit_one": "{{count}} fila añadiría una ficha por encima del límite de fichas, y ninguna otra fila crea ni actualiza una ficha. Elimina las fichas que ya no necesites y vuelve a previsualizar.",
+		"overLimit_many": "{{count}} filas añadirían fichas por encima del límite de fichas, y ninguna otra fila crea ni actualiza una ficha. Elimina las fichas que ya no necesites y vuelve a previsualizar.",
+		"overLimit_other": "{{count}} filas añadirían fichas por encima del límite de fichas, y ninguna otra fila crea ni actualiza una ficha. Elimina las fichas que ya no necesites y vuelve a previsualizar."
+	},
+	"partial": {
+		"skipped_one": "{{count}} fila tiene un error y se omitirá: no se importará. Al aplicar se importan las demás filas.",
+		"skipped_many": "{{count}} filas tienen errores y se omitirán: no se importarán. Al aplicar se importan las demás filas.",
+		"skipped_other": "{{count}} filas tienen errores y se omitirán: no se importarán. Al aplicar se importan las demás filas.",
+		"overLimit_one": "{{count}} fila añadiría una ficha por encima del límite de fichas y se omitirá, en la línea:",
+		"overLimit_many": "{{count}} filas añadirían fichas por encima del límite de fichas y se omitirán, en las líneas:",
+		"overLimit_other": "{{count}} filas añadirían fichas por encima del límite de fichas y se omitirán, en las líneas:"
+	},
+	"result": {
+		"heading": "Importación aplicada",
+		"body": "Las filas se guardaron en tu cartera. El historial de cada ficha registra la importación.",
+		"accounts_one": "Se creó {{count}} cuenta de desarrollador:",
+		"accounts_many": "Se crearon {{count}} cuentas de desarrollador:",
+		"accounts_other": "Se crearon {{count}} cuentas de desarrollador:",
+		"open": "Abrir la cartera",
+		"again": "Importar otro archivo"
+	},
+	"countsApplied": {
+		"create": "Creadas",
+		"update": "Actualizadas",
+		"unchanged": "Sin cambios",
+		"error": "Omitidas por errores",
+		"over_limit": "Omitidas por superar el límite"
+	}
+}

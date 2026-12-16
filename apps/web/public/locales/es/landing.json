@@ -1,0 +1,134 @@
+{
+	"meta": {
+		"title": "Plazos del nivel de API objetivo de Google Play | SDKDue",
+		"description": "Sigue el nivel de API objetivo de cada app y tipo de dispositivo en Google Play, recibe recordatorios antes de cada plazo y exporta un registro de excepciones."
+	},
+	"hero": {
+		"eyebrow": "Niveles de API objetivo en Google Play",
+		"title": "El plazo de API objetivo de cada ficha de Play, en un solo registro",
+		"description": "Las agencias y los editores con muchas apps pierden la pista de los niveles de API objetivo entre decenas de fichas de Play, cuentas de desarrollador y tipos de dispositivo. SDKDue los reúne en un registro, comprueba cada uno con la regla vigente de Google y te avisa antes de que una ficha se quede atrás.",
+		"check": "Comprobar tus apps ahora",
+		"signUp": "Crear una cuenta gratuita",
+		"dashboard": "Abrir el panel"
+	},
+	"ruleNow": {
+		"eyebrow": "Vigente ahora",
+		"title": "La regla tal como está",
+		"lede": "Google Play fija un nivel de API objetivo mínimo para cada tipo de dispositivo y lo sube cada año. Las fichas por debajo del nivel para apps existentes ya están ocultas para los usuarios nuevos en versiones recientes de Android, y las actualizaciones por debajo del nivel para apps nuevas se rechazan.",
+		"checkedOn": "Reglas comprobadas el {{date}}.",
+		"more": "Requisitos de cada tipo de dispositivo"
+	},
+	"how": {
+		"eyebrow": "Cómo funciona",
+		"title": "Un registro en lugar de una hoja de cálculo por cliente",
+		"lede": "SDKDue no compila ni publica nada. Reúne los datos en un solo lugar y te dice a tiempo qué ficha necesita trabajo.",
+		"portfolio": {
+			"title": "Una cartera con todas tus fichas",
+			"body": "Cada ficha con su nombre de paquete, cliente, cuenta de desarrollador, responsable y la API objetivo de su último bundle de producción, por tipo de dispositivo. Añádelas a mano, importa un CSV o envíalas desde tu CI."
+		},
+		"reminders": {
+			"title": "Recordatorios escalonados",
+			"body": "Antes de cada fecha importante, un mensaje por canal enumera todas las fichas que han llegado a una etapa, agrupadas por cliente. Nada se envía dos veces, y tú decides el calendario."
+		},
+		"register": {
+			"title": "Un registro de excepciones",
+			"body": "Cada ficha que no cumple, con el nivel exigido, la fecha, el responsable, la prórroga y las pruebas, en un archivo que puedes entregar a un cliente. Indica el conjunto de reglas y la fecha en que se comprobó."
+		}
+	},
+	"sample": {
+		"eyebrow": "Ejemplo",
+		"title": "Así se ve el registro",
+		"lede": "Un ejemplo renderizado con fichas ficticias. Cada estado, nivel exigido y fecha se calcula hoy a partir de las reglas publicadas, igual que la app calcula los tuyos.",
+		"badge": "Datos ficticios",
+		"caption": "Ejemplo de registro de excepciones: fichas ficticias, estados calculados a partir de las reglas publicadas",
+		"client": "Cliente {{name}}",
+		"columns": {
+			"listing": "Ficha",
+			"client": "Cliente",
+			"formFactor": "Tipo de dispositivo",
+			"target": "API objetivo",
+			"required": "API exigida",
+			"status": "Estado",
+			"date": "Fecha"
+		}
+	},
+	"audience": {
+		"eyebrow": "Para quién es",
+		"title": "Para quienes responden por muchas apps",
+		"agencies": {
+			"title": "Responsables de lanzamientos en agencias",
+			"body": "Publicas apps para varios clientes, cada uno con su propia cuenta de desarrollador. Necesitas saber qué fichas de un cliente se quedan atrás antes de que el cliente se entere por Google."
+		},
+		"publishers": {
+			"title": "Editores con muchas apps",
+			"body": "Gestionas diez fichas o más en varias cuentas de desarrollador y tipos de dispositivo: teléfonos y tabletas, Wear OS, Android TV, Android Automotive OS y Android XR. Necesitas una sola lista de lo que debe cambiar y de quién se encarga."
+		}
+	},
+	"check": {
+		"title": "Comprueba tus apps en menos de un minuto",
+		"body": "Introduce algunas apps con su tipo de dispositivo y su nivel de API objetivo. La respuesta aparece al instante, en tu navegador: sin cuenta, y nada de lo que escribes se envía.",
+		"cta": "Abrir la comprobación de plazos"
+	},
+	"faq": {
+		"title": "Preguntas frecuentes",
+		"items": {
+			"whatItDoes": {
+				"q": "¿Qué hace SDKDue y qué no hace?",
+				"a": "Lleva un registro de tus fichas de Play y de sus niveles de API objetivo por tipo de dispositivo, calcula el estado de cada una según la regla vigente, envía recordatorios escalonados y exporta un registro de excepciones. No compila, publica ni modifica tus apps, y no cambia lo que decide Google."
+			},
+			"ruleData": {
+				"q": "¿De dónde salen los datos de las reglas?",
+				"a": "De las páginas de Google: la guía para desarrolladores de Android sobre niveles de API objetivo y los artículos de ayuda de Play Console. Cada regla indica su fuente y la fecha en que se comprobó, y el conjunto de reglas se revisa a mano cuando Google lo cambia. SDKDue nunca muestra un nivel o una fecha que Google no haya publicado."
+			},
+			"googleAccess": {
+				"q": "¿SDKDue se conecta a mi cuenta de Google Play?",
+				"a": "No. SDKDue nunca pide acceso a Play Console ni a ninguna cuenta de Google. Introduces los niveles de API objetivo a mano, los importas desde un archivo CSV o los envías desde tu CI a través de la API de SDKDue con una clave de API después de cada versión."
+			},
+			"extensions": {
+				"q": "¿SDKDue tiene en cuenta prórrogas y exenciones?",
+				"a": "Las registra. Las prórrogas se solicitan en Play Console desde el aviso de la política, y ninguna API de Google las expone, así que introduces la solicitud, la aprobación y su fecha de fin, y las confirmas. Una exención confirmada, para una app privada de una sola organización, se muestra como exenta. SDKDue nunca solicita una prórroga por ti."
+			},
+			"affiliation": {
+				"q": "¿SDKDue está afiliado a Google?",
+				"a": "No. SDKDue es una herramienta independiente. No está afiliado a Google ni cuenta con su respaldo o patrocinio, y no puede cambiar lo que Google Play decide sobre tus apps."
+			}
+		}
+	},
+	"final": {
+		"title": "Sabe qué fichas necesitan trabajo antes del próximo plazo",
+		"body": "Reúne cada ficha, tipo de dispositivo y responsable en un registro, o prueba antes la comprobación de plazos sin cuenta.",
+		"signUp": "Crear una cuenta gratuita",
+		"check": "Comprobar tus apps"
+	},
+	"nav": {
+		"start": "Empezar gratis",
+		"deadlineCheck": "Comprobar plazos",
+		"requirements": "Requisitos",
+		"signIn": "Iniciar sesión",
+		"openMenu": "Abrir menú",
+		"closeMenu": "Cerrar menú",
+		"language": "Idioma",
+		"home": "Inicio de SDKDue",
+		"guide": "Guía práctica"
+	},
+	"footer": {
+		"productHeading": "Producto",
+		"requirementsHeading": "Requisitos",
+		"legalHeading": "Legal",
+		"product": {
+			"deadlineCheck": "Comprobar plazos",
+			"requirements": "Requisitos por tipo de dispositivo",
+			"guide": "Guía práctica"
+		},
+		"legal": {
+			"terms": "Términos de uso",
+			"privacy": "Política de privacidad",
+			"cookies": "Política de cookies",
+			"contact": "Contacto"
+		},
+		"tagline": "Plazos de API objetivo para carteras de apps de Google Play.",
+		"nonAffiliation": "SDKDue no está afiliado a Google ni cuenta con su respaldo o patrocinio. Google Play y Android son marcas comerciales de Google LLC.",
+		"confirmation": "Los datos de las apps, los valores de SDK objetivo y el estado de las prórrogas dependen de lo que introduzcas y confirmes. SDKDue no lee tu Play Console.",
+		"copyright": "© {{year}} SDKDue"
+	}
+}

@@ -1,0 +1,282 @@
+{
+	"title": "Cartera",
+	"archivedTitle": "Fichas archivadas",
+	"description": "Cada ficha de Google Play que sigues, con el plazo de API de destino que le corresponde.",
+	"resultCount_one": "{{count}} ficha",
+	"resultCount_many": "{{count}} fichas",
+	"resultCount_other": "{{count}} fichas",
+	"actions": {
+		"add": "Añadir ficha",
+		"import": "Importar CSV",
+		"filters": "Filtros",
+		"filtersActive": "Filtros ({{count}})",
+		"clearFilters": "Borrar filtros",
+		"done": "Listo",
+		"showArchived": "Archivadas ({{count}})",
+		"showActive": "Volver a las fichas activas",
+		"export": "Exportar registro",
+		"more": "Más acciones"
+	},
+	"summary": {
+		"section": "Estados y filtros",
+		"label": "Filtrar por estado",
+		"results_one": "Recuento de los resultados actuales: {{matching}} de {{all}} ficha",
+		"results_many": "Recuento de los resultados actuales: {{matching}} de {{all}} fichas",
+		"results_other": "Recuento de los resultados actuales: {{matching}} de {{all}} fichas"
+	},
+	"search": {
+		"label": "Buscar fichas",
+		"placeholder": "Título, paquete, cliente o responsable"
+	},
+	"filters": {
+		"all": "Todos",
+		"formFactor": "Tipo de dispositivo",
+		"client": "Cliente",
+		"owner": "Responsable",
+		"account": "Cuenta de desarrollador"
+	},
+	"sort": {
+		"label": "Ordenar por",
+		"updated": "Última modificación",
+		"toAscending": "Ordenar de forma ascendente",
+		"toDescending": "Ordenar de forma descendente"
+	},
+	"table": {
+		"label": "Fichas",
+		"listing": "Ficha",
+		"client": "Cliente",
+		"formFactor": "Tipo de dispositivo",
+		"targetApi": "API de destino",
+		"requiredApi": "API exigida",
+		"date": "Plazo",
+		"status": "Estado",
+		"owner": "Responsable",
+		"select": "Seleccionar {{name}}",
+		"selectAll": "Seleccionar todas las fichas de esta página",
+		"moreFormFactors_one": "y {{count}} tipo de dispositivo más",
+		"moreFormFactors_many": "y {{count}} tipos de dispositivo más",
+		"moreFormFactors_other": "y {{count}} tipos de dispositivo más",
+		"noFormFactor": "Aún sin tipo de dispositivo",
+		"noDate": "Sin plazo",
+		"archivedBadge": "Archivada",
+		"restoreListing": "Restaurar {{name}}",
+		"actions": "Acciones"
+	},
+	"pagination": {
+		"label": "Páginas",
+		"range": "{{from}}–{{to}} de {{total}}",
+		"previous": "Página anterior",
+		"next": "Página siguiente"
+	},
+	"states": {
+		"loading": "Cargando fichas",
+		"loadError": "No se pudo cargar el portfolio.",
+		"noMatchTitle": "Ninguna ficha coincide con estos filtros",
+		"noMatchBody": "Cambia o borra los filtros para ver más de tu portfolio.",
+		"noActiveTitle": "No hay fichas activas",
+		"noActiveBody": "Todas las fichas están archivadas. Restaura una desde la vista de archivadas o añade una nueva.",
+		"noArchivedTitle": "No hay fichas archivadas",
+		"noArchivedBody": "Las fichas que archives aparecen aquí. Conservan su historial y no reciben recordatorios."
+	},
+	"firstRun": {
+		"title": "Sigue tu primera ficha",
+		"body": "Para cada ficha de Google Play que gestionas, SDKDue muestra qué nivel de API de destino necesita y en qué fecha, según las reglas publicadas por Google. Añade una ficha o importa un archivo CSV para empezar.",
+		"compact": "Todavía no hay fichas. Los pasos de arriba añaden la primera."
+	},
+	"bulk": {
+		"toolbar": "Fichas seleccionadas",
+		"selected_one": "{{count}} ficha seleccionada",
+		"selected_many": "{{count}} fichas seleccionadas",
+		"selected_other": "{{count}} fichas seleccionadas",
+		"clear": "Borrar selección",
+		"archive": "Archivar",
+		"restore": "Restaurar",
+		"remove": "Eliminar",
+		"archiveTitle_one": "¿Archivar {{count}} ficha?",
+		"archiveTitle_many": "¿Archivar {{count}} fichas?",
+		"archiveTitle_other": "¿Archivar {{count}} fichas?",
+		"archiveBody": "Las fichas archivadas salen del portfolio y no reciben recordatorios. Su historial se conserva y puedes restaurarlas desde la vista de archivadas.",
+		"archived_one": "{{count}} ficha archivada",
+		"archived_many": "{{count}} fichas archivadas",
+		"archived_other": "{{count}} fichas archivadas",
+		"archivedPartial_one": "{{done}} de {{count}} ficha archivada. Las demás ya estaban archivadas o ya no existen",
+		"archivedPartial_many": "{{done}} de {{count}} fichas archivadas. Las demás ya estaban archivadas o ya no existen",
+		"archivedPartial_other": "{{done}} de {{count}} fichas archivadas. Las demás ya estaban archivadas o ya no existen",
+		"archiveError": "No se pudieron archivar las fichas",
+		"restored_one": "{{count}} ficha restaurada",
+		"restored_many": "{{count}} fichas restauradas",
+		"restored_other": "{{count}} fichas restauradas",
+		"restoredPartial_one": "{{done}} de {{count}} ficha restaurada. Las demás no se pudieron restaurar",
+		"restoredPartial_many": "{{done}} de {{count}} fichas restauradas. Las demás no se pudieron restaurar",
+		"restoredPartial_other": "{{done}} de {{count}} fichas restauradas. Las demás no se pudieron restaurar",
+		"restoreError": "No se pudieron restaurar las fichas",
+		"removeTitle_one": "¿Eliminar {{count}} ficha?",
+		"removeTitle_many": "¿Eliminar {{count}} fichas?",
+		"removeTitle_other": "¿Eliminar {{count}} fichas?",
+		"removeBody": "Al eliminar se borran estas fichas con sus tipos de dispositivo, prórrogas, pruebas e historial. No se puede deshacer.",
+		"removeList": "Fichas que se eliminarán ({{count}})",
+		"removeConfirm": "Escribe {{phrase}} para confirmar",
+		"removeAction_one": "Eliminar {{count}} ficha",
+		"removeAction_many": "Eliminar {{count}} fichas",
+		"removeAction_other": "Eliminar {{count}} fichas",
+		"removed_one": "{{count}} ficha eliminada",
+		"removed_many": "{{count}} fichas eliminadas",
+		"removed_other": "{{count}} fichas eliminadas",
+		"removedPartial_one": "{{done}} de {{count}} ficha eliminada. Las demás ya no existen",
+		"removedPartial_many": "{{done}} de {{count}} fichas eliminadas. Las demás ya no existen",
+		"removedPartial_other": "{{done}} de {{count}} fichas eliminadas. Las demás ya no existen",
+		"removeError": "No se pudieron eliminar las fichas"
+	},
+	"form": {
+		"addTitle": "Añadir ficha",
+		"editTitle": "Editar ficha",
+		"description": "Una ficha es una aplicación en Google Play. Añade cada tipo de dispositivo en el que se publica y SDKDue calcula el plazo de cada uno.",
+		"sections": {
+			"listing": "Ficha",
+			"people": "Cliente y responsable",
+			"targets": "Tipos de dispositivo",
+			"exemption": "Exención",
+			"more": "Play Console y notas"
+		},
+		"title": "Título",
+		"packageName": "Nombre del paquete",
+		"packageNameHint": "El ID de aplicación en Google Play, por ejemplo com.example.app.",
+		"developerAccount": "Cuenta de desarrollador",
+		"noAccount": "Ninguna",
+		"clientName": "Cliente",
+		"ownerName": "Responsable",
+		"ownerEmail": "Correo del responsable",
+		"ownerEmailHint": "Recibe recordatorios solo si tu plan de recordatorios escribe al responsable de cada ficha.",
+		"targetsHint": "Para cada tipo de dispositivo, introduce la API de destino que declara el último bundle de producción (targetSdkVersion). SDKDue la compara con las reglas publicadas de Google Play.",
+		"noTargets": "Aún no hay ningún tipo de dispositivo. Añade cada uno en el que se publica esta aplicación.",
+		"addFormFactor": "Añadir un tipo de dispositivo",
+		"addNamedFormFactor": "Añadir {{formFactor}}",
+		"removeFormFactor": "Quitar {{formFactor}}",
+		"targetSdk": "API de destino",
+		"targetSdkHint": "Tal como la declara el último bundle de producción, de {{min}} a {{max}}. Déjalo vacío y la ficha aparece como Sin verificar.",
+		"versionCode": "Código de versión",
+		"versionName": "Nombre de versión",
+		"bundleDate": "Fecha del bundle",
+		"bundleDateHint": "El día en que ese bundle llegó a producción.",
+		"exemptionHint": "Algunas aplicaciones están exentas de las reglas de API de destino, por ejemplo una aplicación privada distribuida solo dentro de una organización.",
+		"exempt": "Declarar una exención para esta aplicación",
+		"exemptHint": "Actívalo solo si las reglas de API de destino de Google Play no se aplican a esta aplicación.",
+		"exemptReason": "Por qué no se aplican las reglas",
+		"exemptConfirmed": "Confirmo que esta aplicación está exenta",
+		"exemptConfirmedHint": "SDKDue se basa en tu confirmación y registra quién la dio y cuándo. Sin ella, la ficha aparece como {{status}}.",
+		"policyWarning": "Aviso de API de destino en Play Console",
+		"policyWarningHint": "Si Play Console muestra el aviso de API de destino para esta aplicación; las prórrogas se solicitan desde ese aviso. Este dato se basa en tu confirmación.",
+		"policyWarningOptions": {
+			"unanswered": "Sin respuesta",
+			"yes": "Se muestra en Play Console",
+			"no": "No se muestra"
+		},
+		"note": "Nota",
+		"add": "Añadir la ficha",
+		"save": "Guardar cambios",
+		"errors": {
+			"packageName": "Introduce un ID de aplicación como com.example.app: dos o más partes separadas por puntos, cada una empezando por una letra.",
+			"exemptReason": "Indica por qué las reglas de API de destino no se aplican a esta aplicación."
+		},
+		"toast": {
+			"created": "Ficha añadida",
+			"saved": "Ficha guardada",
+			"createError": "No se pudo añadir la ficha.",
+			"saveError": "No se pudo guardar la ficha."
+		},
+		"removedFormFactor": "{{formFactor}} quitado. Sus valores se conservan hasta que cierres esta ventana; no se guarda nada antes de Guardar.",
+		"undoRemoveFormFactor": "Deshacer: recuperar {{formFactor}}"
+	},
+	"reminderFilter": {
+		"label": "Fichas de un recordatorio: {{listings}}",
+		"clear": "Mostrar todas las fichas"
+	},
+	"register": {
+		"title": "Exportar el registro de excepciones",
+		"description": "Una lista lista para el cliente con cada objetivo no conforme: por qué, para cuándo, quién lo corrige y la última prueba, con el conjunto de reglas usado.",
+		"format": {
+			"label": "Formato",
+			"csv": "Hoja de cálculo CSV",
+			"csvHelp": "Se abre en Excel, Numbers o Google Sheets.",
+			"pdf": "Documento PDF",
+			"pdfHelp": "Un informe imprimible con encabezado, números de página y avisos."
+		},
+		"preparedFor": "Preparado para",
+		"preparedForPlaceholder": "Nombre del cliente o del equipo",
+		"preparedForHelp": "Se imprime en el encabezado. Si lo dejas vacío, se usa el nombre de tu cuenta.",
+		"filtersLabel": "Filtros de la vista actual",
+		"filterClient": "Cliente: {{value}}",
+		"filterAccount": "Cuenta de desarrollador: {{value}}",
+		"filterFormFactor": "Tipo de dispositivo: {{value}}",
+		"filterStatus": "Estado: {{value}}",
+		"noFilters": "Ninguno: todas las fichas no conformes.",
+		"ignored": "La búsqueda, el responsable y la vista de archivo no filtran el registro.",
+		"export": {
+			"csv": "Descargar CSV",
+			"pdf": "Descargar PDF"
+		},
+		"exporting": "Preparando…",
+		"done": "Registro descargado. Filas: {{rows}}",
+		"error": "No se pudo exportar el registro. Vuelve a intentarlo",
+		"blocked": "Primero añade o restaura una ficha: sin ninguna ficha activa, el registro estaría vacío.",
+		"noRows": "Todas las fichas de esta vista cumplen, así que el archivo no tendrá filas, solo el encabezado y el número de fichas conformes."
+	},
+	"deadlineCheckImport": {
+		"created_one": "Se añadió {{count}} app de tu comprobación de plazos a tu cartera.",
+		"created_many": "Se añadieron {{count}} apps de tu comprobación de plazos a tu cartera.",
+		"created_other": "Se añadieron {{count}} apps de tu comprobación de plazos a tu cartera.",
+		"noneCreated": "No se añadió ninguna app de tu comprobación de plazos a tu cartera.",
+		"skipped": "Omitidas: {{reasons}}.",
+		"reason": {
+			"duplicate_one": "{{count}} ya en tu cartera",
+			"duplicate_many": "{{count}} ya en tu cartera",
+			"duplicate_other": "{{count}} ya en tu cartera",
+			"limit_one": "{{count}} por encima del límite de fichas de la cuenta",
+			"limit_many": "{{count}} por encima del límite de fichas de la cuenta",
+			"limit_other": "{{count}} por encima del límite de fichas de la cuenta",
+			"failed_one": "{{count}} no se pudo guardar",
+			"failed_many": "{{count}} no se pudieron guardar",
+			"failed_other": "{{count}} no se pudieron guardar"
+		}
+	},
+	"setup": {
+		"title": "Primeros pasos",
+		"requiredProgress_one": "{{done}} de {{total}} paso obligatorio hecho",
+		"requiredProgress_many": "{{done}} de {{total}} pasos obligatorios hechos",
+		"requiredProgress_other": "{{done}} de {{total}} pasos obligatorios hechos",
+		"loading": "Cargando tus primeros pasos",
+		"dismiss": "Ocultar la lista de primeros pasos",
+		"close": "Cerrar",
+		"showMe": "Muéstramelo",
+		"showMeLabel": "Muéstrame cómo: {{title}}",
+		"status": {
+			"done": "Hecho",
+			"todo": "Pendiente"
+		},
+		"doneTitle": "Ya está todo listo",
+		"doneBody": "Tus fichas están en seguimiento, los recordatorios están listos y has exportado el registro de excepciones.",
+		"steps": {
+			"listing": {
+				"title": "Añade tu primera ficha",
+				"body": "Introduce una ficha de Google Play con su nivel de API de destino."
+			},
+			"portfolio": {
+				"title": "Añade tres fichas o importa un archivo CSV",
+				"body": "Tu cartera tiene tres fichas o más.",
+				"count": "Fichas hasta ahora: {{listings}} de {{goal}}.",
+				"action": "Importar un archivo CSV"
+			},
+			"reminders": {
+				"title": "Configura tus recordatorios",
+				"body": "Se completa cuando guardas tus etapas de recordatorio, añades un canal o te envías un recordatorio de muestra.",
+				"action": "Abrir recordatorios"
+			},
+			"export": {
+				"title": "Exporta el registro de excepciones",
+				"body": "Descarga el registro como archivo CSV o PDF para tus archivos.",
+				"action": "Exportar el registro"
+			}
+		}
+	},
+	"archivedDescription": "Las fichas archivadas se conservan con su historial. No reciben recordatorios. Restaura una para volver a seguirla."
+}

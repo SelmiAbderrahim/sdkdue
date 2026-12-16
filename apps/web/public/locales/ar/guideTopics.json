@@ -1,0 +1,339 @@
+{
+	"add-your-first-listing": {
+		"metaTitle": "أضف أول قائمة لك على Google Play | SDKDue",
+		"metaDescription": "أضف تطبيقًا إلى SDKDue: أعطه عنوانًا واسم حزمة، وأدخل مستوى API المستهدف لكل نوع جهاز، ثم اطّلع على حالة موعده في المحفظة.",
+		"intro": "القائمة تطبيق واحد على Google Play. أعطِ SDKDue اسم حزمته ومستوى API المستهدف لكل نوع جهاز يُنشر عليه، فيحدّد التاريخ الحاكم وحالة كل نوع منها.",
+		"before": "تحتاج إلى اسم حزمة التطبيق ومستوى API المستهدف الذي تعلنه آخر حزمة إنتاج له (targetSdkVersion).",
+		"steps": {
+			"open": {
+				"title": "افتح نافذة الإضافة",
+				"text": "في المحفظة، اختر «<ui>portfolio:actions.add</ui>». وفي المحفظة الفارغة يكون الزر نفسه في وسط الصفحة."
+			},
+			"details": {
+				"title": "سمِّ التطبيق",
+				"text": "املأ «<ui>portfolio:form.title</ui>» و«<ui>portfolio:form.packageName</ui>»، أي معرّف التطبيق كما يظهر في Google Play، مثل com.example.app. أما العميل والمسؤول وحساب المطوّر فاختيارية."
+			},
+			"form-factors": {
+				"title": "أدخل مستوى API المستهدف",
+				"text": "لكل نوع جهاز يُنشر عليه التطبيق، أدخل «<ui>portfolio:form.targetSdk</ui>» لآخر حزمة إنتاج له. أضف نوع جهاز بزر «<ui>portfolio:form.addFormFactor</ui>»، واحذف أي نوع لا يُنشر عليه التطبيق."
+			},
+			"add": {
+				"title": "أضف القائمة",
+				"text": "اختر «<ui>portfolio:form.add</ui>». يقارن SDKDue فورًا مستوى API المستهدف بقواعد Google Play السارية."
+			},
+			"result": {
+				"title": "اقرأ حالتها",
+				"text": "تظهر القائمة في المحفظة مع حالتها والتاريخ الحاكم والأيام المتبقية. والقائمة التي ليس لها مستوى API مستهدف تظهر بحالة «<ui>common:deadlineStatus.unverified</ui>»."
+			}
+		},
+		"live": {
+			"title": "اكتب اسم التطبيق في «<ui>portfolio:form.title</ui>».",
+			"package": "اكتب اسم الحزمة في «<ui>portfolio:form.packageName</ui>»، مثل com.example.app.",
+			"open-present": "محفظتك فارغة: اختر «<ui>portfolio:actions.add</ui>» لإضافة أول قائمة.",
+			"open-absent": "اختر «<ui>portfolio:actions.add</ui>» أعلى المحفظة."
+		},
+		"liveTitle": {
+			"package": "أدخل اسم الحزمة"
+		},
+		"trouble": "يُرفض اسم الحزمة. تحقّق من أنه يتكوّن من جزأين على الأقل تفصل بينهما نقاط، ويبدأ كل جزء بحرف. وإذا ذكرت الرسالة أن القائمة ممتلئة، فقد بلغ الحساب حد القوائم: احذف قائمة لم تعد تحتاج إليها.",
+		"result": "قائمتك الآن في المحفظة، مع حالة وتاريخ حاكم لكل نوع جهاز."
+	},
+	"import-a-portfolio-from-csv": {
+		"metaTitle": "استيراد قوائم Google Play من ملف CSV | SDKDue",
+		"metaDescription": "استورد قوائم Google Play كثيرة إلى SDKDue من ملف CSV واحد: ابدأ من القالب، وعاين كل صف دون حفظ أي شيء، ثم طبّق الاستيراد.",
+		"intro": "يضيف الاستيراد قوائم كثيرة أو يحدّثها من ملف CSV واحد. يصف كل صف نوع جهاز واحدًا لقائمة واحدة. ولا تحفظ المعاينة شيئًا، فيمكنك التحقق من كل صف قبل تطبيقه.",
+		"before": "تحتاج إلى ملف CSV بترميز UTF-8 فيه صف عناوين، أو إلى القالب بعد ملئه. وتذكر صفحة الاستيراد حدود عدد الصفوف وحجم الملف.",
+		"steps": {
+			"open": {
+				"title": "افتح الاستيراد",
+				"text": "في شريط التنقل، اختر «<ui>common:nav.import</ui>». ويفتح زر «<ui>portfolio:actions.import</ui>» في المحفظة الصفحة نفسها."
+			},
+			"template": {
+				"title": "ابدأ من القالب",
+				"text": "اختر «<ui>imports:template.download</ui>» لتحصل على ملف فيه كل الأعمدة وصف مثال واحد. وتشرح صفحة المساعدة «<ui>common:helpTopics.csv</ui>» كل عمود."
+			},
+			"file": {
+				"title": "أضف ملفك",
+				"text": "اختر «<ui>imports:file.upload</ui>»، أو استخدم حقل «<ui>imports:file.pasteLabel</ui>» للصق النص."
+			},
+			"preview": {
+				"title": "عاين الصفوف",
+				"text": "اختر «<ui>imports:preview.action</ui>». تعدّ المعاينة القوائم التي ستُنشأ أو تُحدَّث أو تُتخطّى، وتسرد كل صف مع أخطائه. لم يُحفظ شيء بعد."
+			},
+			"apply": {
+				"title": "طبّق الاستيراد",
+				"text": "اختر زر التطبيق أسفل المعاينة: يذكر عدد الصفوف التي سيكتبها. وتُتخطّى الصفوف التي فيها أخطاء. تنتهي صلاحية المعاينة بعد مدة، وإذا تغيّرت المحفظة منذ المعاينة فستُطلب معاينة جديدة."
+			},
+			"result": {
+				"title": "اقرأ النتيجة",
+				"text": "تحت عنوان «<ui>imports:result.heading</ui>» تجد عدد ما أُنشئ وما حُدّث، واسم أي حساب مطوّر جديد. اختر «<ui>imports:result.open</ui>» لرؤية القوائم."
+			}
+		},
+		"live": {
+			"review": "تحقّق من الأعداد والصفوف. الصف الذي فيه خطأ يُتخطّى: صحّحه في ملفك وعاين من جديد."
+		},
+		"liveTitle": {
+			"review": "تحقّق من المعاينة"
+		},
+		"trouble": "يُرفض صف، أو لا يظهر زر التطبيق. رسالة الخطأ في كل صف تذكر اسم العمود: صحّح الملف واختر «<ui>imports:preview.again</ui>». وغياب زر التطبيق يعني أن كل الصفوف فيها أخطاء، أو أن القوائم الجديدة ستتجاوز حد القوائم في الحساب.",
+		"result": "قوائمك الآن في المحفظة، ولكل منها حالة محسوبة من مستوى API المستهدف."
+	},
+	"read-a-deadline-status": {
+		"metaTitle": "قراءة حالة موعد API المستهدف في Google Play | SDKDue",
+		"metaDescription": "ما معنى كل حالة في SDKDue، من متأخر إلى ممتثل: اقرأ أعداد الحالات، والتاريخ الحاكم للقائمة وقاعدته، والمستوى المستهدف لكل نوع جهاز.",
+		"intro": "يحصل كل نوع جهاز في القائمة على حالة واحدة، تُحسب من مستوى API المستهدف لآخر حزمة إنتاج له ومن قواعد Google Play السارية. وتُظهر القائمة أكثر حالاتها إلحاحًا.",
+		"before": "تحتاج إلى قائمة واحدة على الأقل في المحفظة.",
+		"steps": {
+			"counts": {
+				"title": "اقرأ الأعداد",
+				"text": "في أعلى «<ui>common:nav.portfolio</ui>» يظهر عدد لكل حالة، مرتّبًا من الأكثر إلحاحًا إلى الأقل: «<ui>common:deadlineStatus.overdue</ui>» و«<ui>common:deadlineStatus.due</ui>» و«<ui>common:deadlineStatus.update_blocked</ui>» وصولًا إلى «<ui>common:deadlineStatus.compliant</ui>». اختر عددًا لعرض تلك القوائم وحدها."
+			},
+			"column": {
+				"title": "اقرأ صفًا",
+				"text": "يعرض عمود «<ui>portfolio:table.status</ui>» حالة كل قائمة. وبجانبه يعرض عمود التاريخ التاريخ الحاكم والأيام المتبقية والقاعدة التي يأتي منها."
+			},
+			"open": {
+				"title": "افتح قائمة",
+				"text": "اختر اسم القائمة لفتح صفحتها."
+			},
+			"header": {
+				"title": "اقرأ السطر الرئيسي",
+				"text": "تحت الاسم، يذكر السطر الرئيسي أي نوع جهاز يحدّد الحالة ولماذا، مع التاريخ الحاكم وإصدار القاعدة الذي يأتي منه."
+			},
+			"targets": {
+				"title": "اقرأ كل نوع جهاز",
+				"text": "يعرض قسم «<ui>listing:overview.targetsTitle</ui>» حالة كل نوع جهاز، ومستوى API المستهدف له مقارنةً بالمستوى الذي تشترطه القاعدة، والدورة التالية حين تعلنها Google."
+			},
+			"help": {
+				"title": "تعرّف إلى طريقة عمل الحالات",
+				"text": "اختر «<ui>common:helpTopics.statuses</ui>» لتجد كل حالة ومعناها وما يجب فعله بشأنها."
+			}
+		},
+		"live": {
+			"portfolio": "اختر «<ui>common:nav.portfolio</ui>» في شريط التنقل.",
+			"empty": "لا تحتوي محفظتك على أي قائمة بعد، فلا توجد حالة لقراءتها. أضف قائمة أو استورد ملف CSV أولًا."
+		},
+		"liveTitle": {
+			"portfolio": "افتح المحفظة",
+			"empty": "لا شيء لقراءته بعد"
+		},
+		"trouble": "تظهر قائمة بحالة «<ui>common:deadlineStatus.unverified</ui>». لا يعرف SDKDue مستوى API المستهدف لها: عدّل القائمة وأدخله. وتعتمد حالتا «معفى» و«ممدَّد» على تأكيدك، وتذكر الصفحة ذلك.",
+		"result": "صار بإمكانك معرفة القوائم التي تحتاج إلى عمل أولًا، ولماذا."
+	},
+	"record-an-extension": {
+		"metaTitle": "تسجيل تمديد API المستهدف من Play Console | SDKDue",
+		"metaDescription": "سجّل التمديد الذي طلبته في Play Console: اختر القاعدة التي يمدّدها وحالته وتاريخ انتهائه، ثم أكّده، فينقل SDKDue الموعد النهائي.",
+		"intro": "تتيح لك Google Play طلب مهلة إضافية للوفاء بقاعدة API المستهدف من خلال Play Console. ولأن SDKDue لا يرى Play Console، فأنت تسجّل كل طلب هنا. والتمديد الموافق عليه ينقل التاريخ الحاكم إلى نهايته بعد أن تؤكده.",
+		"before": "تحتاج إلى أن تكون القائمة في المحفظة، وأن تعرف من Play Console حالة التمديد واليوم الذي ينتهي فيه التمديد الموافق عليه.",
+		"steps": {
+			"open": {
+				"title": "افتح القائمة",
+				"text": "في «<ui>common:nav.portfolio</ui>»، اختر اسم القائمة."
+			},
+			"tab": {
+				"title": "افتح التمديدات",
+				"text": "اختر علامة التبويب «<ui>listing:tabs.extensions</ui>». تسرد كل نوع جهاز مع التمديدات المسجّلة له."
+			},
+			"add": {
+				"title": "ابدأ سجلًا",
+				"text": "اختر «<ui>listing:extensions.add</ui>» في نوع الجهاز الذي يخصّه التمديد."
+			},
+			"details": {
+				"title": "صِف التمديد",
+				"text": "اختر «<ui>listing:extensions.form.rule</ui>» و«<ui>listing:extensions.form.state</ui>». وللتمديد الموافق عليه، أدخل «<ui>listing:extensions.form.until</ui>» كما يعرضه Play Console."
+			},
+			"confirm": {
+				"title": "أكّده",
+				"text": "حدّد خانة «<ui>listing:extensions.form.confirmed</ui>». لا يُحتسب التمديد الموافق عليه إلا بعد تأكيده، ويسجّل SDKDue من أكّده ومتى."
+			},
+			"save": {
+				"title": "احفظ السجل",
+				"text": "اختر «<ui>listing:extensions.form.submit</ui>». تتغيّر الحالة والتاريخ الحاكم فورًا."
+			}
+		},
+		"live": {
+			"empty": "لا تحتوي محفظتك على أي قائمة بعد. أضف قائمة أولًا، ثم سجّل تمديدها.",
+			"rule": "اختر «<ui>listing:extensions.form.rule</ui>». تضم القائمة المنسدلة القواعد المنشورة لنوع الجهاز هذا.",
+			"state": "اختر «<ui>listing:extensions.form.state</ui>» كما يعرضها Play Console.",
+			"until": "أدخل «<ui>listing:extensions.form.until</ui>»، أي آخر يوم في التمديد الموافق عليه."
+		},
+		"liveTitle": {
+			"empty": "لا شيء لتسجيله بعد",
+			"rule": "اختر القاعدة",
+			"state": "اختر الحالة",
+			"until": "أدخل تاريخ الانتهاء"
+		},
+		"trouble": "لا تتغيّر الحالة بعد الحفظ. تحقّق من أن التمديد موافق عليه ومؤكد وله تاريخ انتهاء. وإذا ذكرت النافذة أنه لا توجد قاعدة لتمديدها، فلا قاعدة منشورة لنوع الجهاز هذا بعد.",
+		"result": "سُجّل التمديد. وبعد الموافقة عليه وتأكيده، ينتقل التاريخ الحاكم إلى نهايته وتظهر القائمة بحالة «ممدَّد»."
+	},
+	"add-upgrade-evidence": {
+		"metaTitle": "إضافة دليل على ترقية API المستهدف | SDKDue",
+		"metaDescription": "احتفظ بما يثبت رفع مستوى API المستهدف لتطبيق: أضف إلى القائمة رابط طلب دمج أو ملاحظة إصدار أو بناء، مع ملاحظة والمستوى الذي يُظهره.",
+		"intro": "الدليل رابط أو ملاحظة تُظهر أن مستوى API المستهدف قد رُفع: طلب دمج، أو ملاحظة إصدار، أو بناء، أو صفحة في Play Console. ويعرض سجل الاستثناءات أحدث دليل بجانب كل حالة، لعميل أو لمدقّق.",
+		"before": "تحتاج إلى أن تكون القائمة في المحفظة، وإلى رابط https أو ملاحظة قصيرة.",
+		"steps": {
+			"open": {
+				"title": "افتح القائمة",
+				"text": "في «<ui>common:nav.portfolio</ui>»، اختر اسم القائمة."
+			},
+			"tab": {
+				"title": "افتح الأدلة",
+				"text": "اختر علامة التبويب «<ui>listing:tabs.evidence</ui>»."
+			},
+			"add": {
+				"title": "ابدأ سجلًا",
+				"text": "اختر «<ui>listing:evidence.add</ui>»."
+			},
+			"details": {
+				"title": "صِف الدليل",
+				"text": "اختر «<ui>listing:evidence.form.kind</ui>»، ثم أدخل «<ui>listing:evidence.form.url</ui>» (https فقط) أو «<ui>listing:evidence.form.note</ui>» أو كليهما. وإذا كان الدليل يُظهر مستوى، فأدخله في «<ui>listing:evidence.form.targetSdk</ui>»."
+			},
+			"save": {
+				"title": "احفظ السجل",
+				"text": "اختر «<ui>listing:evidence.form.submit</ui>» أسفل النافذة. يُظهر السجل اليوم الذي أُضيف فيه. ويخزّن SDKDue الرابط نصًّا ولا يفتحه أبدًا."
+			}
+		},
+		"live": {
+			"empty": "لا تحتوي محفظتك على أي قائمة بعد. أضف قائمة أولًا، ثم أدلّتها.",
+			"kind": "اختر «<ui>listing:evidence.form.kind</ui>» المناسب للإثبات.",
+			"link": "الصق في «<ui>listing:evidence.form.url</ui>» رابطًا يبدأ بـ https، أو اكتب «<ui>listing:evidence.form.note</ui>» بدلًا من ذلك.",
+			"level": "إذا كان الدليل يُظهر مستوى API المستهدف الجديد، فأدخله في «<ui>listing:evidence.form.targetSdk</ui>»."
+		},
+		"liveTitle": {
+			"empty": "لا قائمة تضيف إليها دليلًا بعد",
+			"kind": "اختر النوع",
+			"link": "أضف رابطًا أو ملاحظة",
+			"level": "أدخل المستوى الذي يُظهره"
+		},
+		"trouble": "يُرفض الرابط. تحقّق من أنه يبدأ بـ https://. ويحتاج السجل إلى رابط أو ملاحظة أو كليهما.",
+		"result": "الدليل الآن في القائمة، وسيظهر في السجل التالي الذي تصدّره."
+	},
+	"set-reminder-stages-and-a-channel": {
+		"metaTitle": "ضبط مراحل التذكير وقناة التذكيرات | SDKDue",
+		"metaDescription": "اختر قبل كم يومًا من كل موعد نهائي يذكّرك SDKDue، وفعّل التذكيرات، وأضف قناة: البريد الإلكتروني أو Slack أو Discord أو Telegram أو Webhook.",
+		"intro": "تُرسل التذكيرات قبل التاريخ الحاكم لكل قائمة بعدد محدد من الأيام وفي يوم الموعد نفسه، صباحًا بحسب المنطقة الزمنية لحسابك. وما دامت القائمة متأخرة بعد موعدها، تتكرر على الفاصل الذي تختاره. وتسرد رسالة واحدة لكل قناة كل القوائم التي بلغت مرحلة ما. وتذهب التذكيرات إلى بريد حسابك وإلى القنوات التي تضيفها.",
+		"before": "تحتاج إلى قائمة واحدة على الأقل لها تاريخ حاكم كي يُرسل تذكير.",
+		"steps": {
+			"open": {
+				"title": "افتح إعدادات التذكيرات",
+				"text": "في شريط التنقل، اختر «<ui>common:nav.reminders</ui>»."
+			},
+			"switch": {
+				"title": "فعّل التذكيرات",
+				"text": "تأكّد من تفعيل «<ui>settings:reminders.enabled</ui>». وتحته تذكر الصفحة موعد إرسال التذكيرات بحسب منطقتك الزمنية."
+			},
+			"stages": {
+				"title": "اختر المراحل",
+				"text": "تحت «<ui>settings:reminders.stages.legend</ui>»، كل مرحلة عدد من الأيام قبل التاريخ. أدخل رقمًا في «<ui>settings:reminders.stages.addLabel</ui>» واختر «<ui>settings:reminders.stages.add</ui>»، أو احذف مرحلة بعلامة × بجانبها. ويعيد «<ui>settings:reminders.stages.restore</ui>» المراحل الافتراضية."
+			},
+			"save": {
+				"title": "احفظ الخطة",
+				"text": "اختر «<ui>common:actions.save</ui>» أسفل الصفحة. يصبح الزر متاحًا بعد أن يتغيّر شيء ما."
+			},
+			"channels": {
+				"title": "افتح القنوات",
+				"text": "اختر «<ui>common:nav.channels</ui>» في شريط التنقل، أو «<ui>settings:reminders.channels</ui>» في صفحة التذكيرات."
+			},
+			"add": {
+				"title": "أضف قناة",
+				"text": "اختر «<ui>channels:add</ui>»."
+			},
+			"details": {
+				"title": "صِف القناة",
+				"text": "اختر «<ui>channels:form.type</ui>»، واكتب «<ui>channels:form.name</ui>»، ثم املأ وجهة الإرسال: عناوين البريد الإلكتروني، أو عنوان Webhook في Slack أو Discord، أو رمز بوت Telegram والمحادثة، أو عنوان URL لـ Webhook."
+			},
+			"create": {
+				"title": "أنشئ القناة",
+				"text": "اختر «<ui>channels:form.add</ui>». وتعرض قناة Webhook بعد ذلك سر التوقيع مرة واحدة: انسخه قبل أن تغلق النافذة."
+			}
+		},
+		"live": {
+			"type": "اختر «<ui>channels:form.type</ui>».",
+			"name": "اكتب في «<ui>channels:form.name</ui>» اسمًا ستتعرّف عليه، ثم املأ وجهة الإرسال."
+		},
+		"liveTitle": {
+			"type": "اختر النوع",
+			"name": "سمِّ القناة"
+		},
+		"trouble": "لا يصل أي تذكير. تحقّق من تفعيل «<ui>settings:reminders.enabled</ui>» ومن أن التاريخ الحاكم لإحدى القوائم يقع عند إحدى مراحلك. وفي القناة، اختر «<ui>channels:test.button</ui>» للتحقق من أنها تستقبل الرسائل.",
+		"result": "تُرسل التذكيرات عند مراحلك، إلى بريد حسابك وإلى القناة التي أضفتها."
+	},
+	"push-from-ci-with-an-api-key": {
+		"metaTitle": "أرسل كل إصدار من CI باستخدام مفتاح API | SDKDue",
+		"metaDescription": "أنشئ مفتاح API في SDKDue بوصول كامل، واحفظه سرًّا في نظام البناء لديك، وأرسل مستوى API المستهدف ورمز الإصدار لكل إصدار جديد.",
+		"intro": "يستطيع مسار البناء لديك إبلاغ SDKDue بمستوى API المستهدف ورمز الإصدار لكل إصدار إنتاج، فتتبع الحالات والتذكيرات إصداراتك دون أن يُدخلها أحد يدويًا.",
+		"before": "تحتاج إلى صلاحية الوصول إلى أسرار نظام البناء لديك.",
+		"steps": {
+			"open": {
+				"title": "افتح مفاتيح API",
+				"text": "في شريط التنقل، اختر «<ui>common:nav.apiKeys</ui>»."
+			},
+			"create": {
+				"title": "أنشئ المفتاح",
+				"text": "اختر «<ui>apiKeys:create.button</ui>»، واملأ «<ui>apiKeys:create.nameLabel</ui>»، واختر «<ui>apiKeys:permissions.full</ui>» تحت «<ui>apiKeys:permissions.scope</ui>»، ثم اختر «<ui>apiKeys:create.submit</ui>»."
+			},
+			"copy": {
+				"title": "انسخ المفتاح الآن",
+				"text": "اختر «<ui>apiKeys:create.copy</ui>» واحفظ المفتاح سرًّا في نظام البناء، ثم اختر «<ui>apiKeys:create.done</ui>». لا يظهر المفتاح إلا مرة واحدة."
+			},
+			"pipeline": {
+				"title": "أضف خطوة إلى مسار البناء",
+				"text": "اختر «<ui>apiKeys:docsLink</ui>». تحت «<ui>apiKeys:docs.ci.heading</ui>»، انسخ الخطوة إلى مسار البناء بعد المهمة التي ترفع الحزمة إلى Google Play، واملأ متغيراتها."
+			}
+		},
+		"live": {
+			"name": "اكتب في «<ui>apiKeys:create.nameLabel</ui>» اسمًا يوضح أين يُستخدم المفتاح، مثل اسم مسار البناء.",
+			"scope": "اختر «<ui>apiKeys:permissions.full</ui>»: فمسار البناء يكتب كل إصدار.",
+			"submit": "اختر «<ui>apiKeys:create.submit</ui>».",
+			"docs": "اختر «<ui>apiKeys:docsLink</ui>»."
+		},
+		"liveTitle": {
+			"name": "سمِّ المفتاح",
+			"scope": "اسمح بالكتابة",
+			"submit": "أنشئه",
+			"docs": "افتح توثيق API"
+		},
+		"trouble": "يتلقّى مسار البناء الرمز 401 أو 403. الرمز 401 يعني أن المفتاح مفقود أو مُلغى أو منتهي الصلاحية. والرمز 403 يعني أن المفتاح قد يكون للقراءة فقط: أنشئ مفتاحًا بصلاحية «<ui>apiKeys:permissions.full</ui>».",
+		"result": "صار كل إصدار يحدّث مستوى API المستهدف ورمز الإصدار لقائمته، وتتبعه الحالة."
+	},
+	"export-the-exception-register": {
+		"metaTitle": "تصدير سجل استثناءات API المستهدف | SDKDue",
+		"metaDescription": "صدّر سجلًا جاهزًا للعميل بمستويات Google Play المستهدفة غير الممتثلة: السبب، والموعد، ومن يتولى الإصلاح، وأحدث دليل، بصيغة CSV أو PDF.",
+		"intro": "يسرد سجل الاستثناءات كل مستوى مستهدف غير ممتثل في العرض الحالي: السبب، والموعد، ومن يتولى الإصلاح، وأحدث دليل، مع مجموعة القواعد التي جرى التحقق على أساسها. يمكن تصديره ملف CSV أو مستند PDF.",
+		"before": "تحتاج إلى قوائم في المحفظة.",
+		"steps": {
+			"filter": {
+				"title": "اختر ما يدخل في السجل",
+				"text": "في «<ui>common:nav.portfolio</ui>»، استخدم «<ui>portfolio:actions.filters</ui>» وأعداد الحالات لعرض القوائم التي يجب أن يشملها السجل. ويُطبَّق على السجل ما اخترته من العميل وحساب المطوّر ونوع الجهاز والحالة."
+			},
+			"open": {
+				"title": "افتح التصدير",
+				"text": "اختر «<ui>portfolio:actions.export</ui>»."
+			},
+			"format": {
+				"title": "اختر الصيغة",
+				"text": "تحت «<ui>portfolio:register.format.label</ui>»، اختر «<ui>portfolio:register.format.csv</ui>» لجدول بيانات، أو «<ui>portfolio:register.format.pdf</ui>» لمستند ترسله."
+			},
+			"prepared-for": {
+				"title": "حدّد لمن أُعدّ السجل",
+				"text": "يمكنك إن شئت ملء حقل «<ui>portfolio:register.preparedFor</ui>»، باسم العميل مثلًا. ويسرد «<ui>portfolio:register.filtersLabel</ui>» عوامل التصفية التي يستخدمها السجل."
+			},
+			"download": {
+				"title": "نزّله",
+				"text": "اختر «<ui>portfolio:register.export.csv</ui>» أو «<ui>portfolio:register.export.pdf</ui>». يُنزَّل الملف فورًا."
+			}
+		},
+		"live": {
+			"portfolio": "اختر «<ui>common:nav.portfolio</ui>» في شريط التنقل.",
+			"empty": "لا تحتوي محفظتك على أي قائمة بعد، لذا سيكون السجل فارغًا. أضف قوائم أو استوردها أولًا.",
+			"filters": "يسرد «<ui>portfolio:register.filtersLabel</ui>» عوامل التصفية التي يستخدمها السجل. البحث والمسؤول وعرض الأرشيف لا تُضيّق نطاقه."
+		},
+		"liveTitle": {
+			"portfolio": "افتح المحفظة",
+			"empty": "لا شيء لتصديره بعد",
+			"filters": "تحقّق من عوامل التصفية"
+		},
+		"trouble": "تنقص قوائم من السجل. امسح عوامل التصفية قبل أن تفتح التصدير.",
+		"result": "نُزّل السجل، مع عوامل التصفية التي استخدمها ومجموعة القواعد التي تستند إليها كل حالة."
+	}
+}

@@ -1,0 +1,196 @@
+{
+	"title": "Claves API",
+	"loadError": "No se pudieron cargar las claves de API. Reintenta para restaurar la lista.",
+	"description": "Crea y gestiona claves API para la API REST de SDKDue.",
+	"create": {
+		"button": "Crear clave API",
+		"title": "Crear clave API",
+		"description": "Dale un nombre a tu clave. El secreto se muestra una sola vez: guárdalo en un lugar seguro.",
+		"nameLabel": "Nombre",
+		"namePlaceholder": "Ejemplo: Proceso de CI",
+		"submit": "Crear clave",
+		"creating": "Creando…",
+		"cancel": "Cancelar",
+		"secretLabel": "Tu clave API",
+		"secretHint": "Cópiala ahora. No podrás volver a verla.",
+		"copy": "Copiar",
+		"copied": "Copiado",
+		"done": "Listo",
+		"error": "No se pudo crear la clave API",
+		"privilegeFull": "Esta clave tendrá acceso completo (lectura y escritura) a tu cuenta mediante la API. Trátala como una contraseña.",
+		"reveal": "Mostrar clave",
+		"hide": "Ocultar clave",
+		"closeConfirm": "No has copiado esta clave. Al cerrar se olvida de forma permanente. ¿Cerrar de todos modos?",
+		"closeTitle": "¿Cerrar sin copiar la clave?",
+		"privilegeRead": "Esta clave será de solo lectura: puede leer los datos de tu cuenta mediante la API, pero no cambiar nada.",
+		"copyFailed": "No se pudo copiar. Selecciona la clave y cópiala tú mismo"
+	},
+	"list": {
+		"name": "Nombre",
+		"prefix": "Clave",
+		"created": "Creada",
+		"lastUsed": "Último uso",
+		"never": "Nunca",
+		"actions": "Acciones",
+		"empty": "Aún no hay claves API."
+	},
+	"revoke": {
+		"button": "Revocar",
+		"title": "Revocar clave API",
+		"description": "Revocar «{{name}}» interrumpe de inmediato cualquier integración que la use. Esta acción no se puede deshacer.",
+		"confirmLabel": "Escribe REVOKE para confirmar",
+		"confirmWord": "REVOKE",
+		"submit": "Revocar clave",
+		"revoking": "Revocando…",
+		"cancel": "Cancelar",
+		"success": "Clave API revocada",
+		"error": "No se pudo revocar la clave API"
+	},
+	"permissions": {
+		"scope": "Permisos",
+		"read": "Solo lectura",
+		"full": "Acceso completo (lectura y escritura)",
+		"expiry": "Fecha de caducidad (UTC)",
+		"expiryHint": "Déjalo vacío para que no caduque. La clave caduca a las 23:59:59 UTC de esta fecha.",
+		"expiryInvalid": "Elige una fecha posterior a hoy (UTC).",
+		"expires": "Caduca el {{date}}",
+		"noExpiry": "Sin caducidad",
+		"expiryLocal": "En tu zona horaria, la clave deja de funcionar el {{local}} ({{zone}}), es decir, {{utc}} UTC."
+	},
+	"revoked": "Revocada",
+	"revokedOn": "Revocada el {{date}}",
+	"expired": "Caducada",
+	"remove": "Quitar de la lista",
+	"removeError": "No se pudo quitar esta clave revocada. Inténtalo de nuevo.",
+	"docsLink": "Documentación de la API",
+	"docs": {
+		"title": "Documentación de la API",
+		"description": "Envía la API de destino de cada versión desde tu proceso de compilación y lee tu portfolio por HTTPS.",
+		"keysLink": "Gestionar claves API",
+		"base": {
+			"heading": "URL base y autenticación",
+			"baseUrl": "URL base",
+			"authLabel": "Encabezado Authorization",
+			"auth": "Envía una clave API con cada solicitud. Las claves se crean en la página de claves API y se muestran una sola vez.",
+			"scopes": "Una clave de solo lectura puede llamar a todas las rutas GET. Para registrar un destino se necesita una clave con acceso completo.",
+			"envelope": "Todas las respuestas son JSON. Una respuesta correcta lleva su resultado en data.",
+			"language": "Los mensajes de error siguen el encabezado Accept-Language: inglés, árabe, francés, alemán o español.",
+			"rateLimit": "Cada clave tiene un límite de solicitudes por minuto. Si lo superas, la API responde 429 con un encabezado Retry-After."
+		},
+		"ci": {
+			"heading": "Enviar una versión desde tu proceso de compilación",
+			"body": "Añade este paso después del trabajo que sube el bundle a Google Play. Registra la API de destino y el código de versión que declara el bundle de producción, para que los estados y los recordatorios sigan la versión publicada.",
+			"snippetLabel": "Paso del proceso de compilación (curl)",
+			"variables": {
+				"SDKDUE_API_KEY": "Una clave API con acceso completo, guardada como secreto de tu sistema de compilación.",
+				"PACKAGE_NAME": "El nombre de paquete de la app, tal como figura en Google Play.",
+				"TARGET_SDK": "El nivel de API de destino del bundle que publicaste.",
+				"VERSION_CODE": "El código de versión de ese bundle."
+			},
+			"formFactor": "Sustituye {{value}} por el tipo de dispositivo del bundle. Valores aceptados:",
+			"result": "Un nombre de paquete nuevo añade la ficha, dentro del límite de fichas de la cuenta. La respuesta es 201 cuando se ha añadido la ficha y 200 en los demás casos."
+		},
+		"routesHeading": "Rutas",
+		"routes": {
+			"ping": "Comprueba que la clave funciona.",
+			"listings": "Enumera tus fichas activas con sus destinos y estados. Los filtros se pueden combinar.",
+			"listing": "Devuelve una ficha, buscada por su nombre de paquete.",
+			"target": "Registra lo que declara el último bundle de producción de un tipo de dispositivo. Los campos omitidos conservan su valor guardado. Un nombre de paquete nuevo añade la ficha.",
+			"policyRules": "Enumera las reglas de API de destino de Google Play vigentes y el próximo ciclo provisional, si lo hay, cada una con su fuente y su versión.",
+			"register": "Devuelve el registro de excepciones: cada destino que no es conforme, con el conjunto de reglas a partir del cual se calculó."
+		},
+		"access": {
+			"read": "Cualquier clave, de solo lectura o con acceso completo.",
+			"full": "Necesita una clave con acceso completo."
+		},
+		"paramsCaption": "Parámetros de {{path}}",
+		"param": "Parámetro",
+		"in": "Ubicación",
+		"meaning": "Qué significa",
+		"field": "Campo",
+		"response": "Respuesta",
+		"location": {
+			"query": "Consulta",
+			"path": "Ruta",
+			"body": "Cuerpo JSON"
+		},
+		"params": {
+			"status": "Solo las fichas con este estado.",
+			"formFactor": "Solo este tipo de dispositivo.",
+			"client": "Solo este cliente.",
+			"developerAccountId": "Solo esta cuenta de desarrollador.",
+			"limit": "Cuántas fichas devolver, de 1 a 100. El valor predeterminado es 50.",
+			"offset": "Cuántas fichas omitir. El valor predeterminado es 0.",
+			"packageName": "El nombre de paquete de la ficha.",
+			"formFactorPath": "El tipo de dispositivo del bundle.",
+			"targetSdk": "El nivel de API de destino que declara el bundle.",
+			"versionCode": "El código de versión del bundle.",
+			"versionName": "El nombre de versión del bundle.",
+			"bundleDate": "El día en que el bundle pasó a producción, como YYYY-MM-DD. Se rechaza un día que aún no ha empezado en ningún lugar (posterior a la fecha de hoy en UTC+14).",
+			"title": "El nombre de la ficha. Solo se usa cuando la ficha aún no existe."
+		},
+		"fields": {
+			"heading": "Campos de la ficha",
+			"body": "Toda ruta que devuelve una ficha la escribe con estos campos. Las fechas son días naturales escritos como YYYY-MM-DD.",
+			"listing": "Ficha",
+			"target": "Cada elemento de targets",
+			"values": "Valores posibles",
+			"listingFields": {
+				"packageName": "El nombre de paquete de la app.",
+				"title": "El nombre de la ficha.",
+				"client": "El cliente, o null.",
+				"owner": "La persona responsable, o null.",
+				"developerAccount": "La cuenta de desarrollador, o null.",
+				"archived": "Si la ficha está archivada.",
+				"status": "El estado de la ficha: el de su peor destino; un destino que cuenta como con retraso hasta que se confirme una declaración cuenta como con retraso.",
+				"targets": "Un elemento por tipo de dispositivo.",
+				"needsConfirmation": "Cuántos destinos están sin verificar y necesitan una confirmación."
+			},
+			"targetFields": {
+				"formFactor": "El tipo de dispositivo.",
+				"targetSdk": "El nivel de API de destino del último bundle de producción, o null si se desconoce.",
+				"versionCode": "El código de versión del bundle, o null.",
+				"versionName": "El nombre de versión del bundle, o null.",
+				"bundleDate": "El día en que el bundle pasó a producción, o null.",
+				"source": "De dónde proceden los valores.",
+				"updatedAt": "Cuándo se registraron los valores por última vez.",
+				"status": "El estado de este tipo de dispositivo.",
+				"reason": "Por qué tiene este estado.",
+				"requiredSdk": "El nivel que deben usar como destino las apps nuevas y las actualizaciones, o null.",
+				"existingMinSdk": "El nivel que deben usar como destino las apps existentes para seguir visibles para los usuarios nuevos, o null.",
+				"governingDate": "La fecha hacia la que cuenta el estado, o null.",
+				"days": "Días hasta la fecha determinante; negativo una vez pasada.",
+				"rule": "El ciclo y la versión de la regla usada, o null.",
+				"countsAs": "Para un destino sin verificar: el estado con el que cuenta hasta que se confirme su declaración; si no, null."
+			}
+		},
+		"errors": {
+			"heading": "Errores",
+			"body": "Un error responde con un estado HTTP y un cuerpo JSON con esta forma; details solo aparece en los errores de validación y nombra cada campo rechazado.",
+			"shapeLabel": "Cuerpo del error",
+			"status": "Estado",
+			"code": "Código",
+			"meaning": "Qué significa",
+			"codes": {
+				"unauthorized": "No se envió ninguna clave, o la clave no es válida, ha caducado o se ha revocado.",
+				"forbidden": "La clave no permite esta ruta.",
+				"not_found": "Ninguna ficha tiene este nombre de paquete, o la dirección no existe.",
+				"limit_reached": "Se ha alcanzado el límite de fichas de la cuenta.",
+				"validation_error": "Un parámetro o el cuerpo no es válido.",
+				"rate_limited": "Demasiadas solicitudes. Espera el tiempo indicado en Retry-After.",
+				"internal": "SDKDue no pudo procesar la solicitud. El mensaje incluye una referencia para el soporte.",
+				"service_unavailable": "SDKDue no está disponible por un momento. Vuelve a intentarlo en breve."
+			},
+			"sample": {
+				"message": "Solicitud no válida",
+				"field": "Introduce un nivel de API entre {{min}} y {{max}}."
+			}
+		},
+		"toc": {
+			"heading": "En esta página",
+			"jump": "Ir a una sección",
+			"anchor": "Enlace a esta sección: {{section}}"
+		},
+		"requiredBadge": "Obligatorio"
+	}
+}

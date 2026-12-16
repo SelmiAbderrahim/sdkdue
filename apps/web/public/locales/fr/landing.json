@@ -1,0 +1,134 @@
+{
+	"meta": {
+		"title": "Suivi des échéances d'API cible Google Play | SDKDue",
+		"description": "Suivez le niveau d'API cible Google Play de chaque app et format d'appareil, recevez des rappels avant chaque échéance et exportez un registre d'exceptions."
+	},
+	"hero": {
+		"eyebrow": "Niveaux d'API cible sur Google Play",
+		"title": "L'échéance d'API cible de chaque fiche Play, dans un seul registre",
+		"description": "Les agences et les éditeurs de nombreuses apps perdent le fil des niveaux d'API cible entre des dizaines de fiches Play, de comptes développeur et de formats d'appareil. SDKDue les réunit dans un registre, vérifie chacun selon la règle actuelle de Google et vous prévient avant qu'une fiche prenne du retard.",
+		"check": "Vérifier vos apps maintenant",
+		"signUp": "Créer un compte gratuit",
+		"dashboard": "Ouvrir le tableau de bord"
+	},
+	"ruleNow": {
+		"eyebrow": "En vigueur aujourd'hui",
+		"title": "La règle telle qu'elle s'applique",
+		"lede": "Google Play fixe un niveau d'API cible minimal pour chaque format d'appareil et le relève chaque année. Les fiches sous le niveau exigé pour les apps existantes sont déjà masquées aux nouveaux utilisateurs sur les versions récentes d'Android, et les mises à jour sous le niveau exigé pour les nouvelles apps sont refusées.",
+		"checkedOn": "Règles vérifiées le {{date}}.",
+		"more": "Exigences pour chaque format d’appareil"
+	},
+	"how": {
+		"eyebrow": "Fonctionnement",
+		"title": "Un registre au lieu d'un tableur par client",
+		"lede": "SDKDue ne compile et ne publie rien. Il rassemble les faits au même endroit et vous dit à temps quelle fiche demande du travail.",
+		"portfolio": {
+			"title": "Un portefeuille de toutes vos fiches",
+			"body": "Chaque fiche avec son nom de package, son client, son compte développeur, son responsable et l'API cible de son dernier bundle de production, par format d'appareil. Saisissez-les à la main, importez un CSV ou envoyez-les depuis votre CI."
+		},
+		"reminders": {
+			"title": "Rappels échelonnés",
+			"body": "Avant chaque date importante, un seul message par canal liste toutes les fiches arrivées à une étape, regroupées par client. Rien n'est envoyé deux fois, et vous choisissez le calendrier."
+		},
+		"register": {
+			"title": "Un registre d'exceptions",
+			"body": "Toutes les fiches non conformes, avec le niveau exigé, la date, le responsable, la prolongation et les preuves, dans un fichier à remettre à un client. Il indique le jeu de règles et la date de sa vérification."
+		}
+	},
+	"sample": {
+		"eyebrow": "Exemple",
+		"title": "À quoi ressemble le registre",
+		"lede": "Un exemple affiché avec des fiches fictives. Chaque statut, niveau exigé et date est calculé aujourd'hui à partir des règles publiées, comme l'application calcule les vôtres.",
+		"badge": "Données fictives",
+		"caption": "Exemple de registre d'exceptions : fiches fictives, statuts calculés à partir des règles publiées",
+		"client": "Compte client {{name}}",
+		"columns": {
+			"listing": "Fiche",
+			"client": "Client",
+			"formFactor": "Format d'appareil",
+			"target": "API cible",
+			"required": "API exigée",
+			"status": "Statut",
+			"date": "Échéance"
+		}
+	},
+	"audience": {
+		"eyebrow": "Pour qui",
+		"title": "Pour celles et ceux qui répondent de nombreuses apps",
+		"agencies": {
+			"title": "Responsables de mise en production en agence",
+			"body": "Vous livrez des apps pour plusieurs clients, chacun avec son propre compte développeur. Vous devez savoir quelles fiches d'un client prennent du retard avant que Google ne le lui annonce."
+		},
+		"publishers": {
+			"title": "Éditeurs de nombreuses apps",
+			"body": "Vous gérez dix fiches ou plus, réparties sur plusieurs comptes développeur et formats d’appareil : téléphones et tablettes, Wear OS, Android TV, Android Automotive OS et Android XR. Il vous faut une seule liste de ce qui doit évoluer, et de qui en est responsable."
+		}
+	},
+	"check": {
+		"title": "Vérifiez vos apps en moins d'une minute",
+		"body": "Saisissez quelques apps avec leur format d'appareil et leur niveau d'API cible. La réponse s'affiche aussitôt, dans votre navigateur : sans compte, et rien de ce que vous saisissez n'est envoyé.",
+		"cta": "Ouvrir la vérification d'échéance"
+	},
+	"faq": {
+		"title": "Questions fréquentes",
+		"items": {
+			"whatItDoes": {
+				"q": "Que fait SDKDue, et que ne fait-il pas ?",
+				"a": "Il tient un registre de vos fiches Play et de leurs niveaux d'API cible par format d'appareil, calcule le statut de chacune selon la règle en vigueur, envoie des rappels échelonnés et exporte un registre d'exceptions. Il ne compile, ne publie ni ne modifie vos apps, et il ne change rien aux décisions de Google."
+			},
+			"ruleData": {
+				"q": "D'où viennent les données sur les règles ?",
+				"a": "Des pages de Google : le guide Android pour les développeurs sur les niveaux d'API cible et les articles d'aide de la Play Console. Chaque règle indique sa source et la date de sa vérification, et le jeu de règles est revu à la main quand Google le modifie. SDKDue n'affiche jamais un niveau ou une date que Google n'a pas publiés."
+			},
+			"googleAccess": {
+				"q": "SDKDue se connecte-t-il à mon compte Google Play ?",
+				"a": "Non. SDKDue ne demande jamais d'accès à la Play Console ni à un compte Google. Vous saisissez les niveaux d'API cible à la main, les importez depuis un fichier CSV ou les envoyez depuis votre CI via l'API de SDKDue avec une clé d'API après chaque version."
+			},
+			"extensions": {
+				"q": "SDKDue gère-t-il les prolongations et les exemptions ?",
+				"a": "Il les enregistre. Les prolongations se demandent dans la Play Console depuis l'avertissement de règlement, et aucune API de Google ne les expose : vous saisissez la demande, l'accord et sa date de fin, puis vous les confirmez. Une exemption confirmée, pour une app réservée à une seule organisation, apparaît comme exemptée. SDKDue ne demande jamais de prolongation à votre place."
+			},
+			"affiliation": {
+				"q": "SDKDue est-il affilié à Google ?",
+				"a": "Non. SDKDue est un outil indépendant. Il n'est ni affilié à Google, ni approuvé ou parrainé par Google, et il ne peut rien changer à ce que Google Play décide pour vos apps."
+			}
+		}
+	},
+	"final": {
+		"title": "Sachez quelles fiches demandent du travail avant la prochaine échéance",
+		"body": "Réunissez chaque fiche, format d'appareil et responsable dans un registre, ou essayez d'abord la vérification d'échéance sans compte.",
+		"signUp": "Créer un compte gratuit",
+		"check": "Vérifier vos apps"
+	},
+	"nav": {
+		"start": "Commencer gratuitement",
+		"deadlineCheck": "Vérifier une échéance",
+		"requirements": "Exigences",
+		"signIn": "Se connecter",
+		"openMenu": "Ouvrir le menu",
+		"closeMenu": "Fermer le menu",
+		"language": "Langue",
+		"home": "Accueil SDKDue",
+		"guide": "Guide pratique"
+	},
+	"footer": {
+		"productHeading": "Produit",
+		"requirementsHeading": "Exigences",
+		"legalHeading": "Mentions légales",
+		"product": {
+			"deadlineCheck": "Vérifier une échéance",
+			"requirements": "Exigences par format d'appareil",
+			"guide": "Guide pratique"
+		},
+		"legal": {
+			"terms": "Conditions d'utilisation",
+			"privacy": "Politique de confidentialité",
+			"cookies": "Politique relative aux cookies",
+			"contact": "Contact"
+		},
+		"tagline": "Les échéances d'API cible pour les portefeuilles d'applications Google Play.",
+		"nonAffiliation": "SDKDue n'est pas affilié à Google, ni approuvé ou sponsorisé par Google. Google Play et Android sont des marques de Google LLC.",
+		"confirmation": "Les informations sur les applications, les valeurs de SDK cible et l'état des prorogations reposent sur ce que vous saisissez et confirmez. SDKDue ne lit pas votre Play Console.",
+		"copyright": "© {{year}} SDKDue"
+	}
+}

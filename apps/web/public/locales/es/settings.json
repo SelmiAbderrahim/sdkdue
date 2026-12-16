@@ -1,0 +1,125 @@
+{
+	"developerAccounts": {
+		"title": "Cuentas de desarrollador",
+		"description": "Agrupa las fichas según la cuenta de desarrollador de Play Console que las publica. Cada ficha puede llevar una.",
+		"add": "Añadir cuenta de desarrollador",
+		"empty": "Aún no hay cuentas de desarrollador.",
+		"loadError": "No se pudieron cargar las cuentas de desarrollador.",
+		"importHint": "Una importación CSV también crea las cuentas de desarrollador nombradas en su columna",
+		"importLink": "Importar fichas",
+		"created": "Cuenta de desarrollador añadida",
+		"saved": "Cuenta de desarrollador guardada",
+		"saveError": "No se pudo guardar la cuenta de desarrollador. Tus cambios siguen aquí",
+		"table": {
+			"caption": "Cuentas de desarrollador y número de fichas que usan cada una",
+			"name": "Cuenta",
+			"listings": "Fichas",
+			"actions": "Gestionar"
+		},
+		"remove": {
+			"title": "¿Quitar esta cuenta de desarrollador?",
+			"action": "Quitar",
+			"actionFor": "Quitar {{name}}",
+			"description_one": "«{{name}}» la usa {{count}} ficha. La ficha sigue en tu cartera sin cuenta de desarrollador y su historial registra el cambio.",
+			"description_many": "«{{name}}» la usan {{count}} fichas. Las fichas siguen en tu cartera sin cuenta de desarrollador y el historial de cada ficha registra el cambio.",
+			"description_other": "«{{name}}» la usan {{count}} fichas. Las fichas siguen en tu cartera sin cuenta de desarrollador y el historial de cada ficha registra el cambio.",
+			"descriptionUnused": "Ninguna ficha usa «{{name}}». Quitarla no cambia ninguna ficha.",
+			"done": "Cuenta de desarrollador quitada",
+			"error": "No se pudo quitar la cuenta de desarrollador"
+		},
+		"form": {
+			"addTitle": "Añadir una cuenta de desarrollador",
+			"editTitle": "Editar cuenta de desarrollador",
+			"description": "Usa el nombre con el que tu equipo conoce esta cuenta de Play Console.",
+			"label": "Nombre de la cuenta",
+			"playId": "ID de desarrollador de Play",
+			"playIdHint": "El número que Play Console muestra como ID de desarrollador: solo cifras, como máximo {{max}}. Se guarda como referencia.",
+			"create": "Añadir cuenta",
+			"save": "Guardar cuenta",
+			"saving": "Guardando…",
+			"playIdInvalid": "Usa solo cifras, como máximo {{max}}, tal como aparece el ID de desarrollador en Play Console."
+		},
+		"edit": "Editar",
+		"editFor": "Editar {{name}}",
+		"invalidPlayId": "Este ID de desarrollador no es válido. Edita la cuenta para corregirlo o quitarlo.",
+		"listingsFor_one": "Mostrar la {{count}} ficha de {{name}} en la cartera",
+		"listingsFor_many": "Mostrar las {{count}} fichas de {{name}} en la cartera",
+		"listingsFor_other": "Mostrar las {{count}} fichas de {{name}} en la cartera"
+	},
+	"reminders": {
+		"title": "Ajustes de recordatorios",
+		"description": "SDKDue te avisa antes de la fecha determinante de cada ficha (la de la próxima regla que debe cumplir), el mismo día y después, mientras la ficha siga con retraso.",
+		"channels": "Elegir adónde van los recordatorios",
+		"loadError": "No se pudieron cargar los ajustes de recordatorios.",
+		"enabled": "Enviar recordatorios",
+		"enabledHint": "Si está desactivado, no se envía ningún recordatorio para ninguna ficha.",
+		"schedule": "Los recordatorios se envían a las {{time}} en la zona horaria de tu cuenta, {{zone}}.",
+		"ownerEmail": "Enviar también un correo al responsable de cada ficha",
+		"ownerEmailHint": "El correo del responsable indicado en una ficha recibe el mismo recordatorio que tus canales.",
+		"saving": "Guardando…",
+		"unsaved": "Cambios sin guardar",
+		"saved": "Ajustes de recordatorios guardados",
+		"saveError": "No se pudieron guardar los ajustes de recordatorios. Tus cambios siguen aquí",
+		"stages": {
+			"legend": "Cuándo recordar",
+			"hint": "Días antes de la fecha determinante, de {{min}} a {{max}}; como máximo {{limit}} recordatorios por fecha.",
+			"chip_one": "{{count}} día antes",
+			"chip_many": "{{count}} días antes",
+			"chip_other": "{{count}} días antes",
+			"remove_one": "Quitar el recordatorio de {{count}} día antes",
+			"remove_many": "Quitar el recordatorio de {{count}} días antes",
+			"remove_other": "Quitar el recordatorio de {{count}} días antes",
+			"empty": "No queda ninguna etapa de recordatorio. Añade al menos una.",
+			"addLabel": "Días antes de la fecha",
+			"add": "Añadir recordatorio",
+			"restore": "Usar las etapas predeterminadas",
+			"errorRange": "Escribe un número entero de días entre {{min}} y {{max}}.",
+			"errorDuplicate": "Este recordatorio ya está en la lista.",
+			"errorFull": "Puedes tener como máximo {{limit}} recordatorios. Quita uno primero.",
+			"errorNone": "Mantén al menos una etapa de recordatorio.",
+			"dayOf": "El mismo día",
+			"dayOfHint": "Siempre se envía un recordatorio el mismo día de la fecha."
+		},
+		"owners": {
+			"title": "Responsables de las fichas",
+			"description": "Un responsable recibe recordatorios de sus fichas solo después de confirmar su dirección con un enlace de un solo uso. Activa también arriba el envío al responsable de cada ficha.",
+			"empty": "Ninguna ficha tiene todavía correo de responsable. Añade uno en una ficha para verlo aquí.",
+			"loadError": "No se pudieron cargar las direcciones de responsables.",
+			"listings": "Fichas: {{listings}}",
+			"state": {
+				"unconfirmed": "Sin confirmar",
+				"pending": "Enlace enviado",
+				"confirmed": "Confirmada"
+			},
+			"when": {
+				"sent": "Enviado el {{date}}",
+				"confirmed": "Confirmada el {{date}}"
+			},
+			"send": "Enviar enlace de confirmación",
+			"resend": "Reenviar el enlace",
+			"sent": "Enlace de confirmación enviado. Los recordatorios empiezan cuando el responsable confirme",
+			"sendError": "No se pudo enviar el enlace de confirmación",
+			"remove": "Quitar la confirmación",
+			"removeTitle": "¿Dejar de enviar recordatorios a este responsable?",
+			"removeBody": "El responsable deja de recibir recordatorios. Para volver a recibirlos, confirma un enlace nuevo.",
+			"removed": "Confirmación quitada",
+			"removeError": "No se pudo quitar la confirmación"
+		},
+		"sample": {
+			"title": "Enviarme un ejemplo",
+			"description": "Un correo a la dirección de tu cuenta con la situación de hoy, tal como la mostraría un recordatorio. No se registra nada como enviado.",
+			"action": "Enviar ejemplo",
+			"sent": "Ejemplo enviado a la dirección de tu cuenta",
+			"logged": "El envío de correo no está disponible en este momento, así que la muestra no se entregó. Inténtalo más tarde",
+			"error": "No se pudo enviar el ejemplo"
+		},
+		"overdue": {
+			"legend": "Después de la fecha",
+			"switch": "Seguir recordando mientras una ficha esté con retraso",
+			"hint": "Las fichas con retraso se recuerdan de nuevo con este intervalo hasta que se corrijan, durante un máximo de {{days}} días después de su fecha.",
+			"every": "Recordar cada (días)",
+			"range": "Un número entero de días de {{min}} a {{max}}.",
+			"errorRange": "Introduce un número entero de días de {{min}} a {{max}}."
+		}
+	}
+}

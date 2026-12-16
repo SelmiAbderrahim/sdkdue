@@ -1,0 +1,50 @@
+/*
+ * API documentation page only. Loaded with the page's own chunk, so none of it weighs on the
+ * first load; tokens only, logical properties, no motion.
+ */
+
+/* Table of contents beside the reference on wide screens; above it (as a jump menu) below 1024 px. */
+.api-docs-layout { display: grid; gap: 2rem; }
+.api-docs-layout > .api-docs-main { display: flex; min-width: 0; flex-direction: column; gap: 2rem; }
+.api-docs-toc { display: none; }
+.api-docs-jump { display: flex; flex-direction: column; gap: .5rem; }
+@media (min-width: 1024px) {
+	.api-docs-layout { grid-template-columns: minmax(0, 1fr) 15rem; align-items: start; }
+	.api-docs-layout > .api-docs-main { grid-column: 1; grid-row: 1; }
+	.api-docs-toc {
+		display: flex; flex-direction: column; gap: .25rem; grid-column: 2; grid-row: 1;
+		position: sticky; inset-block-start: calc(var(--header-height, 3.5rem) + 1rem);
+		max-block-size: calc(100dvh - var(--header-height, 3.5rem) - 2rem); overflow-y: auto;
+		border-inline-start: 1px solid hsl(var(--border)); padding-inline-start: 1rem;
+	}
+	.api-docs-jump { display: none; }
+}
+.api-docs-toc a {
+	display: flex; min-block-size: 2.75rem; align-items: center; border-radius: var(--control-radius, 4px);
+	padding-inline: .5rem; font-size: .875rem; color: hsl(var(--muted-foreground));
+	transition: color 150ms, background-color 150ms; overflow-wrap: anywhere;
+}
+.api-docs-toc a:hover { background: hsl(var(--muted)); color: hsl(var(--foreground)); }
+
+/* Each section opens below the sticky header; its heading carries a link to itself. */
+.api-docs-section { scroll-margin-block-start: calc(var(--header-height, 3.5rem) + 1rem); }
+.api-docs-heading { display: flex; min-width: 0; flex-wrap: wrap; align-items: center; gap: .25rem .5rem; }
+.api-docs-anchor {
+	display: inline-flex; min-block-size: 2.75rem; min-inline-size: 2.75rem; align-items: center; justify-content: center;
+	border-radius: var(--control-radius, 4px); color: hsl(var(--muted-foreground)); transition: color 150ms, background-color 150ms;
+}
+.api-docs-anchor:hover { background: hsl(var(--muted)); color: hsl(var(--foreground)); }
+
+/* Accepted values: one chip each. */
+.api-docs-values { display: flex; flex-wrap: wrap; gap: .375rem; margin-block-start: .25rem; }
+.api-docs-values code {
+	display: inline-block; border: 1px solid hsl(var(--border)); border-radius: var(--chip-radius, 3px);
+	background: hsl(var(--muted)); padding: .125rem .375rem; font-size: .75rem; color: hsl(var(--foreground));
+}
+
+/* Below 640 px the parameter, field and error tables are stacked definition lists. */
+.api-docs-stack { border: 1px solid hsl(var(--border)); border-radius: var(--radius); background: hsl(var(--card)); font-size: .875rem; }
+.api-docs-stack > div { display: grid; gap: .25rem; padding: .75rem .875rem; }
+.api-docs-stack > div + div { border-block-start: 1px solid hsl(var(--border)); }
+.api-docs-stack dt { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem; font-weight: 500; }
+.api-docs-stack-caption { padding: .75rem .875rem 0; font-weight: 600; }

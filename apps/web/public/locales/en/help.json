@@ -1,0 +1,159 @@
+{
+	"index": {
+		"description": "How SDKDue works out each status and date, and how to give it your data.",
+		"topicsHeading": "Topics",
+		"filterLabel": "Filter topics",
+		"noMatch": "No topic matches this filter.",
+		"clearFilter": "Clear filter",
+		"results_one": "{{count}} topic",
+		"results_other": "{{count}} topics",
+		"summary": {
+			"statuses": "The seven statuses, what each one means and what to do about it.",
+			"rules": "Where each governing date comes from, rule versions and cycles Google has not published.",
+			"csv": "Every column of an import file, what it means and the format it takes.",
+			"ci": "Report the target API and version code of each release from your build pipeline.",
+			"reminders": "When reminders are sent, to whom, and how to change the stages.",
+			"extensions": "Record more time Google granted, what counts and the window each rule allows.",
+			"evidence": "Links and notes that show how a form factor was upgraded.",
+			"exemptions": "Claim and confirm that a listing does not need to meet the rules."
+		}
+	},
+	"back": "All help topics",
+	"statuses": {
+		"intro": "Each form factor of a listing gets one status, worked out from the target API of its latest production bundle and the Google Play rules in force.",
+		"precedence": "For one form factor, when more than one status applies, the first one in this list wins.",
+		"status": "Status",
+		"meaning": "What it means",
+		"next": "What to do",
+		"provisional": "A provisional rule, for a cycle Google has not published yet, never makes a listing overdue, extended or update blocked. It only adds a note about the next cycle.",
+		"confirmation": "Exempt and extended rely on your confirmation: Google Play does not report them to SDKDue, so the screen says when a status depends on what you entered.",
+		"listingOrder": "A listing shows the worst status of its form factors, in this order:",
+		"listingOrderWhy": "A real deadline comes before Unverified, so entering something you have not confirmed yet never makes a listing look calmer. A form factor that is unverified only because a claim is not confirmed (an exemption or an approved extension), or because an extension's end date is outside the window Google allows, counts with the status it would have without that claim. The listing then shows, for example, “Overdue · 1 item needs confirmation”."
+	},
+	"rules": {
+		"intro": "Every governing date comes from a published Google Play target API rule. Each rule carries the page it comes from and the day it was last checked, and every status, reminder and export names the rule version it used.",
+		"levels": "A rule has two levels: the one new apps and updates must target, and the one existing apps must target to stay visible to new users on newer Android versions.",
+		"versions": "When Google changes a rule, SDKDue adds a new version instead of changing the old one, so an earlier export still names the version it was made with.",
+		"provisional": "When Google has not published the next cycle, SDKDue says exactly that and shows no level or date. A provisional cycle appears only as a note and never changes a status.",
+		"disagree": "Where Google's own pages disagree, the rule's note says so and SDKDue uses the stricter reading.",
+		"extensions": "Extensions are requested in Play Console. No Google API reports them, so you enter and confirm them here; an approved extension moves the governing date to its end.",
+		"tableHeading": "Rules in force",
+		"formFactor": "Form factor",
+		"rule": "Rule",
+		"updateMin": "New apps and updates",
+		"existingMin": "Existing apps",
+		"dates": "Dates",
+		"effective": "Effective",
+		"extensionUntil": "Extension until",
+		"source": "Source",
+		"sourceLink": "Google Play page",
+		"checked": "Checked {{date}}",
+		"notPublished": "Not published",
+		"note": "Note recorded with the rule (in English):",
+		"states": {
+			"published": "Published",
+			"provisional": "Provisional",
+			"retired": "Retired"
+		},
+		"empty": "No rule is published yet.",
+		"loadError": "The rules could not load. Retry to try again.",
+		"levelsCaption": "Levels are Android API levels. Dates are calendar days."
+	},
+	"csv": {
+		"intro": "An import file is a UTF-8 CSV file with a header row. Columns can come in any order; the two marked Yes under Required must be present. Each row describes one form factor of one listing, so a listing with two form factors takes two rows.",
+		"limits": "Up to {{rows}} rows and {{size}} per file.",
+		"emptyCell": "An empty cell leaves the saved value as it is.",
+		"planLimit": "New listings count against the account's listing limit. The preview shows the rows that would go past it, and they are not imported.",
+		"template": "The import page offers a template with every column and one example row.",
+		"importLink": "Open the import page",
+		"column": "Column",
+		"required": "Required",
+		"meaning": "What it means",
+		"format": "Format",
+		"requiredValues": {
+			"yes": "Yes",
+			"new": "For a new listing",
+			"no": "No"
+		},
+		"formats": {
+			"packageName": "Segments separated by dots, each starting with a letter.",
+			"text_one": "Text, up to {{count}} character.",
+			"text_other": "Text, up to {{count}} characters.",
+			"email": "An email address.",
+			"oneOf": "One of: {{values}}",
+			"whole": "A whole number from {{min}} to {{max}}.",
+			"date": "A date written as {{pattern}}."
+		},
+		"columns": {
+			"package_name": "The app's Android package name, as in Google Play.",
+			"title": "The listing's name in SDKDue.",
+			"client": "The client the app belongs to.",
+			"owner": "The person responsible for the listing.",
+			"owner_email": "The owner's email address, used when reminders also go to owners.",
+			"developer_account": "The Play Console developer account. A new name adds the account.",
+			"form_factor": "The form factor this row describes.",
+			"target_sdk": "The target API level the latest production bundle declares.",
+			"version_code": "The version code of that bundle.",
+			"version_name": "The version name of that bundle.",
+			"bundle_date": "The day that bundle went to production. A day that has not begun anywhere yet is refused.",
+			"extension_state": "The state of an extension requested in Play Console for the current rule.",
+			"extension_until": "The day an approved extension ends. Required when the state is approved, and must lie between the rule’s effective date and the last day Google allows extensions for it.",
+			"exempt": "Whether the app is private to one organisation and distributed internally only. A file only claims this: the exemption counts once you confirm it on the listing.",
+			"note": "A note about the listing.",
+			"exempt_reason": "Why the app is exempt, for example who uses it. Only with exempt set to yes; a changed reason needs a new confirmation."
+		},
+		"claims": "A file can claim an exemption or an approved extension, never confirm one. Until you confirm it on the listing, the target shows as unverified. Changing a claim in a file drops its earlier confirmation. Whether Play Console showed a policy warning is answered on the listing only."
+	},
+	"ci": {
+		"intro": "Your build pipeline can tell SDKDue the target API and version code of each release, so statuses and reminders follow your releases without anyone typing them in.",
+		"needs": "This needs an API key with full access.",
+		"docsLink": "API documentation",
+		"keysLink": "API keys"
+	},
+	"reminders": {
+		"governing": "The governing date of a form factor is the effective date of a published rule it does not meet yet, or the end of an approved extension.",
+		"stagesIntro": "By default SDKDue reminds you at these points before each governing date, and always on the date itself:",
+		"stage_one": "{{count}} day before",
+		"stage_other": "{{count}} days before",
+		"change": "You can change the stages, switch reminders off, and choose whether each listing's owner is emailed too.",
+		"when": "Each stage is sent once, on the first run at or after {{time}} in your account time zone ({{zone}}) on that day.",
+		"grouped": "You get one message per channel and run. It lists every listing that reached a stage, grouped by client, never one message per listing.",
+		"missed": "If a stage was missed and a later one has already been reached, only the later one is sent.",
+		"channels": "Messages go to your account address and to every channel that is switched on: extra email recipients, Slack, Discord, Telegram and webhooks.",
+		"recipients": "Extra email recipients receive nothing until they confirm through the link SDKDue sends them.",
+		"owner": "With owner emails switched on, each listing's owner address also receives the reminders for that listing.",
+		"settingsLink": "Reminder settings",
+		"channelsLink": "Channels",
+		"dayOf": "On the date",
+		"after": "After the date, a listing that is still overdue is reminded again every {{every}} days by default (you can choose from {{min}} to {{max}}, or switch it off), until it is fixed or for {{age}} days after its date. Only the latest of these reminders is sent; missed ones are not caught up.",
+		"none": "Update blocked, exempt and compliant listings, and form factors without a target API, get no reminders. A listing that only counts as overdue until a claim is confirmed is reminded as overdue."
+	},
+	"extensions": {
+		"intro": "When a form factor cannot reach the required API level in time, you can ask Google for more time in the Play Console. SDKDue records the request and Google's answer on the listing; it never asks Google itself.",
+		"statesIntro": "An extension is in one of these states:",
+		"confirm": "SDKDue cannot see the Play Console, so an approval counts only when a person confirms it and enters the date it runs until. Until then the form factor shows as {{status}}.",
+		"cycle": "An extension belongs to the rule cycle it was requested for. It covers that cycle and earlier ones, and a new version of the same rule keeps it.",
+		"windowIntro": "Google allows extensions only up to a set date in each cycle. An approval whose end date is outside that window does not count. The windows of the rules in force:",
+		"window": "{{formFactor}}, rule {{cycle}}: until {{date}}",
+		"claims": "A CSV file or the API can record a request or an approval, never confirm one.",
+		"where": "Record extensions on a listing's Extensions tab. Every change is kept in its History."
+	},
+	"evidence": {
+		"intro": "Upgrade evidence shows a client or an auditor how a form factor was brought up to the required API level. SDKDue keeps links and notes, never files.",
+		"kindsIntro": "Each entry has a kind:",
+		"links": "A link must start with https://. A note holds up to {{max}} characters.",
+		"scope": "An entry belongs to the whole listing or to one of its form factors.",
+		"raise": "An entry for one form factor can record that form factor's new target API in one step. Nothing changes until you select it.",
+		"register": "The exception register shows the latest entry of each listing.",
+		"where": "Add evidence on a listing's Evidence tab."
+	},
+	"exemptions": {
+		"intro": "Google Play's target API rules do not apply to every app, for example a private app distributed within one organisation only. SDKDue calls this an exemption.",
+		"claim": "Marking a listing exempt is a claim. With the claim alone, its form factors show as {{status}}.",
+		"confirm": "Confirm the exemption and SDKDue records who confirmed it and when. The listing then shows as {{status}} and gets no reminders.",
+		"change": "Changing a claim later drops its confirmation, so it is confirmed again.",
+		"reason": "Write why the rules do not apply: the reason appears in the exception register.",
+		"claims": "A CSV file (the exempt and exempt_reason columns) or the API can claim an exemption, never confirm one.",
+		"register": "The register's footer says which rows rely on your own confirmation."
+	}
+}

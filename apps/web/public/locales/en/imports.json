@@ -1,0 +1,106 @@
+{
+	"page": {
+		"title": "Import listings from CSV",
+		"description": "Add or update many listings at once. Preview the file first: nothing changes until you apply it."
+	},
+	"template": {
+		"heading": "Start from the template",
+		"body": "The template has every column SDKDue reads and one example row. In your file, an empty cell keeps the value already stored.",
+		"download": "Download the template",
+		"error": "The template could not be downloaded. Try again"
+	},
+	"file": {
+		"heading": "Add your file",
+		"limits": "Up to {{size}} MB and {{rows}} rows, with the column names in the first row.",
+		"upload": "Choose a CSV file",
+		"chosen": "Loaded: {{name}}",
+		"pasteLabel": "Or paste the CSV text",
+		"notCsv": "Choose a file whose name ends in .csv.",
+		"tooLarge": "The file is larger than {{size}} MB. Split it and import each part.",
+		"readError": "The file could not be read. Try again, or paste its text.",
+		"required": "Choose a CSV file or paste CSV text.",
+		"drop": "or drop it here"
+	},
+	"preview": {
+		"action": "Preview",
+		"running": "Checking the file…",
+		"again": "Preview again",
+		"errorTitle": "The file cannot be imported",
+		"error": "The file could not be checked. Try again.",
+		"heading": "Preview",
+		"description": "Nothing has changed yet. Check each row, then apply.",
+		"accounts_one": "Applying also creates {{count}} developer account:",
+		"accounts_other": "Applying also creates {{count}} developer accounts:",
+		"stale": "The text changed after the preview. Preview it again before you apply it.",
+		"expired": "This preview expired at {{time}}. Preview the file again to apply it.",
+		"validUntil": "This preview can be applied until {{time}}."
+	},
+	"counts": {
+		"create": "To create",
+		"update": "To update",
+		"unchanged": "Unchanged",
+		"error": "With errors",
+		"over_limit": "Over the listing limit"
+	},
+	"table": {
+		"caption": "Rows of the file",
+		"onlyErrors": "Only rows with errors",
+		"line": "Line",
+		"package": "Package",
+		"formFactor": "Form factor",
+		"action": "Result",
+		"details": "Changes or problems",
+		"onlyOverLimit": "Only rows over the listing limit"
+	},
+	"action": {
+		"create": "Create",
+		"update": "Update",
+		"unchanged": "Unchanged",
+		"error": "Not imported",
+		"over_limit": "Over the listing limit"
+	},
+	"limit": {
+		"title": "Some rows go past the account's listing limit",
+		"body_one": "An account holds up to {{limit}} listings, archived ones included, and {{active}} is in use. The rows that fit are applied; the rows that would add more are skipped. Delete listings you no longer need to import the rest.",
+		"body_other": "An account holds up to {{limit}} listings, archived ones included, and {{active}} are in use. The rows that fit are applied; the rows that would add more are skipped. Delete listings you no longer need to import the rest.",
+		"rows_one": "{{rows}} row is over the limit, on line:",
+		"rows_other": "{{rows}} rows are over the limit, on lines:"
+	},
+	"apply": {
+		"action_one": "Apply {{count}} row",
+		"action_other": "Apply {{count}} rows",
+		"running": "Applying…",
+		"conflictTitle": "Your portfolio changed",
+		"conflict": "Your portfolio changed after this preview, so the result could differ. Preview the file again, then apply it.",
+		"error": "The import could not be applied"
+	},
+	"blocked": {
+		"lines": "Lines with errors:",
+		"nothing": "Every row already matches your portfolio. There is nothing to apply.",
+		"onlyErrors_one": "{{count}} row has an error and no other row creates or updates a listing. Fix the file and preview again.",
+		"onlyErrors_other": "{{count}} rows have errors and no other row creates or updates a listing. Fix the file and preview again.",
+		"overLimit_one": "{{count}} row would add a listing past the listing limit, and no other row creates or updates a listing. Delete listings you no longer need, then preview again.",
+		"overLimit_other": "{{count}} rows would add listings past the listing limit, and no other row creates or updates a listing. Delete listings you no longer need, then preview again."
+	},
+	"partial": {
+		"skipped_one": "{{count}} row has an error and will be skipped: it will not be imported. Applying imports the other rows.",
+		"skipped_other": "{{count}} rows have errors and will be skipped: they will not be imported. Applying imports the other rows.",
+		"overLimit_one": "{{count}} row would add a listing past the listing limit and will be skipped, on line:",
+		"overLimit_other": "{{count}} rows would add listings past the listing limit and will be skipped, on lines:"
+	},
+	"result": {
+		"heading": "Import applied",
+		"body": "The rows were written to your portfolio. Each listing's history records the import.",
+		"accounts_one": "{{count}} developer account was created:",
+		"accounts_other": "{{count}} developer accounts were created:",
+		"open": "Open the portfolio",
+		"again": "Import another file"
+	},
+	"countsApplied": {
+		"create": "Created",
+		"update": "Updated",
+		"unchanged": "Unchanged",
+		"error": "Skipped with errors",
+		"over_limit": "Skipped, over the listing limit"
+	}
+}

@@ -1,0 +1,57 @@
+# Standby copy of the new server + web images, used only by `make deploy`
+# (scripts/deploy.sh). It serves the site while the primary `sdkdue-*` containers
+# are recreated, so the host nginx never points at a container that is stopping or
+# still running its startup migrations (the old 502 window).
+#
+# Started as its own Compose project (`-p sdkdue-standby`) on its own network, so the
+# standby web's `server:4000` resolves to the standby server and the primary network
+# never sees a second `server`. Postgres joins that network (alias `postgres`) for the
+# length of the deploy; the script connects and disconnects it.
+#
+# Environment, env_file and mounts come from docker-compose.yml through `extends`, so
+# the two can never drift. Only names, ports, images and networks differ.
+name: sdkdue-standby
+
+services:
+  server:
+    extends:
+      file: docker-compose.yml
+      service: server
+    image: ${SDKDUE_SERVER_IMAGE:?set by scripts/deploy.sh}
+    build: !reset null
+    container_name: sdkdue-server-standby
+    depends_on: !reset []
+    # A deploy that is torn down must stay down.
+    restart: "no"
+    ports: !override
+      - "${STANDBY_SERVER_PORT:-127.0.0.1:4621}:4000"
+    networks:
+      - standby
+
+  web:
+    extends:
+      file: docker-compose.yml
+      service: web
+    image: ${SDKDUE_WEB_IMAGE:?set by scripts/deploy.sh}
+    build: !reset null
+    container_name: sdkdue-web-standby
+    depends_on:
+      - server
+    restart: "no"
+    ports: !override
+      - "${STANDBY_WEB_PORT:-127.0.0.1:3621}:80"
+    volumes: !override
+      # Shared with the primary: hashed assets stay available to tabs opened on any version.
+      - web_assets:/var/cache/sdkdue
+    networks:
+      - standby
+
+networks:
+  standby:
+    name: sdkdue-standby
+    external: true
+
+volumes:
+  web_assets:
+    name: sdkdue_web_assets
+    external: true

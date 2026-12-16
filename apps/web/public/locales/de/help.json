@@ -1,0 +1,159 @@
+{
+	"index": {
+		"description": "Wie SDKDue jeden Status und jedes Datum ermittelt und wie Sie Ihre Daten übergeben.",
+		"topicsHeading": "Themen",
+		"filterLabel": "Themen filtern",
+		"noMatch": "Kein Thema passt zu diesem Filter.",
+		"clearFilter": "Filter löschen",
+		"results_one": "{{count}} Thema",
+		"results_other": "{{count}} Themen",
+		"summary": {
+			"statuses": "Die sieben Status, was jeder bedeutet und was zu tun ist.",
+			"rules": "Woher jedes maßgebliche Datum stammt, Regelversionen und Zyklen, die Google noch nicht veröffentlicht hat.",
+			"csv": "Jede Spalte einer Importdatei, ihre Bedeutung und ihr Format.",
+			"ci": "Melden Sie die Ziel-API und den Versionscode jedes Releases aus Ihrer Build-Pipeline.",
+			"reminders": "Wann Erinnerungen gesendet werden, an wen und wie Sie die Stufen ändern.",
+			"extensions": "Von Google gewährte Zeit erfassen, was zählt und welches Zeitfenster jede Regel erlaubt.",
+			"evidence": "Links und Notizen, die zeigen, wie ein Formfaktor aktualisiert wurde.",
+			"exemptions": "Angeben und bestätigen, dass ein Eintrag die Regeln nicht erfüllen muss."
+		}
+	},
+	"back": "Alle Hilfethemen",
+	"statuses": {
+		"intro": "Jeder Formfaktor eines Eintrags erhält einen Status, ermittelt aus der Ziel-API seines letzten Produktions-Bundles und den geltenden Regeln von Google Play.",
+		"precedence": "Für einen Formfaktor gilt bei mehreren zutreffenden Status der erste in dieser Liste.",
+		"status": "Status",
+		"meaning": "Bedeutung",
+		"next": "Was zu tun ist",
+		"provisional": "Eine vorläufige Regel für einen Zyklus, den Google noch nicht veröffentlicht hat, macht einen Eintrag nie „Überfällig“, „Verlängert“ oder „Update blockiert“. Sie fügt nur einen Hinweis zum nächsten Zyklus hinzu.",
+		"confirmation": "„Ausgenommen“ und „Verlängert“ beruhen auf Ihrer Bestätigung: Google Play meldet sie SDKDue nicht, daher zeigt die Ansicht an, wenn ein Status von Ihren Angaben abhängt.",
+		"listingOrder": "Ein Eintrag zeigt den schlechtesten Status seiner Formfaktoren, in dieser Reihenfolge:",
+		"listingOrderWhy": "Eine echte Frist steht vor „Unbestätigt“: Wenn Sie etwas eintragen, das Sie noch nicht bestätigt haben, wirkt ein Eintrag dadurch nie weniger dringend. Ein Formfaktor, der nur unbestätigt ist, weil eine Angabe nicht bestätigt ist (eine Ausnahme oder eine genehmigte Verlängerung) oder weil das Ende einer Verlängerung außerhalb des von Google erlaubten Zeitraums liegt, zählt mit dem Status, den er ohne diese Angabe hätte. Der Eintrag zeigt dann zum Beispiel „Überfällig · 1 Angabe muss bestätigt werden“."
+	},
+	"rules": {
+		"intro": "Jedes maßgebliche Datum stammt aus einer veröffentlichten Ziel-API-Regel von Google Play. Jede Regel nennt die Seite, aus der sie stammt, und den Tag ihrer letzten Prüfung, und jeder Status, jede Erinnerung und jeder Export nennt die verwendete Regelversion.",
+		"levels": "Eine Regel hat zwei Stufen: die, auf die neue Apps und Updates abzielen müssen, und die, auf die bestehende Apps abzielen müssen, um für neue Nutzer auf neueren Android-Versionen sichtbar zu bleiben.",
+		"versions": "Ändert Google eine Regel, legt SDKDue eine neue Version an, statt die alte zu ändern. So nennt ein früherer Export weiterhin die Version, mit der er erstellt wurde.",
+		"provisional": "Hat Google den nächsten Zyklus noch nicht veröffentlicht, sagt SDKDue genau das und zeigt weder Stufe noch Datum. Ein vorläufiger Zyklus erscheint nur als Hinweis und ändert nie einen Status.",
+		"disagree": "Widersprechen sich Googles eigene Seiten, sagt der Hinweis der Regel das, und SDKDue verwendet die strengere Lesart.",
+		"extensions": "Verlängerungen werden in der Play Console beantragt. Keine Google-API meldet sie, daher tragen Sie sie hier ein und bestätigen sie; eine genehmigte Verlängerung verschiebt das maßgebliche Datum auf ihr Ende.",
+		"tableHeading": "Geltende Regeln",
+		"formFactor": "Formfaktor",
+		"rule": "Regel",
+		"updateMin": "Neue Apps und Updates",
+		"existingMin": "Bestehende Apps",
+		"dates": "Daten",
+		"effective": "Gilt ab",
+		"extensionUntil": "Verlängerung bis",
+		"source": "Quelle",
+		"sourceLink": "Seite bei Google Play",
+		"checked": "Geprüft am {{date}}",
+		"notPublished": "Nicht veröffentlicht",
+		"note": "Mit der Regel erfasster Hinweis (auf Englisch):",
+		"states": {
+			"published": "Veröffentlicht",
+			"provisional": "Vorläufig",
+			"retired": "Außer Kraft"
+		},
+		"empty": "Es ist noch keine Regel veröffentlicht.",
+		"loadError": "Die Regeln konnten nicht geladen werden. Versuchen Sie es erneut.",
+		"levelsCaption": "Stufen sind Android-API-Level. Daten sind Kalendertage."
+	},
+	"csv": {
+		"intro": "Eine Importdatei ist eine CSV-Datei in UTF-8 mit einer Kopfzeile. Die Spalten können in beliebiger Reihenfolge stehen; die beiden, die unter „Erforderlich“ mit „Ja“ markiert sind, müssen vorhanden sein. Jede Zeile beschreibt einen Formfaktor eines Eintrags, ein Eintrag mit zwei Formfaktoren braucht also zwei Zeilen.",
+		"limits": "Bis zu {{rows}} Zeilen und {{size}} pro Datei.",
+		"emptyCell": "Eine leere Zelle lässt den gespeicherten Wert unverändert.",
+		"planLimit": "Neue Einträge zählen zum Eintragslimit des Kontos. Die Vorschau zeigt die Zeilen, die es überschreiten würden, und diese werden nicht importiert.",
+		"template": "Die Importseite bietet eine Vorlage mit jeder Spalte und einer Beispielzeile.",
+		"importLink": "Importseite öffnen",
+		"column": "Spalte",
+		"required": "Erforderlich",
+		"meaning": "Bedeutung",
+		"format": "Erwartetes Format",
+		"requiredValues": {
+			"yes": "Ja",
+			"new": "Für einen neuen Eintrag",
+			"no": "Nein"
+		},
+		"formats": {
+			"packageName": "Durch Punkte getrennte Teile, die jeweils mit einem Buchstaben beginnen.",
+			"text_one": "Text, bis zu {{count}} Zeichen.",
+			"text_other": "Text, bis zu {{count}} Zeichen.",
+			"email": "Eine E-Mail-Adresse.",
+			"oneOf": "Einer dieser Werte: {{values}}",
+			"whole": "Eine ganze Zahl von {{min}} bis {{max}}.",
+			"date": "Ein Datum im Format {{pattern}}."
+		},
+		"columns": {
+			"package_name": "Der Android-Paketname der App, wie bei Google Play.",
+			"title": "Der Name des Eintrags in SDKDue.",
+			"client": "Der Kunde, zu dem die App gehört.",
+			"owner": "Die für den Eintrag verantwortliche Person.",
+			"owner_email": "Die E-Mail-Adresse der verantwortlichen Person, verwendet, wenn Erinnerungen auch an die Verantwortlichen gehen.",
+			"developer_account": "Das Entwicklerkonto in der Play Console. Ein neuer Name legt das Konto an.",
+			"form_factor": "Der Formfaktor, den diese Zeile beschreibt.",
+			"target_sdk": "Das Ziel-API-Level, das das letzte Produktions-Bundle angibt.",
+			"version_code": "Der Versionscode dieses Bundles.",
+			"version_name": "Der Versionsname dieses Bundles.",
+			"bundle_date": "Der Tag, an dem dieses Bundle in Produktion ging. Ein Tag, der noch nirgends begonnen hat, wird abgelehnt.",
+			"extension_state": "Der Stand einer in der Play Console beantragten Verlängerung für die aktuelle Regel.",
+			"extension_until": "Der Tag, an dem eine genehmigte Verlängerung endet. Erforderlich, wenn die Verlängerung genehmigt ist; er muss zwischen dem Inkrafttreten der Regel und dem letzten Tag liegen, bis zu dem Google dafür Verlängerungen gewährt.",
+			"exempt": "Ob die App privat für eine Organisation ist und nur intern verteilt wird. Eine Datei behauptet das nur: Die Ausnahme zählt, sobald Sie sie im Eintrag bestätigen.",
+			"note": "Eine Notiz zum Eintrag.",
+			"exempt_reason": "Warum die App ausgenommen ist, etwa wer sie nutzt. Nur mit exempt auf yes; ein geänderter Grund braucht eine neue Bestätigung."
+		},
+		"claims": "Eine Datei kann eine Ausnahme oder eine genehmigte Verlängerung behaupten, aber nie bestätigen. Bis Sie sie im Eintrag bestätigen, erscheint das Ziel als ungeprüft. Eine in einer Datei geänderte Angabe verliert ihre frühere Bestätigung. Ob die Play Console eine Richtlinienwarnung gezeigt hat, beantworten Sie nur im Eintrag."
+	},
+	"ci": {
+		"intro": "Ihre Build-Pipeline kann SDKDue die Ziel-API und den Versionscode jedes Releases melden, sodass Status und Erinnerungen Ihren Releases folgen, ohne dass jemand sie eintippt.",
+		"needs": "Dafür brauchen Sie einen API-Schlüssel mit Vollzugriff.",
+		"docsLink": "API-Dokumentation",
+		"keysLink": "API-Schlüssel"
+	},
+	"reminders": {
+		"governing": "Das maßgebliche Datum eines Formfaktors ist das Datum, ab dem eine veröffentlichte Regel gilt, die er noch nicht erfüllt, oder das Ende einer genehmigten Verlängerung.",
+		"stagesIntro": "Standardmäßig erinnert SDKDue Sie zu diesen Zeitpunkten vor jedem maßgeblichen Datum und immer am Stichtag selbst:",
+		"stage_one": "{{count}} Tag vorher",
+		"stage_other": "{{count}} Tage vorher",
+		"change": "Sie können die Stufen ändern, Erinnerungen ausschalten und festlegen, ob auch die verantwortliche Person jedes Eintrags eine E-Mail erhält.",
+		"when": "Jede Stufe wird einmal gesendet, beim ersten Durchlauf an diesem Tag um oder nach {{time}} in der Zeitzone Ihres Kontos ({{zone}}).",
+		"grouped": "Sie erhalten eine Nachricht pro Kanal und Durchlauf. Sie listet jeden Eintrag, der eine Stufe erreicht hat, nach Kunde gruppiert, nie eine Nachricht pro Eintrag.",
+		"missed": "Wurde eine Stufe verpasst und ist eine spätere bereits erreicht, wird nur die spätere gesendet.",
+		"channels": "Nachrichten gehen an Ihre Kontoadresse und an jeden eingeschalteten Kanal: zusätzliche E-Mail-Empfänger, Slack, Discord, Telegram und Webhooks.",
+		"recipients": "Zusätzliche E-Mail-Empfänger erhalten nichts, bis sie über den Link bestätigen, den SDKDue ihnen sendet.",
+		"owner": "Sind E-Mails an Verantwortliche eingeschaltet, erhält auch die Adresse der verantwortlichen Person jedes Eintrags die Erinnerungen für diesen Eintrag.",
+		"settingsLink": "Erinnerungseinstellungen",
+		"channelsLink": "Kanäle",
+		"dayOf": "Am Stichtag",
+		"after": "Nach dem Stichtag wird ein weiterhin überfälliger Eintrag standardmäßig alle {{every}} Tage erneut erinnert (wählbar von {{min}} bis {{max}} oder abschaltbar), bis er behoben ist oder bis {{age}} Tage nach seinem Datum. Nur die jeweils neueste dieser Erinnerungen wird gesendet; verpasste werden nicht nachgeholt.",
+		"none": "Einträge mit gesperrtem Update, befreite und konforme Einträge sowie Formfaktoren ohne Ziel-API erhalten keine Erinnerungen. Ein Eintrag, der als überfällig zählt, bis eine Angabe bestätigt ist, wird wie ein überfälliger erinnert."
+	},
+	"extensions": {
+		"intro": "Wenn ein Formfaktor das geforderte API-Level nicht rechtzeitig erreicht, können Sie in der Play Console bei Google mehr Zeit beantragen. SDKDue erfasst den Antrag und Googles Antwort im Eintrag; es wendet sich nie selbst an Google.",
+		"statesIntro": "Eine Verlängerung hat einen dieser Zustände:",
+		"confirm": "SDKDue sieht die Play Console nicht, daher zählt eine Genehmigung erst, wenn eine Person sie bestätigt und das Datum einträgt, bis zu dem sie gilt. Bis dahin erscheint der Formfaktor als {{status}}.",
+		"cycle": "Eine Verlängerung gehört zu dem Regelzyklus, für den sie beantragt wurde. Sie deckt diesen und frühere Zyklen ab, und eine neue Version derselben Regel behält sie.",
+		"windowIntro": "Google gewährt Verlängerungen nur bis zu einem festen Datum je Zyklus. Eine Genehmigung, deren Enddatum außerhalb dieses Zeitfensters liegt, zählt nicht. Die Zeitfenster der geltenden Regeln:",
+		"window": "{{formFactor}}, Regel {{cycle}}: bis {{date}}",
+		"claims": "Eine CSV-Datei oder die API kann einen Antrag oder eine Genehmigung erfassen, aber nie bestätigen.",
+		"where": "Erfassen Sie Verlängerungen im Bereich Verlängerungen eines Eintrags. Jede Änderung bleibt in seinem Verlauf erhalten."
+	},
+	"evidence": {
+		"intro": "Upgrade-Nachweise zeigen einem Kunden oder Prüfer, wie ein Formfaktor auf das geforderte API-Level gebracht wurde. SDKDue speichert Links und Notizen, nie Dateien.",
+		"kindsIntro": "Jeder Nachweis hat eine Art:",
+		"links": "Ein Link muss mit https:// beginnen. Eine Notiz fasst höchstens {{max}} Zeichen.",
+		"scope": "Ein Nachweis gehört zum ganzen Eintrag oder zu einem seiner Formfaktoren.",
+		"raise": "Ein Nachweis für einen Formfaktor kann dessen neues Ziel-API in einem Schritt erfassen. Nichts ändert sich, bevor Sie es auswählen.",
+		"register": "Das Ausnahmeregister zeigt den neuesten Nachweis jedes Eintrags.",
+		"where": "Fügen Sie Nachweise im Bereich Nachweise eines Eintrags hinzu."
+	},
+	"exemptions": {
+		"intro": "Die Ziel-API-Regeln von Google Play gelten nicht für jede App, zum Beispiel für eine private App, die nur innerhalb einer Organisation verteilt wird. SDKDue nennt das eine Ausnahme.",
+		"claim": "Einen Eintrag als ausgenommen zu markieren ist eine Angabe. Mit der Angabe allein erscheinen seine Formfaktoren als {{status}}.",
+		"confirm": "Bestätigen Sie die Ausnahme, und SDKDue hält fest, wer sie wann bestätigt hat. Der Eintrag erscheint dann als {{status}} und erhält keine Erinnerungen.",
+		"change": "Wird eine Angabe später geändert, entfällt ihre Bestätigung; sie wird erneut bestätigt.",
+		"reason": "Schreiben Sie, warum die Regeln nicht gelten: Der Grund steht im Ausnahmeregister.",
+		"claims": "Eine CSV-Datei (Spalten exempt und exempt_reason) oder die API kann eine Ausnahme angeben, aber nie bestätigen.",
+		"register": "Die Fußzeile des Registers nennt die Zeilen, die auf Ihrer eigenen Bestätigung beruhen."
+	}
+}

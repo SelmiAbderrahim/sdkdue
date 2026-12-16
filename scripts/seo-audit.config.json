@@ -1,0 +1,99 @@
+{
+  "$comment": "Inputs for scripts/seo-audit.mjs. `indexablePages` is the public surface, the /guide index and its topics included: exactly these paths, in every language, are indexable and in the sitemap.",
+  "indexablePages": [
+    "/",
+    "/deadline-check",
+    "/requirements",
+    "/requirements/phone-tablet",
+    "/requirements/wear-os",
+    "/requirements/android-tv",
+    "/requirements/automotive",
+    "/requirements/xr",
+    "/guide",
+    "/guide/add-your-first-listing",
+    "/guide/import-a-portfolio-from-csv",
+    "/guide/read-a-deadline-status",
+    "/guide/record-an-extension",
+    "/guide/add-upgrade-evidence",
+    "/guide/set-reminder-stages-and-a-channel",
+    "/guide/push-from-ci-with-an-api-key",
+    "/guide/export-the-exception-register",
+    "/terms",
+    "/privacy",
+    "/cookies"
+  ],
+  "legacyRedirects": {},
+  "robotsDisallow": [
+    "/dashboard",
+    "/dashboard/x",
+    "/api/trpc/x"
+  ],
+  "noindexPages": [
+    {
+      "path": "/login",
+      "robots": "noindex, follow",
+      "head": true
+    },
+    {
+      "path": "/signup",
+      "robots": "noindex, follow",
+      "head": true
+    },
+    {
+      "path": "/forgot-password",
+      "robots": "noindex, follow",
+      "head": true
+    },
+    {
+      "path": "/reset-password",
+      "robots": "noindex, follow",
+      "head": true
+    }
+  ],
+  "headerRobots": [
+    {
+      "path": "/dashboard",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "path": "/dashboard/channels",
+      "robots": "noindex, nofollow"
+    }
+  ],
+  "internalFiles": [
+    "/app.html",
+    "/index.ar.html",
+    "/index.de.html",
+    "/privacy/index.fr.html"
+  ],
+  "retainedAssets": {
+    "/assets/index-SEOGATE0.css": "text/css",
+    "/assets/index-SEOGATE0.js": "javascript"
+  },
+  "missingStatic": [
+    "/assets/index-missing-seo-gate.js",
+    "/assets/index-missing-seo-gate.css",
+    "/fonts/missing-seo-gate.woff2",
+    "/locales/en/missing-seo-gate.json",
+    "/guide-shots/en/missing-seo-gate.webp",
+    "/missing-seo-gate.png",
+    "/missing-seo-gate.svg",
+    "/missing-seo-gate.ico"
+  ],
+  "webManifest": "/manifest.webmanifest",
+  "appShells": [
+    "/dashboard",
+    "/dashboard/settings/reminders",
+    "/dashboard/listings/seo-gate-probe"
+  ],
+  "unknownPaths": [
+    "/does-not-exist-seo-gate",
+    "/guide/not-a-topic-seo-gate",
+    "/share/seo-gate-probe",
+    "/pricing",
+    "/superadmin",
+    "/guide/extra/seo-gate",
+    "/requirements/unknown-seo-gate",
+    "/requirements/wear_os"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+	"live": {
+		"stepCount": "Paso {{n}} de {{total}}",
+		"announce": "Paso {{n}} de {{total}}. {{title}}",
+		"readFull": "Leer la guía completa",
+		"newTab": "(se abre en una pestaña nueva)",
+		"stop": "Detener la guía",
+		"alreadyDone_one": "{{count}} paso ya estaba hecho.",
+		"alreadyDone_many": "{{count}} pasos ya estaban hechos.",
+		"alreadyDone_other": "{{count}} pasos ya estaban hechos.",
+		"commitWait": "Solo tú puedes hacer este paso. La guía avanza en cuanto esté hecho.",
+		"back": "Atrás",
+		"skip": "Saltar este paso",
+		"later": "Lo haré más tarde",
+		"doIt": "Hazlo por mí",
+		"next": "Siguiente",
+		"finish": "Terminar",
+		"via": "Abre {{opener}} y luego {{control}}.",
+		"awayText": "Este paso está en otra pantalla.",
+		"awayMissing": "Lo que necesita este paso no apareció en esta pantalla.",
+		"takeMe": "Llévame allí",
+		"backToStep": "Volver al paso {{m}}",
+		"doneTitle": "Hecho",
+		"doneLabel": "Guía terminada: {{title}}",
+		"close": "Cerrar",
+		"stoppedToast": "Guía detenida: {{title}}",
+		"continueFrom": "Seguir desde el paso {{n}}",
+		"paused": "La guía está en pausa mientras esta ventana esté abierta. Vuelve cuando se cierre.",
+		"viaOnly": "Abre {{opener}}.",
+		"awayLoop": "La guía fue y vino entre dos pasos. Vuelve al paso anterior o detén la guía.",
+		"awayMissingPart": "{{part}} no apareció en esta pantalla.",
+		"awayScreen": "Este paso está en otra pantalla: {{screen}}.",
+		"reviewPast": "Mostrarme esos pasos",
+		"opened": "Abierto:",
+		"pausedLabel": "Guía en pausa: {{title}}",
+		"pausedTitle": "Aún sin terminar",
+		"pausedCount": "Pasos hechos: {{done}} de {{total}}.",
+		"pausedRest": "Lo que guardaste sigue guardado. Los pasos que faltan siguen pendientes.",
+		"pausedNothing": "No se envió ni se guardó nada. Los pasos que faltan siguen pendientes.",
+		"doneNextShort": "Siguiente guía",
+		"navIcon": "En la navegación contraída, es el icono resaltado."
+	},
+	"picker": {
+		"title": "¿Qué quieres hacer?",
+		"description": "Elige una tarea y la guía te muestra cada paso en la página.",
+		"search": "Buscar guías",
+		"suggested": "Sugerido para ti ahora",
+		"all": "Todas las guías",
+		"results": "Guías que coinciden",
+		"empty": "Ninguna guía coincide con «{{q}}».",
+		"readAll": "Leer todas las guías",
+		"steps_one": "{{count}} paso",
+		"steps_many": "{{count}} pasos",
+		"steps_other": "{{count}} pasos",
+		"inProgress": "En curso · Seguir desde el paso {{n}}",
+		"doneSteps_one": "{{count}} paso · Hecho",
+		"doneSteps_many": "{{count}} pasos · Hecho",
+		"doneSteps_other": "{{count}} pasos · Hecho",
+		"restart": "Empezar de nuevo",
+		"stoppedAt": "En curso · detenida en el paso {{n}}",
+		"startAgain": "Empezar de nuevo"
+	},
+	"groups": {
+		"start": "Primeros pasos",
+		"portfolio": "Tu cartera",
+		"reminders": "Recordatorios",
+		"developers": "Desarrolladores"
+	},
+	"keywords": {
+		"listing": "ficha",
+		"first": "primera",
+		"package": "nombre del paquete",
+		"create": "crear",
+		"csv": "CSV",
+		"import": "importar",
+		"bulk": "en bloque",
+		"spreadsheet": "hoja de cálculo",
+		"status": "estado",
+		"deadline": "plazo",
+		"overdue": "vencido",
+		"target-api": "API de destino",
+		"extension": "prórroga",
+		"play-console": "Play Console",
+		"approved": "aprobada",
+		"evidence": "prueba",
+		"pull-request": "solicitud de cambios",
+		"audit": "auditoría",
+		"reminder": "recordatorio",
+		"email": "correo",
+		"slack": "Slack",
+		"channel": "canal",
+		"api-key": "clave API",
+		"ci": "CI",
+		"pipeline": "proceso de compilación",
+		"token": "token de acceso",
+		"register": "registro",
+		"export": "exportar",
+		"pdf": "PDF",
+		"client": "cliente"
+	},
+	"topics": {
+		"add-your-first-listing": {
+			"title": "Añade tu primera ficha",
+			"summary": "Añade una app con su nombre de paquete y la API de destino de cada tipo de dispositivo, y consulta su primer estado.",
+			"keywords": "añadir, nueva, app, aplicación, nombre del paquete, tipo de dispositivo, formato, SDK de destino, targetSdkVersion"
+		},
+		"import-a-portfolio-from-csv": {
+			"title": "Importa una cartera desde un CSV",
+			"summary": "Añade o actualiza muchas fichas desde un solo archivo CSV, con una vista previa que no guarda nada hasta que la aplicas.",
+			"keywords": "CSV, importar, importación, subir, plantilla, en bloque, muchas apps, hoja de cálculo, Excel"
+		},
+		"read-a-deadline-status": {
+			"title": "Interpreta el estado de un plazo",
+			"summary": "Qué significan vencido, pendiente, actualización bloqueada, prorrogado, sin verificar, conforme y exento, y de dónde sale cada fecha.",
+			"keywords": "estado, vencido, pendiente, conforme, exento, sin verificar, fecha determinante, regla, plazo"
+		},
+		"record-an-extension": {
+			"title": "Registra una prórroga",
+			"summary": "Registra una prórroga solicitada en Play Console, confírmala y deja que la fecha determinante pase a su fin.",
+			"keywords": "prórroga, ampliación, más tiempo, Play Console, aprobada, solicitada, denegada"
+		},
+		"add-upgrade-evidence": {
+			"title": "Añade pruebas de actualización",
+			"summary": "Guarda un enlace o una nota que demuestre que se subió una API de destino, para el registro y para una auditoría.",
+			"keywords": "prueba, pruebas, evidencia, solicitud de cambios, pull request, nota de versión, compilación, enlace"
+		},
+		"set-reminder-stages-and-a-channel": {
+			"title": "Configura etapas de recordatorio y un canal",
+			"summary": "Elige cuántos días antes de cada plazo recibes un recordatorio y envía los recordatorios por correo, a Slack o a otro canal.",
+			"keywords": "recordatorio, notificación, alerta, aviso, días antes, correo, email, Slack, Discord, Telegram, webhook"
+		},
+		"push-from-ci-with-an-api-key": {
+			"title": "Envía datos desde CI con una clave API",
+			"summary": "Crea una clave API con acceso completo y comunica la API de destino de cada versión desde tu proceso de compilación.",
+			"keywords": "clave API, CI, integración continua, proceso de compilación, pipeline, compilación, GitHub Actions, curl, automatización"
+		},
+		"export-the-exception-register": {
+			"title": "Exporta el registro de excepciones",
+			"summary": "Descarga el registro de los destinos que no son conformes, en CSV o PDF, para un cliente o un auditor.",
+			"keywords": "registro, exportar, informe, PDF, CSV, descargar, cliente, auditor, auditoría"
+		}
+	},
+	"search": {
+		"unsupported": {
+			"playconsole": {
+				"terms": "sincronizar play console, sincronización con play console, conectar play console, api de google play, play developer api, vincular play console",
+				"text": "SDKDue no puede leer Play Console: ninguna API de Google informa de prórrogas ni de avisos sobre la API de destino. Registra tú mismo la prórroga o comunica cada versión desde tu proceso de compilación."
+			},
+			"google": {
+				"terms": "iniciar sesión con google, acceso con google, login de google, cuenta de google, sso, oauth",
+				"text": "SDKDue no ofrece inicio de sesión con Google: las cuentas inician sesión con una dirección de correo y una contraseña."
+			},
+			"team": {
+				"terms": "equipo, equipos, miembro del equipo, compañero, colega, usuarios, rol, roles, permisos de usuarios",
+				"text": "Una cuenta de SDKDue tiene un solo usuario: no hay equipos ni roles. Para mostrar a un cliente o a un colega cómo están las cosas, exporta el registro de excepciones."
+			},
+			"sms": {
+				"terms": "sms, mensaje de texto, llamada, llamada telefónica, llámame, whatsapp",
+				"text": "SDKDue no envía mensajes de texto ni hace llamadas. Los recordatorios llegan por correo, Slack, Discord, Telegram o un webhook."
+			},
+			"twofactor": {
+				"terms": "2fa, doble factor, dos factores, autenticación en dos pasos, verificación en dos pasos, mfa, autenticador, otp",
+				"text": "SDKDue no tiene ajuste de autenticación en dos pasos: las cuentas inician sesión con una dirección de correo y una contraseña."
+			}
+		},
+		"ignore": "cómo, como, puedo, quiero, un, una, el, la, los, las, mi, mis, de, del, en, para, por, que, qué, dónde, es, se, hago, hacer",
+		"closest": "Guías más cercanas",
+		"nearest": "Abrir: {{title}}",
+		"emptyHint": "Prueba con menos palabras o con otra palabra para lo mismo."
+	},
+	"page": {
+		"home": "Inicio",
+		"breadcrumbLabel": "Ruta de navegación",
+		"breadcrumb": "Guía práctica",
+		"index": {
+			"metaTitle": "Guía práctica: cada tarea de SDKDue, paso a paso | SDKDue",
+			"metaDescription": "Guías paso a paso para SDKDue: añadir fichas, importar una cartera, leer el estado de un plazo, registrar prórrogas, configurar recordatorios y exportar.",
+			"eyebrow": "Guía práctica",
+			"h1": "Cada tarea de SDKDue, paso a paso",
+			"intro": "Guías breves para el trabajo que haces con SDKDue. Cada una enumera los pasos, lo que ves en pantalla y qué hacer cuando algo no funciona. En la aplicación, «Guíame» te acompaña por los mismos pasos.",
+			"filter": "Buscar una guía",
+			"filterHint": "Escribe una palabra, como ficha, prórroga, recordatorio o clave API.",
+			"groups": "Grupos de guías",
+			"noMatch": "Ninguna guía coincide con «{{query}}».",
+			"browse": "Explorar los grupos"
+		},
+		"topic": {
+			"before": "Antes de empezar",
+			"steps": "Pasos",
+			"next": "Qué pasa después",
+			"readNext": "Lee a continuación: {{title}}",
+			"trouble": "Si algo no funciona",
+			"related": "Guías relacionadas",
+			"actions": "En la aplicación",
+			"showMe": "Muéstramelo en la aplicación",
+			"openPage": "Abrir {{page}} en la aplicación",
+			"openApp": "Abrir SDKDue",
+			"noAccount": "¿Aún no tienes cuenta?",
+			"createOne": "Crea una",
+			"updated": "Actualizado el {{date}}",
+			"shotCaption": "Paso {{step}}: {{title}}.",
+			"fullSize": "Abrir la imagen a tamaño completo",
+			"shotAlt": "SDKDue en el paso {{step}}, «{{title}}», con el control que debes usar resaltado."
+		}
+	}
+}

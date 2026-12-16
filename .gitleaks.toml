@@ -1,0 +1,11 @@
+# Secret scan. The allowed strings are made up for the disposable test stacks and open nothing.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Fixed values of the disposable test stacks"
+regexTarget = "secret"
+regexes = [
+	'''^disposable-qa-signing-secret-1234567890$''',
+	'''^disposable-j8-replaced-123456$''',
+]

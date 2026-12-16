@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="SDKDue — Google Play target-API deadlines for app portfolios">
+	<rect width="1200" height="630" fill="#F4F6F8"/>
+
+	<!-- Lock-up: mark (≈1.3 × cap height) + wordmark, gap one third of the mark. -->
+	<g transform="translate(72 56)">
+		<g transform="scale(1.1667)">
+			<rect x="7" y="10" width="34" height="32" rx="5" fill="none" stroke="#1D3F6E" stroke-width="3"/>
+			<path d="M7 15a5 5 0 0 1 5-5h24a5 5 0 0 1 5 5v5H7z" fill="#1D3F6E"/>
+			<path d="M16 5v8M32 5v8" stroke="#1D3F6E" stroke-width="3" stroke-linecap="round"/>
+			<path d="M24 37V26.5M18.5 31.5l5.5-5.5 5.5 5.5" fill="none" stroke="#D98E04" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+		</g>
+		<text x="74" y="44" font-family="Newsreader, Georgia, serif" font-size="40" letter-spacing="-0.4" fill="#14202E"><tspan font-weight="600">SDK</tspan><tspan font-weight="500" font-style="italic">Due</tspan></text>
+		<rect x="152" y="49" width="70" height="3.4" fill="#E8A317"/>
+	</g>
+
+	<!-- Headline -->
+	<text font-family="Newsreader, Georgia, serif" font-size="58" font-weight="500" letter-spacing="-0.9" fill="#14202E">
+		<tspan x="72" y="214">Every Play listing’s target-API deadline,</tspan>
+		<tspan x="72" y="282">in one register.</tspan>
+	</text>
+
+	<!-- Ruled sample of the portfolio table -->
+	<g font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="20" fill="#14202E">
+		<rect x="72" y="330" width="1056" height="204" rx="6" fill="#FFFFFF" stroke="#CBD3DC"/>
+		<rect x="73" y="331" width="1054" height="44" fill="#E6EAEF"/>
+		<g font-size="14" font-weight="600" letter-spacing="0.8" fill="#4A5868">
+			<text x="96" y="359">LISTING</text>
+			<text x="560" y="359">TARGET API</text>
+			<text x="720" y="359">REQUIRED</text>
+			<text x="880" y="359">STATUS</text>
+		</g>
+		<line x1="73" y1="375.5" x2="1127" y2="375.5" stroke="#CBD3DC"/>
+		<line x1="73" y1="428.5" x2="1127" y2="428.5" stroke="#CBD3DC"/>
+		<line x1="73" y1="481.5" x2="1127" y2="481.5" stroke="#CBD3DC"/>
+
+		<text x="96" y="408" font-weight="500">Harbor Weather</text>
+		<text x="300" y="408" font-family="IBM Plex Mono, monospace" font-size="16" fill="#4A5868">com.harbor.weather</text>
+		<text x="560" y="408" font-family="IBM Plex Mono, monospace">34</text>
+		<text x="720" y="408" font-family="IBM Plex Mono, monospace">35</text>
+		<g transform="translate(880 388)">
+			<rect width="118" height="28" rx="3" fill="#FBE4E1"/>
+			<path d="M16 7l7 13H9z" fill="none" stroke="#9B1C13" stroke-width="2" stroke-linejoin="round"/>
+			<text x="31" y="19.5" font-size="15" font-weight="600" fill="#9B1C13">Overdue</text>
+		</g>
+
+		<text x="96" y="461" font-weight="500">Lumen Notes</text>
+		<text x="300" y="461" font-family="IBM Plex Mono, monospace" font-size="16" fill="#4A5868">com.lumen.notes</text>
+		<text x="560" y="461" font-family="IBM Plex Mono, monospace">35</text>
+		<text x="720" y="461" font-family="IBM Plex Mono, monospace">36</text>
+		<g transform="translate(880 441)">
+			<rect width="176" height="28" rx="3" fill="#D9F0F2"/>
+			<path d="M16 22V12M11.5 15.5L16 11l4.5 4.5M10 7h12" fill="none" stroke="#0B5C63" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+			<text x="31" y="19.5" font-size="15" font-weight="600" fill="#0B5C63">Update blocked</text>
+		</g>
+
+		<text x="96" y="514" font-weight="500">Fernway Fitness</text>
+		<text x="300" y="514" font-family="IBM Plex Mono, monospace" font-size="16" fill="#4A5868">com.fernway.fit</text>
+		<text x="560" y="514" font-family="IBM Plex Mono, monospace">36</text>
+		<text x="720" y="514" font-family="IBM Plex Mono, monospace">36</text>
+		<g transform="translate(880 494)">
+			<rect width="134" height="28" rx="3" fill="#E3F4EA"/>
+			<path d="M10 14.5l4 4 8-9" fill="none" stroke="#14613A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+			<text x="31" y="19.5" font-size="15" font-weight="600" fill="#14613A">Compliant</text>
+		</g>
+	</g>
+
+	<text x="72" y="588" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="17" fill="#4A5868">SDKDue is not affiliated with, endorsed by or sponsored by Google. Google Play and Android are trademarks of Google LLC.</text>
+</svg>

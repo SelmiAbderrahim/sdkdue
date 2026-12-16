@@ -1,0 +1,121 @@
+{
+	"developerAccounts": {
+		"title": "Entwicklerkonten",
+		"description": "Gruppieren Sie Einträge nach dem Play-Console-Entwicklerkonto, das sie veröffentlicht. Jeder Eintrag kann eines tragen.",
+		"add": "Entwicklerkonto hinzufügen",
+		"empty": "Noch keine Entwicklerkonten.",
+		"loadError": "Die Entwicklerkonten konnten nicht geladen werden.",
+		"importHint": "Ein CSV-Import legt auch die Entwicklerkonten an, die seine Spalte nennt",
+		"importLink": "Einträge importieren",
+		"created": "Entwicklerkonto hinzugefügt",
+		"saved": "Entwicklerkonto gespeichert",
+		"saveError": "Das Entwicklerkonto konnte nicht gespeichert werden. Ihre Änderungen sind noch da",
+		"table": {
+			"caption": "Entwicklerkonten und die Zahl der Einträge, die jedes verwenden",
+			"name": "Konto",
+			"listings": "Einträge",
+			"actions": "Verwalten"
+		},
+		"remove": {
+			"title": "Dieses Entwicklerkonto entfernen?",
+			"action": "Entfernen",
+			"actionFor": "{{name}} entfernen",
+			"description_one": "„{{name}}“ wird von {{count}} Eintrag verwendet. Der Eintrag bleibt ohne Entwicklerkonto in Ihrem Portfolio, und sein Verlauf hält die Änderung fest.",
+			"description_other": "„{{name}}“ wird von {{count}} Einträgen verwendet. Die Einträge bleiben ohne Entwicklerkonto in Ihrem Portfolio, und der Verlauf jedes Eintrags hält die Änderung fest.",
+			"descriptionUnused": "Kein Eintrag verwendet „{{name}}“. Das Entfernen ändert keinen Eintrag.",
+			"done": "Entwicklerkonto entfernt",
+			"error": "Das Entwicklerkonto konnte nicht entfernt werden"
+		},
+		"form": {
+			"addTitle": "Entwicklerkonto hinzufügen",
+			"editTitle": "Entwicklerkonto bearbeiten",
+			"description": "Verwenden Sie den Namen, unter dem Ihr Team dieses Play-Console-Konto kennt.",
+			"label": "Kontoname",
+			"playId": "Play-Entwickler-ID",
+			"playIdHint": "Die Nummer, die die Play Console als Entwickler-ID zeigt: nur Ziffern, höchstens {{max}}. Nur zu Ihrer Information gespeichert.",
+			"create": "Konto hinzufügen",
+			"save": "Konto speichern",
+			"saving": "Wird gespeichert…",
+			"playIdInvalid": "Nur Ziffern, höchstens {{max}}, so wie die Entwickler-ID in der Play Console steht."
+		},
+		"edit": "Bearbeiten",
+		"editFor": "{{name}} bearbeiten",
+		"invalidPlayId": "Diese Entwickler-ID ist ungültig. Bearbeiten Sie das Konto, um sie zu korrigieren oder zu entfernen.",
+		"listingsFor_one": "Den {{count}} Eintrag von {{name}} im Portfolio anzeigen",
+		"listingsFor_other": "Die {{count}} Einträge von {{name}} im Portfolio anzeigen"
+	},
+	"reminders": {
+		"title": "Erinnerungseinstellungen",
+		"description": "SDKDue erinnert Sie vor dem maßgeblichen Datum jedes Eintrags (dem Datum der Regel, die der Eintrag als Nächstes erfüllen muss), am Stichtag selbst und danach, solange der Eintrag überfällig bleibt.",
+		"channels": "Festlegen, wohin Erinnerungen gehen",
+		"loadError": "Die Erinnerungseinstellungen konnten nicht geladen werden.",
+		"enabled": "Erinnerungen senden",
+		"enabledHint": "Ist dies ausgeschaltet, wird für keinen Eintrag eine Erinnerung gesendet.",
+		"schedule": "Erinnerungen werden um {{time}} in der Zeitzone Ihres Kontos gesendet, {{zone}}.",
+		"ownerEmail": "Auch den Verantwortlichen jedes Eintrags per E-Mail benachrichtigen",
+		"ownerEmailHint": "Die bei einem Eintrag hinterlegte E-Mail-Adresse des Verantwortlichen erhält dieselbe Erinnerung wie Ihre Kanäle.",
+		"saving": "Wird gespeichert…",
+		"unsaved": "Nicht gespeicherte Änderungen",
+		"saved": "Erinnerungseinstellungen gespeichert",
+		"saveError": "Die Erinnerungseinstellungen konnten nicht gespeichert werden. Ihre Änderungen sind noch da",
+		"stages": {
+			"legend": "Wann erinnern",
+			"hint": "Tage vor dem maßgeblichen Datum, von {{min}} bis {{max}}; höchstens {{limit}} Erinnerungen pro Datum.",
+			"chip_one": "{{count}} Tag vorher",
+			"chip_other": "{{count}} Tage vorher",
+			"remove_one": "Erinnerung {{count}} Tag vorher entfernen",
+			"remove_other": "Erinnerung {{count}} Tage vorher entfernen",
+			"empty": "Keine Erinnerungsstufe mehr. Fügen Sie mindestens eine hinzu.",
+			"addLabel": "Tage vor dem Datum",
+			"add": "Erinnerung hinzufügen",
+			"restore": "Standardstufen verwenden",
+			"errorRange": "Geben Sie eine ganze Zahl von Tagen zwischen {{min}} und {{max}} ein.",
+			"errorDuplicate": "Diese Erinnerung steht bereits in der Liste.",
+			"errorFull": "Sie können höchstens {{limit}} Erinnerungen behalten. Entfernen Sie zuerst eine.",
+			"errorNone": "Behalten Sie mindestens eine Erinnerungsstufe.",
+			"dayOf": "Am Stichtag",
+			"dayOfHint": "Am Stichtag selbst wird immer eine Erinnerung gesendet."
+		},
+		"owners": {
+			"title": "Verantwortliche der Einträge",
+			"description": "Verantwortliche erhalten Erinnerungen zu ihren Einträgen erst, nachdem sie ihre Adresse über einen Einmal-Link bestätigt haben. Schalten Sie oben auch die E-Mail an die Verantwortlichen ein.",
+			"empty": "Noch kein Eintrag hat eine E-Mail-Adresse einer verantwortlichen Person. Fügen Sie eine bei einem Eintrag hinzu.",
+			"loadError": "Die Adressen konnten nicht geladen werden.",
+			"listings": "Einträge: {{listings}}",
+			"state": {
+				"unconfirmed": "Nicht bestätigt",
+				"pending": "Link gesendet",
+				"confirmed": "Bestätigt"
+			},
+			"when": {
+				"sent": "Gesendet am {{date}}",
+				"confirmed": "Bestätigt am {{date}}"
+			},
+			"send": "Bestätigungslink senden",
+			"resend": "Link erneut senden",
+			"sent": "Bestätigungslink gesendet. Erinnerungen beginnen nach der Bestätigung",
+			"sendError": "Der Bestätigungslink konnte nicht gesendet werden",
+			"remove": "Bestätigung entfernen",
+			"removeTitle": "Erinnerungen an diese Person beenden?",
+			"removeBody": "Die Person erhält keine Erinnerungen mehr. Zum Fortsetzen bestätigt sie einen neuen Link.",
+			"removed": "Bestätigung entfernt",
+			"removeError": "Die Bestätigung konnte nicht entfernt werden"
+		},
+		"sample": {
+			"title": "Beispiel an mich senden",
+			"description": "Eine E-Mail an Ihre Kontoadresse mit dem heutigen Stand, wie eine Erinnerung ihn zeigt. Nichts wird als gesendet erfasst.",
+			"action": "Beispiel senden",
+			"sent": "Beispiel an Ihre Kontoadresse gesendet",
+			"logged": "Der E-Mail-Versand ist gerade nicht verfügbar, daher wurde das Beispiel nicht zugestellt. Versuchen Sie es später erneut",
+			"error": "Das Beispiel konnte nicht gesendet werden"
+		},
+		"overdue": {
+			"legend": "Nach dem Stichtag",
+			"switch": "Weiter erinnern, solange ein Eintrag überfällig ist",
+			"hint": "Überfällige Einträge werden in diesem Abstand erneut erinnert, bis sie behoben sind, höchstens {{days}} Tage nach ihrem Stichtag.",
+			"every": "Erinnern alle (Tage)",
+			"range": "Eine ganze Zahl von Tagen von {{min}} bis {{max}}.",
+			"errorRange": "Geben Sie eine ganze Zahl von Tagen von {{min}} bis {{max}} ein."
+		}
+	}
+}

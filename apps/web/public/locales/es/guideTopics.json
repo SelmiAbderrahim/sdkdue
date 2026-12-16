@@ -1,0 +1,339 @@
+{
+	"add-your-first-listing": {
+		"metaTitle": "Añade tu primera ficha de Google Play | SDKDue",
+		"metaDescription": "Añade una app a SDKDue: indica su título y nombre de paquete, la API de destino de cada tipo de dispositivo y consulta el estado de su plazo en la cartera.",
+		"intro": "Una ficha es una app en Google Play. Indica a SDKDue su nombre de paquete y la API de destino de cada tipo de dispositivo en el que se publica, y calcula la fecha determinante y el estado de cada uno.",
+		"before": "Necesitas el nombre de paquete de la app y la API de destino que declara su último bundle de producción (targetSdkVersion).",
+		"steps": {
+			"open": {
+				"title": "Abre el diálogo para añadir",
+				"text": "En la cartera, selecciona <ui>portfolio:actions.add</ui>. Si la cartera está vacía, el mismo botón está en el centro de la página."
+			},
+			"details": {
+				"title": "Pon nombre a la app",
+				"text": "Rellena <ui>portfolio:form.title</ui> y <ui>portfolio:form.packageName</ui>: el ID de aplicación tal como lo muestra Google Play, por ejemplo com.example.app. El cliente, el responsable y la cuenta de desarrollador son opcionales."
+			},
+			"form-factors": {
+				"title": "Indica la API de destino",
+				"text": "Para cada tipo de dispositivo en el que se publica la app, introduce la <ui>portfolio:form.targetSdk</ui> de su último bundle de producción. Añade un tipo de dispositivo con <ui>portfolio:form.addFormFactor</ui> y quita los que la app no use."
+			},
+			"add": {
+				"title": "Añade la ficha",
+				"text": "Selecciona <ui>portfolio:form.add</ui>. SDKDue compara al instante la API de destino con las reglas de Google Play vigentes."
+			},
+			"result": {
+				"title": "Consulta su estado",
+				"text": "La ficha aparece en la cartera con su estado, la fecha determinante y los días restantes. Una ficha sin API de destino aparece como <ui>common:deadlineStatus.unverified</ui>."
+			}
+		},
+		"live": {
+			"title": "Escribe el nombre de la app en el campo <ui>portfolio:form.title</ui>.",
+			"package": "Escribe el nombre del paquete en el campo <ui>portfolio:form.packageName</ui>, por ejemplo com.example.app.",
+			"open-present": "Tu cartera está vacía: selecciona <ui>portfolio:actions.add</ui> para añadir la primera ficha.",
+			"open-absent": "Selecciona <ui>portfolio:actions.add</ui> en la parte superior de la cartera."
+		},
+		"liveTitle": {
+			"package": "Introduce el nombre del paquete"
+		},
+		"trouble": "Se rechaza el nombre del paquete. Comprueba que tenga al menos dos partes separadas por puntos y que cada una empiece por una letra. Si el mensaje indica que la lista está llena, la cuenta ha alcanzado su límite de fichas: elimina una ficha que ya no necesites.",
+		"result": "Tu ficha está en la cartera, con un estado y una fecha determinante para cada tipo de dispositivo."
+	},
+	"import-a-portfolio-from-csv": {
+		"metaTitle": "Importa fichas de Google Play desde un CSV | SDKDue",
+		"metaDescription": "Importa muchas fichas de Google Play a SDKDue desde un solo archivo CSV: parte de la plantilla, revisa cada fila sin guardar nada y luego aplica la importación.",
+		"intro": "La importación añade o actualiza muchas fichas desde un solo archivo CSV. Cada fila describe un tipo de dispositivo de una ficha. La vista previa no guarda nada, así que puedes revisar cada fila antes de aplicarla.",
+		"before": "Necesitas un archivo CSV en UTF-8 con una fila de encabezado, o la plantilla rellenada. La página de importación indica sus límites de filas y de tamaño.",
+		"steps": {
+			"open": {
+				"title": "Abre la importación",
+				"text": "En la navegación, selecciona <ui>common:nav.import</ui>. El botón <ui>portfolio:actions.import</ui> de la cartera abre la misma página."
+			},
+			"template": {
+				"title": "Parte de la plantilla",
+				"text": "Selecciona <ui>imports:template.download</ui> para obtener un archivo con todas las columnas y una fila de ejemplo. La página de ayuda <ui>common:helpTopics.csv</ui> explica cada columna."
+			},
+			"file": {
+				"title": "Añade tu archivo",
+				"text": "Selecciona <ui>imports:file.upload</ui> o pega el texto en el campo <ui>imports:file.pasteLabel</ui>."
+			},
+			"preview": {
+				"title": "Revisa las filas",
+				"text": "Selecciona <ui>imports:preview.action</ui>. La vista previa cuenta las fichas que crearía, actualizaría u omitiría y muestra cada fila con sus errores. Todavía no se guarda nada."
+			},
+			"apply": {
+				"title": "Aplica la importación",
+				"text": "Selecciona el botón de aplicar que hay debajo de la vista previa: indica cuántas filas escribe. Las filas con errores se omiten. Una vista previa caduca pasado un tiempo, y si la cartera ha cambiado desde entonces se pide una nueva."
+			},
+			"result": {
+				"title": "Consulta el resultado",
+				"text": "Bajo <ui>imports:result.heading</ui> se cuenta lo que se creó y se actualizó, y se nombra cualquier cuenta de desarrollador nueva. Selecciona <ui>imports:result.open</ui> para ver las fichas."
+			}
+		},
+		"live": {
+			"review": "Revisa los recuentos y las filas. Una fila con un error se omite: corrígela en tu archivo y vuelve a generar la vista previa."
+		},
+		"liveTitle": {
+			"review": "Revisa la vista previa"
+		},
+		"trouble": "Se rechaza una fila o no se ofrece ningún botón de aplicar. El error de cada fila indica la columna: corrige el archivo y selecciona <ui>imports:preview.again</ui>. Si no hay botón de aplicar, todas las filas tienen un error o las fichas nuevas superarían el límite de fichas de la cuenta.",
+		"result": "Tus fichas están en la cartera, cada una con un estado calculado a partir de su API de destino."
+	},
+	"read-a-deadline-status": {
+		"metaTitle": "Estado del plazo de la API de destino | SDKDue",
+		"metaDescription": "Qué significa cada estado de SDKDue, de vencido a conforme: lee los recuentos, la fecha determinante y la regla de una ficha y el destino de cada dispositivo.",
+		"intro": "Cada tipo de dispositivo de una ficha recibe un estado, calculado a partir de la API de destino de su último bundle de producción y de las reglas de Google Play vigentes. Una ficha muestra el más urgente.",
+		"before": "Necesitas al menos una ficha en la cartera.",
+		"steps": {
+			"counts": {
+				"title": "Lee los recuentos",
+				"text": "En la parte superior de <ui>common:nav.portfolio</ui> hay un recuento por estado, del más urgente al menos urgente: <ui>common:deadlineStatus.overdue</ui>, <ui>common:deadlineStatus.due</ui>, <ui>common:deadlineStatus.update_blocked</ui> y así hasta <ui>common:deadlineStatus.compliant</ui>. Selecciona un recuento para ver solo esas fichas."
+			},
+			"column": {
+				"title": "Lee una fila",
+				"text": "La columna <ui>portfolio:table.status</ui> muestra el estado de cada ficha. A su lado, la columna de fecha indica la fecha determinante, los días restantes y la regla de la que procede."
+			},
+			"open": {
+				"title": "Abre una ficha",
+				"text": "Selecciona el nombre de una ficha para abrir su página."
+			},
+			"header": {
+				"title": "Lee el resumen",
+				"text": "Debajo del nombre, el resumen indica qué tipo de dispositivo fija el estado y por qué, con la fecha determinante y la versión de la regla de la que procede."
+			},
+			"targets": {
+				"title": "Revisa cada tipo de dispositivo",
+				"text": "En <ui>listing:overview.targetsTitle</ui> ves el estado propio de cada tipo de dispositivo, su API de destino frente al nivel que exige la regla y el siguiente ciclo cuando Google lo ha anunciado."
+			},
+			"help": {
+				"title": "Descubre cómo funcionan los estados",
+				"text": "Selecciona <ui>common:helpTopics.statuses</ui> para ver cada estado, qué significa y qué hacer al respecto."
+			}
+		},
+		"live": {
+			"portfolio": "Selecciona <ui>common:nav.portfolio</ui> en la navegación.",
+			"empty": "Tu cartera aún no tiene ninguna ficha, así que no hay ningún estado que consultar. Primero añade una ficha o importa un archivo CSV."
+		},
+		"liveTitle": {
+			"portfolio": "Abre la cartera",
+			"empty": "Aún no hay nada que consultar"
+		},
+		"trouble": "Una ficha aparece como <ui>common:deadlineStatus.unverified</ui>. A SDKDue le falta su API de destino: edita la ficha e introdúcela. Exento y prorrogado dependen de tu confirmación, y la página lo indica.",
+		"result": "Sabes qué fichas necesitan trabajo primero, y por qué."
+	},
+	"record-an-extension": {
+		"metaTitle": "Registra una prórroga de Play Console | SDKDue",
+		"metaDescription": "Registra la prórroga que solicitaste en Play Console: elige la regla que prorroga, su estado y su fecha de fin, confírmala y SDKDue moverá el plazo.",
+		"intro": "Google Play te permite solicitar en Play Console más tiempo para cumplir una regla de API de destino. SDKDue no puede ver Play Console, así que registras aquí cada solicitud. Una prórroga aprobada lleva la fecha determinante a su fin en cuanto la confirmas.",
+		"before": "Necesitas la ficha en la cartera y, desde Play Console, el estado de la prórroga y el día en que termina si está aprobada.",
+		"steps": {
+			"open": {
+				"title": "Abre la ficha",
+				"text": "En <ui>common:nav.portfolio</ui>, selecciona el nombre de la ficha."
+			},
+			"tab": {
+				"title": "Abre Prórrogas",
+				"text": "Selecciona la pestaña <ui>listing:tabs.extensions</ui>. Muestra cada tipo de dispositivo con las prórrogas registradas para él."
+			},
+			"add": {
+				"title": "Empieza un registro",
+				"text": "Selecciona <ui>listing:extensions.add</ui> en el tipo de dispositivo al que corresponde la prórroga."
+			},
+			"details": {
+				"title": "Describe la prórroga",
+				"text": "Elige la <ui>listing:extensions.form.rule</ui> y el <ui>listing:extensions.form.state</ui>. Para una prórroga aprobada, rellena el campo <ui>listing:extensions.form.until</ui> tal como lo muestra Play Console."
+			},
+			"confirm": {
+				"title": "Confírmala",
+				"text": "Marca la casilla <ui>listing:extensions.form.confirmed</ui>. Una prórroga aprobada solo cuenta una vez confirmada, y SDKDue registra quién la confirmó y cuándo."
+			},
+			"save": {
+				"title": "Guarda el registro",
+				"text": "Selecciona <ui>listing:extensions.form.submit</ui>. El estado y la fecha determinante se actualizan al instante."
+			}
+		},
+		"live": {
+			"empty": "Tu cartera aún no tiene ninguna ficha. Añade primero una ficha y luego registra su prórroga.",
+			"rule": "Elige la <ui>listing:extensions.form.rule</ui>. La lista contiene las reglas publicadas para este tipo de dispositivo.",
+			"state": "Elige el <ui>listing:extensions.form.state</ui> que muestra Play Console.",
+			"until": "Rellena el campo <ui>listing:extensions.form.until</ui> con el último día de la prórroga aprobada."
+		},
+		"liveTitle": {
+			"empty": "Aún no hay nada que registrar",
+			"rule": "Elige la regla",
+			"state": "Elige el estado",
+			"until": "Introduce la fecha de fin"
+		},
+		"trouble": "El estado no cambia después de guardar. Comprueba que la prórroga esté aprobada, confirmada y tenga su fecha de fin. Si la ventana indica que no hay ninguna regla que prorrogar, este tipo de dispositivo aún no tiene ninguna regla publicada.",
+		"result": "La prórroga queda registrada. Una vez aprobada y confirmada, la fecha determinante pasa a su fin y la ficha aparece como prorrogada."
+	},
+	"add-upgrade-evidence": {
+		"metaTitle": "Añade pruebas de una nueva API de destino | SDKDue",
+		"metaDescription": "Conserva la prueba de que se subió la API de destino de una app: añade a una ficha una solicitud de cambios, nota de versión o compilación, con nota y nivel.",
+		"intro": "Una prueba es un enlace o una nota que demuestra que se subió una API de destino: una solicitud de cambios, una nota de versión, una compilación o una página de Play Console. El registro de excepciones muestra la prueba más reciente junto a cada estado, para un cliente o un auditor.",
+		"before": "Necesitas la ficha en la cartera y un enlace https o una nota breve.",
+		"steps": {
+			"open": {
+				"title": "Abre la ficha",
+				"text": "En <ui>common:nav.portfolio</ui>, selecciona el nombre de la ficha."
+			},
+			"tab": {
+				"title": "Abre Pruebas",
+				"text": "Selecciona la pestaña <ui>listing:tabs.evidence</ui>."
+			},
+			"add": {
+				"title": "Empieza un registro",
+				"text": "Selecciona <ui>listing:evidence.add</ui>."
+			},
+			"details": {
+				"title": "Describe la prueba",
+				"text": "Elige el <ui>listing:evidence.form.kind</ui> y luego introduce un <ui>listing:evidence.form.url</ui> (solo https), una <ui>listing:evidence.form.note</ui> o ambos. Si muestra un nivel, rellena el campo <ui>listing:evidence.form.targetSdk</ui>."
+			},
+			"save": {
+				"title": "Guarda el registro",
+				"text": "Selecciona <ui>listing:evidence.form.submit</ui> en la parte inferior de la ventana. El registro muestra el día en que se añadió. SDKDue guarda el enlace como texto y nunca lo abre."
+			}
+		},
+		"live": {
+			"empty": "Tu cartera aún no tiene ninguna ficha. Añade primero una ficha y luego sus pruebas.",
+			"kind": "Elige el <ui>listing:evidence.form.kind</ui> de prueba.",
+			"link": "Pega un <ui>listing:evidence.form.url</ui> que empiece por https o escribe una <ui>listing:evidence.form.note</ui> en su lugar.",
+			"level": "Si la prueba muestra la nueva API de destino, introdúcela en el campo <ui>listing:evidence.form.targetSdk</ui>."
+		},
+		"liveTitle": {
+			"empty": "Aún no hay dónde añadirla",
+			"kind": "Elige el tipo",
+			"link": "Añade un enlace o una nota",
+			"level": "Introduce el nivel que muestra"
+		},
+		"trouble": "Se rechaza el enlace. Comprueba que empiece por https://. Un registro necesita un enlace, una nota o ambos.",
+		"result": "La prueba está en la ficha y en el próximo registro que exportes."
+	},
+	"set-reminder-stages-and-a-channel": {
+		"metaTitle": "Etapas de recordatorio y canal de avisos | SDKDue",
+		"metaDescription": "Elige cuántos días antes de cada plazo te avisa SDKDue, activa los recordatorios y añade un canal: correo, Slack, Discord, Telegram o un webhook.",
+		"intro": "Los recordatorios se envían un número fijo de días antes de la fecha determinante de cada ficha y el mismo día, por la mañana en la zona horaria de tu cuenta. Mientras una ficha siga con retraso después de su fecha, vuelven con el intervalo que elijas. Un mensaje por canal enumera todas las fichas que han llegado a una etapa. Van al correo de tu cuenta y a los canales que añadas.",
+		"before": "Necesitas al menos una ficha con fecha determinante para que se envíe un recordatorio.",
+		"steps": {
+			"open": {
+				"title": "Abre los ajustes de recordatorios",
+				"text": "En la navegación, selecciona <ui>common:nav.reminders</ui>."
+			},
+			"switch": {
+				"title": "Activa los recordatorios",
+				"text": "Comprueba que la opción <ui>settings:reminders.enabled</ui> esté activada. Debajo, la página indica cuándo se envían los recordatorios en tu zona horaria."
+			},
+			"stages": {
+				"title": "Elige las etapas",
+				"text": "En <ui>settings:reminders.stages.legend</ui>, cada etapa es un número de días antes de la fecha. Escribe un número en el campo <ui>settings:reminders.stages.addLabel</ui> y selecciona <ui>settings:reminders.stages.add</ui>, o quita una etapa con su aspa. Selecciona <ui>settings:reminders.stages.restore</ui> para volver a los valores predeterminados."
+			},
+			"save": {
+				"title": "Guarda el plan",
+				"text": "Selecciona <ui>common:actions.save</ui> en la parte inferior de la página. Aparece en cuanto cambias algo."
+			},
+			"channels": {
+				"title": "Abre los canales",
+				"text": "Selecciona <ui>common:nav.channels</ui> en la navegación, o <ui>settings:reminders.channels</ui> en la página de recordatorios."
+			},
+			"add": {
+				"title": "Añade un canal",
+				"text": "Selecciona <ui>channels:add</ui>."
+			},
+			"details": {
+				"title": "Describe el canal",
+				"text": "Elige el <ui>channels:form.type</ui>, dale un <ui>channels:form.name</ui> e indica adónde envía: direcciones de correo, la dirección de un webhook de Slack o Discord, el token de un bot y un chat de Telegram, o la URL de un webhook."
+			},
+			"create": {
+				"title": "Crea el canal",
+				"text": "Selecciona <ui>channels:form.add</ui>. Un canal webhook muestra entonces su secreto de firma una sola vez: cópialo antes de cerrar la ventana."
+			}
+		},
+		"live": {
+			"type": "Elige el <ui>channels:form.type</ui>.",
+			"name": "Dale al canal un <ui>channels:form.name</ui> que reconozcas y luego indica adónde envía."
+		},
+		"liveTitle": {
+			"type": "Elige el tipo",
+			"name": "Pon nombre al canal"
+		},
+		"trouble": "No llega ningún recordatorio. Comprueba que la opción <ui>settings:reminders.enabled</ui> esté activada y que la fecha determinante de alguna ficha coincida con una de tus etapas. En un canal, selecciona <ui>channels:test.button</ui> para comprobar que recibe mensajes.",
+		"result": "Los recordatorios se envían en tus etapas, al correo de tu cuenta y al canal que añadiste."
+	},
+	"push-from-ci-with-an-api-key": {
+		"metaTitle": "Envía cada versión desde CI con una clave API | SDKDue",
+		"metaDescription": "Crea una clave API de SDKDue con acceso completo, guárdala como secreto de tu sistema de compilación y comunica la API de destino y el código de cada versión.",
+		"intro": "Tu proceso de compilación puede comunicar a SDKDue la API de destino y el código de versión de cada versión de producción, para que los estados y los recordatorios sigan tus publicaciones sin que nadie tenga que escribirlos.",
+		"before": "Necesitas acceso a los secretos de tu sistema de compilación.",
+		"steps": {
+			"open": {
+				"title": "Abre las claves API",
+				"text": "En la navegación, selecciona <ui>common:nav.apiKeys</ui>."
+			},
+			"create": {
+				"title": "Crea la clave",
+				"text": "Selecciona <ui>apiKeys:create.button</ui>, rellena el campo <ui>apiKeys:create.nameLabel</ui>, elige <ui>apiKeys:permissions.full</ui> en <ui>apiKeys:permissions.scope</ui> y luego selecciona <ui>apiKeys:create.submit</ui>."
+			},
+			"copy": {
+				"title": "Copia la clave ahora",
+				"text": "Selecciona <ui>apiKeys:create.copy</ui> y guarda la clave como secreto de tu sistema de compilación; después selecciona <ui>apiKeys:create.done</ui>. Solo se muestra una vez."
+			},
+			"pipeline": {
+				"title": "Añade el paso al proceso",
+				"text": "Selecciona <ui>apiKeys:docsLink</ui>. En <ui>apiKeys:docs.ci.heading</ui>, copia el paso en tu proceso de compilación, después del trabajo que sube el bundle a Google Play, y rellena sus variables."
+			}
+		},
+		"live": {
+			"name": "Escribe en el campo <ui>apiKeys:create.nameLabel</ui> un nombre que diga dónde se usa la clave, por ejemplo el nombre de tu proceso de compilación.",
+			"scope": "Elige <ui>apiKeys:permissions.full</ui>: el proceso de compilación escribe cada versión.",
+			"submit": "Selecciona <ui>apiKeys:create.submit</ui>.",
+			"docs": "Selecciona <ui>apiKeys:docsLink</ui>."
+		},
+		"liveTitle": {
+			"name": "Pon nombre a la clave",
+			"scope": "Permite la escritura",
+			"submit": "Créala",
+			"docs": "Abre la documentación de la API"
+		},
+		"trouble": "El proceso de compilación recibe un 401 o un 403. Un 401 significa que la clave falta, está revocada o ha caducado. Un 403 significa que puede que la clave sea solo de lectura: crea una con <ui>apiKeys:permissions.full</ui>.",
+		"result": "Ahora cada versión actualiza la API de destino y el código de versión de su ficha, y el estado se actualiza con ellos."
+	},
+	"export-the-exception-register": {
+		"metaTitle": "Exporta el registro de excepciones de API | SDKDue",
+		"metaDescription": "Exporta para tu cliente un registro de los destinos de Google Play no conformes: por qué, para cuándo, quién lo corrige y la última prueba, en CSV o PDF.",
+		"intro": "El registro de excepciones enumera cada destino de la vista actual que no es conforme: por qué, para cuándo, quién se encarga de corregirlo y la prueba más reciente, con el conjunto de reglas con el que se comprobó. Se exporta en CSV o como documento PDF.",
+		"before": "Necesitas fichas en la cartera.",
+		"steps": {
+			"filter": {
+				"title": "Elige qué incluir",
+				"text": "En <ui>common:nav.portfolio</ui>, usa <ui>portfolio:actions.filters</ui> y los recuentos de estado para mostrar las fichas que debe cubrir el registro. Se mantienen el cliente, la cuenta de desarrollador, el tipo de dispositivo y el estado."
+			},
+			"open": {
+				"title": "Abre la exportación",
+				"text": "Selecciona <ui>portfolio:actions.export</ui>."
+			},
+			"format": {
+				"title": "Elige el formato",
+				"text": "En <ui>portfolio:register.format.label</ui>, elige <ui>portfolio:register.format.csv</ui> para trabajar con los datos o <ui>portfolio:register.format.pdf</ui> para enviar un documento."
+			},
+			"prepared-for": {
+				"title": "Indica para quién es",
+				"text": "Si quieres, rellena el campo <ui>portfolio:register.preparedFor</ui>, por ejemplo con el nombre del cliente. En <ui>portfolio:register.filtersLabel</ui> ves los filtros que usa el registro."
+			},
+			"download": {
+				"title": "Descárgalo",
+				"text": "Selecciona <ui>portfolio:register.export.csv</ui> o <ui>portfolio:register.export.pdf</ui>. El archivo se descarga al instante."
+			}
+		},
+		"live": {
+			"portfolio": "Selecciona <ui>common:nav.portfolio</ui> en la navegación.",
+			"empty": "Tu cartera aún no tiene ninguna ficha, así que el registro estaría vacío. Primero añade o importa fichas.",
+			"filters": "En <ui>portfolio:register.filtersLabel</ui> ves los filtros que usa el registro. La búsqueda, el responsable y la vista de archivadas no lo reducen."
+		},
+		"liveTitle": {
+			"portfolio": "Abre la cartera",
+			"empty": "Aún no hay nada que exportar",
+			"filters": "Revisa los filtros"
+		},
+		"trouble": "Faltan fichas en el registro. Borra los filtros antes de abrir la exportación.",
+		"result": "El registro está descargado, con los filtros que usó y el conjunto de reglas detrás de cada estado."
+	}
+}

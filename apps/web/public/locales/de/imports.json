@@ -1,0 +1,106 @@
+{
+	"page": {
+		"title": "Einträge aus einer CSV-Datei importieren",
+		"description": "Fügen Sie viele Einträge auf einmal hinzu oder aktualisieren Sie sie. Prüfen Sie zuerst die Vorschau: Bis Sie übernehmen, ändert sich nichts."
+	},
+	"template": {
+		"heading": "Mit der Vorlage beginnen",
+		"body": "Die Vorlage enthält jede Spalte, die SDKDue liest, und eine Beispielzeile. Eine leere Zelle in Ihrer Datei behält den bereits gespeicherten Wert.",
+		"download": "Vorlage herunterladen",
+		"error": "Die Vorlage konnte nicht heruntergeladen werden. Versuchen Sie es erneut"
+	},
+	"file": {
+		"heading": "Ihre Datei hinzufügen",
+		"limits": "Bis zu {{size}} MB und {{rows}} Zeilen, mit den Spaltennamen in der ersten Zeile.",
+		"upload": "CSV-Datei auswählen",
+		"chosen": "Geladen: {{name}}",
+		"pasteLabel": "Oder fügen Sie den CSV-Text ein",
+		"notCsv": "Wählen Sie eine Datei, deren Name auf .csv endet.",
+		"tooLarge": "Die Datei ist größer als {{size}} MB. Teilen Sie sie auf und importieren Sie jeden Teil.",
+		"readError": "Die Datei konnte nicht gelesen werden. Versuchen Sie es erneut oder fügen Sie ihren Text ein.",
+		"required": "Wählen Sie eine CSV-Datei oder fügen Sie CSV-Text ein.",
+		"drop": "oder hier ablegen"
+	},
+	"preview": {
+		"action": "Vorschau",
+		"running": "Datei wird geprüft…",
+		"again": "Erneut prüfen",
+		"errorTitle": "Die Datei kann nicht importiert werden",
+		"error": "Die Datei konnte nicht geprüft werden. Versuchen Sie es erneut.",
+		"heading": "Vorschau",
+		"description": "Noch hat sich nichts geändert. Prüfen Sie jede Zeile und übernehmen Sie dann.",
+		"accounts_one": "Beim Übernehmen wird außerdem {{count}} Entwicklerkonto angelegt:",
+		"accounts_other": "Beim Übernehmen werden außerdem {{count}} Entwicklerkonten angelegt:",
+		"stale": "Der Text wurde nach der Vorschau geändert. Prüfen Sie ihn erneut, bevor Sie ihn übernehmen.",
+		"expired": "Diese Vorschau ist um {{time}} abgelaufen. Prüfen Sie die Datei erneut, um sie zu übernehmen.",
+		"validUntil": "Diese Vorschau kann bis {{time}} übernommen werden."
+	},
+	"counts": {
+		"create": "Neu anzulegen",
+		"update": "Zu aktualisieren",
+		"unchanged": "Unverändert",
+		"error": "Mit Fehlern",
+		"over_limit": "Über dem Eintragslimit"
+	},
+	"table": {
+		"caption": "Zeilen der Datei",
+		"onlyErrors": "Nur Zeilen mit Fehlern",
+		"line": "Zeile",
+		"package": "Paket",
+		"formFactor": "Formfaktor",
+		"action": "Ergebnis",
+		"details": "Änderungen oder Probleme",
+		"onlyOverLimit": "Nur Zeilen über dem Eintragslimit"
+	},
+	"action": {
+		"create": "Anlegen",
+		"update": "Aktualisieren",
+		"unchanged": "Unverändert",
+		"error": "Nicht importiert",
+		"over_limit": "Über dem Eintragslimit"
+	},
+	"limit": {
+		"title": "Einige Zeilen überschreiten das Eintragslimit des Kontos",
+		"body_one": "Ein Konto fasst bis zu {{limit}} Einträge, archivierte eingeschlossen, und {{active}} ist belegt. Zeilen, die noch passen, werden übernommen; Zeilen, die weitere Einträge hinzufügen würden, werden übersprungen. Löschen Sie nicht mehr benötigte Einträge, um den Rest zu importieren.",
+		"body_other": "Ein Konto fasst bis zu {{limit}} Einträge, archivierte eingeschlossen, und {{active}} sind belegt. Zeilen, die noch passen, werden übernommen; Zeilen, die weitere Einträge hinzufügen würden, werden übersprungen. Löschen Sie nicht mehr benötigte Einträge, um den Rest zu importieren.",
+		"rows_one": "{{rows}} Zeile liegt über dem Limit, in Zeile:",
+		"rows_other": "{{rows}} Zeilen liegen über dem Limit, in den Zeilen:"
+	},
+	"apply": {
+		"action_one": "{{count}} Zeile übernehmen",
+		"action_other": "{{count}} Zeilen übernehmen",
+		"running": "Wird übernommen…",
+		"conflictTitle": "Ihr Portfolio hat sich geändert",
+		"conflict": "Ihr Portfolio hat sich nach dieser Vorschau geändert, das Ergebnis könnte also abweichen. Prüfen Sie die Datei erneut und übernehmen Sie sie dann.",
+		"error": "Der Import konnte nicht übernommen werden"
+	},
+	"blocked": {
+		"lines": "Zeilen mit Fehlern:",
+		"nothing": "Jede Zeile entspricht bereits Ihrem Portfolio. Es gibt nichts zu übernehmen.",
+		"onlyErrors_one": "{{count}} Zeile hat einen Fehler und keine andere Zeile legt einen Eintrag an oder aktualisiert ihn. Korrigieren Sie die Datei und prüfen Sie erneut.",
+		"onlyErrors_other": "{{count}} Zeilen haben Fehler und keine andere Zeile legt einen Eintrag an oder aktualisiert ihn. Korrigieren Sie die Datei und prüfen Sie erneut.",
+		"overLimit_one": "{{count}} Zeile würde einen Eintrag über das Eintragslimit hinaus hinzufügen, und keine andere Zeile legt einen Eintrag an oder ändert ihn. Löschen Sie nicht mehr benötigte Einträge und erstellen Sie dann erneut eine Vorschau.",
+		"overLimit_other": "{{count}} Zeilen würden Einträge über das Eintragslimit hinaus hinzufügen, und keine andere Zeile legt einen Eintrag an oder ändert ihn. Löschen Sie nicht mehr benötigte Einträge und erstellen Sie dann erneut eine Vorschau."
+	},
+	"partial": {
+		"skipped_one": "{{count}} Zeile hat einen Fehler und wird übersprungen: Sie wird nicht importiert. Beim Übernehmen werden die übrigen Zeilen importiert.",
+		"skipped_other": "{{count}} Zeilen haben Fehler und werden übersprungen: Sie werden nicht importiert. Beim Übernehmen werden die übrigen Zeilen importiert.",
+		"overLimit_one": "{{count}} Zeile würde einen Eintrag über das Eintragslimit hinaus hinzufügen und wird übersprungen, in Zeile:",
+		"overLimit_other": "{{count}} Zeilen würden Einträge über das Eintragslimit hinaus hinzufügen und werden übersprungen, in den Zeilen:"
+	},
+	"result": {
+		"heading": "Import übernommen",
+		"body": "Die Zeilen wurden in Ihr Portfolio geschrieben. Der Verlauf jedes Eintrags hält den Import fest.",
+		"accounts_one": "{{count}} Entwicklerkonto wurde angelegt:",
+		"accounts_other": "{{count}} Entwicklerkonten wurden angelegt:",
+		"open": "Portfolio öffnen",
+		"again": "Weitere Datei importieren"
+	},
+	"countsApplied": {
+		"create": "Erstellt",
+		"update": "Aktualisiert",
+		"unchanged": "Unverändert",
+		"error": "Wegen Fehlern übersprungen",
+		"over_limit": "Übersprungen, über dem Eintragslimit"
+	}
+}

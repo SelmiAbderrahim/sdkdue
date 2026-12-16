@@ -1,0 +1,196 @@
+{
+	"title": "Clés API",
+	"loadError": "Les clés API n'ont pas pu être chargées. Réessayez pour rétablir la liste.",
+	"description": "Créez et gérez des clés API pour l'API REST de SDKDue.",
+	"create": {
+		"button": "Créer une clé API",
+		"title": "Créer une clé API",
+		"description": "Donnez un nom à votre clé. Le secret n'est affiché qu'une seule fois — conservez-le en lieu sûr.",
+		"nameLabel": "Nom",
+		"namePlaceholder": "Exemple : Pipeline CI",
+		"submit": "Créer la clé",
+		"creating": "Création…",
+		"cancel": "Annuler",
+		"secretLabel": "Votre clé API",
+		"secretHint": "Copiez-la maintenant. Vous ne pourrez plus la revoir.",
+		"copy": "Copier",
+		"copied": "Copié",
+		"done": "Terminé",
+		"error": "Échec de la création de la clé API",
+		"privilegeFull": "Cette clé aura un accès complet (lecture et écriture) à votre compte via l’API. Traitez-la comme un mot de passe.",
+		"reveal": "Afficher la clé",
+		"hide": "Masquer la clé",
+		"closeConfirm": "Vous n’avez pas copié cette clé. La fermer l’oublie définitivement. Fermer quand même ?",
+		"closeTitle": "Fermer sans copier la clé ?",
+		"privilegeRead": "Cette clé sera en lecture seule : elle peut lire les données de votre compte via l’API mais ne peut rien modifier.",
+		"copyFailed": "Impossible de copier. Sélectionnez la clé et copiez-la vous-même"
+	},
+	"list": {
+		"name": "Nom",
+		"prefix": "Clé",
+		"created": "Créée le",
+		"lastUsed": "Dernière utilisation",
+		"never": "Jamais",
+		"actions": "Actions",
+		"empty": "Aucune clé API pour le moment."
+	},
+	"revoke": {
+		"button": "Révoquer",
+		"title": "Révoquer la clé API",
+		"description": "Révoquer « {{name}} » rompt immédiatement toute intégration qui l'utilise. Cette action est irréversible.",
+		"confirmLabel": "Saisissez REVOKE pour confirmer",
+		"confirmWord": "REVOKE",
+		"submit": "Révoquer la clé",
+		"revoking": "Révocation…",
+		"cancel": "Annuler",
+		"success": "Clé API révoquée",
+		"error": "Échec de la révocation de la clé API"
+	},
+	"permissions": {
+		"scope": "Autorisations",
+		"read": "Lecture seule",
+		"full": "Accès complet (lecture et écriture)",
+		"expiry": "Date d’expiration (UTC)",
+		"expiryHint": "Laissez vide pour une durée illimitée. La clé expire à 23:59:59 UTC à cette date.",
+		"expiryInvalid": "Choisissez une date après aujourd’hui (UTC).",
+		"expires": "Expire le {{date}}",
+		"noExpiry": "Sans expiration",
+		"expiryLocal": "Dans votre fuseau horaire, la clé cesse de fonctionner le {{local}} ({{zone}}), soit {{utc}} UTC."
+	},
+	"revoked": "Révoquée",
+	"revokedOn": "Révoquée le {{date}}",
+	"expired": "Expirée",
+	"remove": "Retirer de la liste",
+	"removeError": "Impossible de retirer cette clé révoquée. Réessayez.",
+	"docsLink": "Documentation de l’API",
+	"docs": {
+		"title": "Documentation de l’API",
+		"description": "Envoyez l’API cible de chaque version depuis votre pipeline de build et lisez votre portfolio en HTTPS.",
+		"keysLink": "Gérer les clés API",
+		"base": {
+			"heading": "URL de base et authentification",
+			"baseUrl": "URL de base",
+			"authLabel": "En-tête Authorization",
+			"auth": "Envoyez une clé API avec chaque requête. Les clés se créent sur la page Clés API et ne s’affichent qu’une fois.",
+			"scopes": "Une clé en lecture seule peut appeler toutes les routes GET. Enregistrer une cible nécessite une clé avec accès complet.",
+			"envelope": "Chaque réponse est en JSON. Une réponse réussie porte son résultat sous data.",
+			"language": "Les messages d’erreur suivent l’en-tête Accept-Language : anglais, arabe, français, allemand ou espagnol.",
+			"rateLimit": "Chaque clé a une limite de requêtes par minute. Au-delà, l’API répond 429 avec un en-tête Retry-After."
+		},
+		"ci": {
+			"heading": "Envoyer une version depuis votre pipeline de build",
+			"body": "Ajoutez cette étape après le job qui envoie le bundle sur Google Play. Elle enregistre l’API cible et le code de version déclarés par le bundle de production, pour que les statuts et les rappels suivent la version.",
+			"snippetLabel": "Étape du pipeline de build (curl)",
+			"variables": {
+				"SDKDUE_API_KEY": "Une clé API avec accès complet, stockée comme secret de votre système de build.",
+				"PACKAGE_NAME": "Le nom de package de l’application, tel que dans Google Play.",
+				"TARGET_SDK": "Le niveau d’API cible du bundle que vous avez publié.",
+				"VERSION_CODE": "Le code de version de ce bundle."
+			},
+			"formFactor": "Remplacez {{value}} par le format d’appareil du bundle. Valeurs acceptées :",
+			"result": "Un nouveau nom de package ajoute la fiche, dans la limite de fiches du compte. La réponse est 201 quand la fiche a été ajoutée, 200 sinon."
+		},
+		"routesHeading": "Routes de l’API",
+		"routes": {
+			"ping": "Vérifie que la clé fonctionne.",
+			"listings": "Liste vos fiches actives avec leurs cibles et leurs statuts. Les filtres peuvent être combinés.",
+			"listing": "Renvoie une fiche, trouvée par son nom de package.",
+			"target": "Enregistre ce que déclare le dernier bundle de production d’un format d’appareil. Les champs omis gardent leur valeur enregistrée. Un nouveau nom de package ajoute la fiche.",
+			"policyRules": "Liste les règles d’API cible de Google Play en vigueur et l’éventuel prochain cycle provisoire, chacune avec son origine et sa version.",
+			"register": "Renvoie le registre des exceptions : chaque cible non conforme, avec l’ensemble de règles qui a servi au calcul."
+		},
+		"access": {
+			"read": "Toute clé, en lecture seule ou avec accès complet.",
+			"full": "Nécessite une clé avec accès complet."
+		},
+		"paramsCaption": "Paramètres de {{path}}",
+		"param": "Paramètre",
+		"in": "Emplacement",
+		"meaning": "Signification",
+		"field": "Champ",
+		"response": "Réponse",
+		"location": {
+			"query": "Chaîne de requête",
+			"path": "Chemin",
+			"body": "Corps JSON"
+		},
+		"params": {
+			"status": "Uniquement les fiches ayant ce statut.",
+			"formFactor": "Uniquement ce format d’appareil.",
+			"client": "Uniquement ce client.",
+			"developerAccountId": "Uniquement ce compte développeur.",
+			"limit": "Nombre de fiches à renvoyer, de 1 à 100. Par défaut : 50.",
+			"offset": "Nombre de fiches à ignorer. Par défaut : 0.",
+			"packageName": "Le nom de package de la fiche.",
+			"formFactorPath": "Le format d’appareil du bundle.",
+			"targetSdk": "Le niveau d’API cible déclaré par le bundle.",
+			"versionCode": "Le code de version du bundle.",
+			"versionName": "Le nom de version du bundle.",
+			"bundleDate": "Le jour où le bundle est passé en production, au format YYYY-MM-DD. Un jour qui n’a encore commencé nulle part (après la date du jour en UTC+14) est refusé.",
+			"title": "Le nom de la fiche. Utilisé seulement quand la fiche n’existe pas encore."
+		},
+		"fields": {
+			"heading": "Champs d’une fiche",
+			"body": "Chaque route qui renvoie une fiche l’écrit avec ces champs. Les dates sont des jours calendaires au format YYYY-MM-DD.",
+			"listing": "Fiche",
+			"target": "Chaque élément de targets",
+			"values": "Valeurs possibles",
+			"listingFields": {
+				"packageName": "Le nom de package de l’application.",
+				"title": "Le nom de la fiche.",
+				"client": "Le client, ou null.",
+				"owner": "La personne responsable, ou null.",
+				"developerAccount": "Le compte développeur, ou null.",
+				"archived": "Indique si la fiche est archivée.",
+				"status": "Le statut de la fiche : celui de sa pire cible, une cible qui compte comme en retard tant qu’une déclaration n’est pas confirmée comptant comme en retard.",
+				"targets": "Un élément par format d’appareil.",
+				"needsConfirmation": "Le nombre de cibles non vérifiées qui demandent une confirmation."
+			},
+			"targetFields": {
+				"formFactor": "Le format d’appareil.",
+				"targetSdk": "Le niveau d’API cible du dernier bundle de production, ou null s’il est inconnu.",
+				"versionCode": "Le code de version du bundle, ou null.",
+				"versionName": "Le nom de version du bundle, ou null.",
+				"bundleDate": "Le jour où le bundle est passé en production, ou null.",
+				"source": "L’origine des valeurs.",
+				"updatedAt": "Le moment où les valeurs ont été enregistrées pour la dernière fois.",
+				"status": "Le statut de ce format d’appareil.",
+				"reason": "La raison de ce statut.",
+				"requiredSdk": "Le niveau que doivent cibler les nouvelles applications et les mises à jour, ou null.",
+				"existingMinSdk": "Le niveau que doivent cibler les applications existantes pour rester visibles des nouveaux utilisateurs, ou null.",
+				"governingDate": "La date vers laquelle le statut décompte, ou null.",
+				"days": "Jours restants jusqu’à la date de référence ; négatif une fois celle-ci passée.",
+				"rule": "Le cycle et la version de la règle utilisée, ou null.",
+				"countsAs": "Pour une cible non vérifiée : le statut qu’elle prend tant que sa déclaration n’est pas confirmée ; sinon null."
+			}
+		},
+		"errors": {
+			"heading": "Erreurs",
+			"body": "Une erreur répond avec un statut HTTP et un corps JSON de cette forme ; details n’est présent que pour les erreurs de validation et nomme chaque champ refusé.",
+			"shapeLabel": "Corps de l’erreur",
+			"status": "Statut HTTP",
+			"code": "Code d’erreur",
+			"meaning": "Signification",
+			"codes": {
+				"unauthorized": "Aucune clé n’a été envoyée, ou la clé est invalide, expirée ou révoquée.",
+				"forbidden": "La clé n’autorise pas cette route.",
+				"not_found": "Aucune fiche n’a ce nom de package, ou l’adresse n’existe pas.",
+				"limit_reached": "La limite de fiches du compte est atteinte.",
+				"validation_error": "Un paramètre ou le corps de la requête n’est pas valide.",
+				"rate_limited": "Trop de requêtes. Attendez le délai indiqué dans Retry-After.",
+				"internal": "SDKDue n’a pas pu traiter la requête. Le message contient une référence pour l’assistance.",
+				"service_unavailable": "SDKDue est brièvement indisponible. Réessayez dans un instant."
+			},
+			"sample": {
+				"message": "Requête invalide",
+				"field": "Saisissez un niveau d’API entre {{min}} et {{max}}."
+			}
+		},
+		"toc": {
+			"heading": "Sur cette page",
+			"jump": "Aller à une section",
+			"anchor": "Lien vers cette section : {{section}}"
+		},
+		"requiredBadge": "Obligatoire"
+	}
+}

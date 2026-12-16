@@ -1,0 +1,323 @@
+{
+	"nav": {
+		"dashboard": "Dashboard",
+		"openMenu": "Menü öffnen",
+		"signOut": "Abmelden",
+		"language": "Sprache",
+		"apiKeys": "API-Schlüssel",
+		"accountGroup": "Konto",
+		"notifications": "Benachrichtigungen",
+		"help": "Hilfe",
+		"preferences": "Einstellungen",
+		"navigation": "Navigation",
+		"skip": "Zum Inhalt springen",
+		"home": "Startseite",
+		"website": "SDKDue-Website",
+		"newTab": "(öffnet in einem neuen Tab)",
+		"filters": "Filter",
+		"leaveWithoutSaving": "Ohne Speichern verlassen?",
+		"discard": "Es gibt ungespeicherte Änderungen. Ohne Speichern schließen oder weiter bearbeiten?",
+		"dataTable": "Datentabelle",
+		"formErrors": "Prüfen Sie die folgenden Felder.",
+		"requiredField": "Dieses Feld ist erforderlich.",
+		"invalidField": "Geben Sie einen gültigen Wert ein.",
+		"fieldRange": "Geben Sie einen Wert zwischen {{min}} und {{max}} ein.",
+		"timezone": "Zeitzone des Kontos",
+		"timezoneHint": "Suchen Sie eine IANA-Zeitzone. Die Zeitzone wird in Ihrem Konto gespeichert und gilt auf allen Geräten und in Ihren E-Mails.",
+		"timezoneInvalid": "Gültige IANA-Zeitzone wählen, zum Beispiel Africa/Tunis.",
+		"scrollTable": "Scrollen Sie horizontal, um alle Spalten zu sehen.",
+		"leaveDescription": "Änderungen auf dieser Seite sind noch nicht gespeichert. Verlassen verwirft sie, oder Sie bearbeiten weiter.",
+		"expandSidebar": "Seitenleiste erweitern",
+		"collapseSidebar": "Seitenleiste einklappen",
+		"workspaceGroup": "Arbeitsbereich",
+		"portfolio": "Portfolio",
+		"channels": "Kanäle",
+		"import": "CSV importieren",
+		"developerAccounts": "Entwicklerkonten",
+		"reminders": "Erinnerungen",
+		"apiDocs": "API-Dokumentation",
+		"settingsGroup": "Einstellungen",
+		"developersGroup": "Entwickler"
+	},
+	"theme": {
+		"switchToDark": "In den dunklen Modus wechseln",
+		"switchToLight": "In den hellen Modus wechseln"
+	},
+	"actions": {
+		"cancel": "Abbrechen",
+		"save": "Speichern",
+		"delete": "Löschen",
+		"close": "Schließen",
+		"retry": "Erneut versuchen",
+		"confirm": "Bestätigen",
+		"discard": "Änderungen verwerfen",
+		"confirmName": "Zur Bestätigung {{name}} eingeben",
+		"edit": "Bearbeiten",
+		"undo": "Rückgängig",
+		"keepEditing": "Weiter bearbeiten"
+	},
+	"states": {
+		"loading": "Wird geladen...",
+		"error": "Etwas ist schiefgelaufen",
+		"unreachable": "SDKDue ist nicht erreichbar. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
+		"serverProblem": "SDKDue konnte diese Anfrage nicht verarbeiten. Es wurde nichts geändert. Versuchen Sie es erneut.",
+		"serverProblemReference": "SDKDue konnte diese Anfrage nicht verarbeiten. Referenz: {{requestId}}."
+	},
+	"bulkSelection": {
+		"selected_one": "{{count}} ausgewähltes Element",
+		"selected_other": "{{count}} ausgewählte Elemente",
+		"deleting": "Wird gelöscht...",
+		"itemTypes": {
+			"user": "Benutzer",
+			"users": "Benutzer",
+			"channel": "Kanal",
+			"channels": "Kanäle",
+			"account": "Konto",
+			"accounts": "Konten",
+			"user_one": "Benutzer",
+			"user_other": "Benutzer",
+			"channel_one": "Kanal",
+			"channel_other": "Kanäle",
+			"account_one": "Konto",
+			"account_other": "Konten"
+		},
+		"confirmDelete": {
+			"title": "{{count}} {{type}} löschen?",
+			"warning": "Diese Aktion kann nicht rückgängig gemacht werden.",
+			"itemsLabel": "Sie sind dabei zu löschen:",
+			"moreItems": "+{{count}} weitere",
+			"inputLabel": "Geben Sie „{{confirmation}}“ zur Bestätigung ein:",
+			"cancel": "Abbrechen",
+			"confirm": "{{count}} {{type}} löschen",
+			"moreItems_one": "+{{count}} weitere",
+			"moreItems_other": "+{{count}} weitere",
+			"title_one": "{{count}} {{type}} löschen?",
+			"title_other": "{{count}} {{type}} löschen?",
+			"confirm_one": "{{count}} {{type}} löschen",
+			"confirm_other": "{{count}} {{type}} löschen",
+			"listLabel": "Zu löschende Elemente ({{count}})"
+		},
+		"warnings": {
+			"someItemsHaveConstraints": "{{count}} {{type}} haben Einschränkungen, die eine manuelle Bereinigung erfordern können.",
+			"someItemsHaveConstraints_one": "{{count}} {{type}} hat Einschränkungen, die möglicherweise eine manuelle Bereinigung erfordern.",
+			"someItemsHaveConstraints_other": "{{count}} {{type}} haben Einschränkungen, die eine manuelle Bereinigung erfordern können."
+		}
+	},
+	"support": {
+		"entryLabel": "Support kontaktieren",
+		"dialogTitle": "Support kontaktieren",
+		"dialogDescription": "Senden Sie uns eine Nachricht und wir melden uns bei Ihnen.",
+		"contextDisclosure": "Ihre Konto-E-Mail wird zusammen mit Kategorie und Nachricht übermittelt.",
+		"categoryLabel": "Kategorie",
+		"category": {
+			"technical": "Technisch",
+			"account": "Konto",
+			"other": "Sonstiges"
+		},
+		"messageLabel": "Nachricht",
+		"send": "Nachricht senden",
+		"sending": "Wird gesendet…",
+		"toastDelivered": "Ihre Nachricht wurde gesendet",
+		"toastError": "Ihre Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",
+		"placeholder": {
+			"technical": "Beispiel: Eine Erinnerungs-E-Mail kommt nicht in meinem Posteingang an.",
+			"account": "Beispiel: Ich möchte die E-Mail-Adresse meines Kontos ändern.",
+			"other": "Sagen Sie uns, was Sie brauchen und was Sie erwartet haben."
+		}
+	},
+	"session": {
+		"unavailable": "Ihre Sitzung konnte nicht geprüft werden",
+		"retryDescription": "Die Sitzungsanfrage ist fehlgeschlagen. Versuchen Sie es erneut, um an dieser Adresse fortzufahren. Es wurde keine Abmeldung angefordert.",
+		"signInAgain": "Melden Sie sich an, um zur gewünschten Seite zurückzukehren. Ihre vorige Sitzung ist möglicherweise abgelaufen oder beendet.",
+		"signOutFailed": "Abmeldung fehlgeschlagen. Ihre Sitzung ist noch offen; versuchen Sie es erneut"
+	},
+	"notFound": {
+		"title": "Seite nicht gefunden",
+		"home": "Zur Startseite",
+		"retry": "Diese Seite konnte nicht geladen werden. Versuchen Sie es erneut oder kehren Sie zur Startseite zurück.",
+		"dashboard": "Zurück zum Portfolio",
+		"description": "Diese Seite wurde möglicherweise verschoben oder die Adresse ist falsch.",
+		"help": "Zur Hilfe"
+	},
+	"formValidation": {
+		"required": "Dieses Feld ist erforderlich.",
+		"email": "Geben Sie eine gültige E-Mail-Adresse ein, zum Beispiel alerts@example.com.",
+		"url": "Geben Sie eine vollständige URL ein, zum Beispiel https://example.com/webhook.",
+		"summary": "Prüfen Sie alle folgenden Felder.",
+		"filterDescription": "Passen Sie die Filter an und zeigen Sie die Ergebnisse an.",
+		"optional": "(optional)",
+		"fixed": "behoben"
+	},
+	"controls": {
+		"choose": "Option auswählen",
+		"search": "Optionen suchen",
+		"noResults": "Keine passenden Optionen",
+		"chooseDate": "Datum auswählen",
+		"clearDate": "Datum löschen",
+		"nextMonth": "Nächster Monat",
+		"previousMonth": "Vorheriger Monat",
+		"month": "Monat",
+		"year": "Jahr",
+		"typeDate": "Oder Datum eingeben",
+		"useDate": "Übernehmen",
+		"typedDateFormat": "Geben Sie ein gültiges Datum als JJJJ-MM-TT (YYYY-MM-DD) ein.",
+		"typedDateBefore": "Wählen Sie den {{date}} oder später.",
+		"typedDateAfter": "Wählen Sie den {{date}} oder früher."
+	},
+	"format": {
+		"selectedItem_one": "{{formattedCount}} ausgewähltes Element",
+		"selectedItem_other": "{{formattedCount}} ausgewählte Elemente",
+		"second_one": "{{formattedCount}} Sekunde",
+		"second_other": "{{formattedCount}} Sekunden",
+		"minute_one": "{{formattedCount}} Minute",
+		"minute_other": "{{formattedCount}} Minuten",
+		"hour_one": "{{formattedCount}} Stunde",
+		"hour_other": "{{formattedCount}} Stunden",
+		"day_one": "{{formattedCount}} Tag",
+		"day_other": "{{formattedCount}} Tage"
+	},
+	"preferences": {
+		"accountMenu": "Kontomenü",
+		"description": "Sprache und Zeitzone, die Schaltfläche „Führ mich“ und Ihr Konto.",
+		"languageHint": "Die Sprache bleibt in diesem Browser gespeichert und wird in Ihrem Konto vermerkt, damit auch Ihre E-Mails sie verwenden.",
+		"useBrowserTimezone": "Zeitzone des Browsers verwenden",
+		"saveError": "Die Einstellungen konnten nicht gespeichert werden. Ihre Änderungen bleiben erhalten.",
+		"guide": {
+			"label": "Schaltfläche „Führ mich“ anzeigen",
+			"hint": "Eine Schaltfläche in der unteren Ecke des Dashboards, die Sie Schritt für Schritt auf dem echten Bildschirm durch eine Aufgabe führt. Sie fehlt auf der Hilfeseite und blendet sich aus, solange ein Fenster offen ist oder Elemente ausgewählt sind.",
+			"error": "Speichern fehlgeschlagen. Bitte erneut versuchen."
+		},
+		"deleteAccount": {
+			"heading": "Konto löschen",
+			"hint": "Löscht Ihr Konto, jeden Eintrag mit seinem Verlauf, Kanäle, Erinnerungen, Exporte und API-Schlüssel. Das lässt sich nicht rückgängig machen.",
+			"open": "Konto löschen…",
+			"title": "Ihr Konto löschen?",
+			"description": "Alles in Ihrem Konto wird sofort gelöscht und kann nicht wiederhergestellt werden.",
+			"password": "Ihr Passwort",
+			"passwordRequired": "Geben Sie zur Bestätigung Ihr Passwort ein.",
+			"confirm": "Konto löschen",
+			"failed": "Das Konto konnte nicht gelöscht werden. Versuchen Sie es erneut."
+		},
+		"immediate": {
+			"heading": "Gilt sofort",
+			"hint": "Diese Einstellungen gelten, sobald Sie sie ändern. Sie gehören nicht zu Speichern."
+		},
+		"dangerZone": "Gefahrenbereich",
+		"saved": {
+			"heading": "Gilt nach Speichern",
+			"hint": "Sprache und Zeitzone werden übernommen, wenn Sie Speichern wählen."
+		}
+	},
+	"seo": {
+		"ogImageAlt": "SDKDue, Verfolgung der Ziel-API-Fristen für Google Play"
+	},
+	"guideLauncher": {
+		"label": "Führ mich",
+		"open": "Führ mich: Schritt-für-Schritt-Hilfe für eine Aufgabe"
+	},
+	"help": {
+		"supportTitle": "Support kontaktieren",
+		"supportBody": "Über „Support kontaktieren“ können Sie uns eine Frage senden oder ein Problem melden."
+	},
+	"copyValue": {
+		"show": "Anzeigen",
+		"hide": "Verbergen",
+		"copy": "Kopieren",
+		"copied": "Kopiert",
+		"failed": "Kopieren nicht möglich. Markieren Sie den Text und kopieren Sie ihn selbst."
+	},
+	"deadlineStatus": {
+		"compliant": "Konform",
+		"due": "Fällig",
+		"overdue": "Überfällig",
+		"extended": "Verlängert",
+		"update_blocked": "Update blockiert",
+		"exempt": "Ausgenommen",
+		"unverified": "Unbestätigt"
+	},
+	"deadlineStatusHint": {
+		"compliant": "Erfüllt alle veröffentlichten Regeln.",
+		"due": "Eine veröffentlichte Regel, die später gilt, ist noch nicht erfüllt.",
+		"overdue": "Unter der Stufe, die bestehende Apps brauchen: Neue Nutzer auf neueren Android-Versionen sehen sie nicht mehr.",
+		"extended": "Unter dem Minimum, abgedeckt durch eine genehmigte Verlängerung, die noch läuft.",
+		"update_blocked": "Für neue Nutzer noch sichtbar, aber Google Play lehnt das nächste Update ab.",
+		"exempt": "Als private App ausschließlich für den internen Vertrieb bestätigt.",
+		"unverified": "Angaben fehlen oder sind nicht bestätigt, daher lässt sich keine Frist berechnen."
+	},
+	"formFactor": {
+		"phone_tablet": "Smartphones und Tablets",
+		"wear_os": "Wear OS",
+		"android_tv": "Android TV",
+		"automotive": "Android Automotive OS",
+		"xr": "Android XR"
+	},
+	"deadline": {
+		"daysLeft_one": "noch {{count}} Tag",
+		"daysLeft_other": "noch {{count}} Tage",
+		"daysPast_one": "vor {{count}} Tag",
+		"daysPast_other": "vor {{count}} Tagen",
+		"today": "Heute",
+		"rule": "Regel {{cycle}}, Version {{version}}",
+		"noRule": "Keine veröffentlichte Regel für diesen Formfaktor",
+		"noNextCycle": "Google hat den nächsten Zyklus noch nicht veröffentlicht. SDKDue zeigt bis dahin weder Stufe noch Datum.",
+		"provisional": "Nächster Zyklus {{cycle}}: vorläufig. Google hat Stufe und Datum noch nicht veröffentlicht.",
+		"upcoming": "Nächste veröffentlichte Regel: API {{level}} ab {{date}}.",
+		"customerConfirmed": "Beruht auf Ihrer Bestätigung",
+		"unknownTarget": "Unbekannt",
+		"reason": {
+			"exemption_confirmed": "Die Ausnahme ist bestätigt.",
+			"exemption_unconfirmed": "Eine Ausnahme ist angegeben, aber niemand hat sie bestätigt.",
+			"no_target": "Diesem Eintrag wurde noch kein Formfaktor hinzugefügt.",
+			"target_unknown": "Die Ziel-API des letzten Produktions-Bundles ist nicht eingetragen.",
+			"extension_unconfirmed": "Eine genehmigte Verlängerung ist eingetragen, aber nicht bestätigt oder ohne Enddatum.",
+			"no_rule": "Google hat für diesen Formfaktor keine Regel veröffentlicht.",
+			"below_existing_minimum": "Die Ziel-API liegt unter der Stufe, die bestehende Apps brauchen.",
+			"extension_requested": "Eine Verlängerung wurde beantragt; sie zählt erst nach der Genehmigung.",
+			"extension_denied": "Der Antrag auf Verlängerung wurde abgelehnt.",
+			"extension_ended": "Die genehmigte Verlängerung ist abgelaufen.",
+			"extension_running": "Eine genehmigte Verlängerung läuft.",
+			"below_update_minimum": "Die Ziel-API liegt unter der Stufe, die neue Apps und Updates brauchen.",
+			"below_upcoming_minimum": "Die Ziel-API liegt unter einer veröffentlichten Regel, die später gilt.",
+			"meets_all_rules": "Die Ziel-API erfüllt alle veröffentlichten Regeln.",
+			"extension_out_of_range": "Die genehmigte Verlängerung endet außerhalb des Zeitraums, den Google für diese Regel erlaubt, und zählt daher nicht."
+		},
+		"nextStep": {
+			"compliant": "Nichts zu tun. Halten Sie die Ziel-API mit jedem Release aktuell.",
+			"due": "Heben Sie die Ziel-API an und veröffentlichen Sie vor dem Datum ein Update.",
+			"overdue": "Heben Sie die Ziel-API an und veröffentlichen Sie jetzt ein Update.",
+			"extended": "Heben Sie die Ziel-API an und veröffentlichen Sie ein Update, bevor die Verlängerung endet.",
+			"update_blocked": "Heben Sie die Ziel-API vor dem nächsten Release an: Google Play lehnt Updates unter der geforderten Stufe ab.",
+			"exempt": "Nichts zu tun, solange die App privat für eine Organisation bleibt. Prüfen Sie die Ausnahme, wenn sich das ändert.",
+			"unverified": "Ergänzen Sie, was fehlt: die Ziel-API, einen Formfaktor oder die Bestätigung der angegebenen Ausnahme oder Verlängerung. Ohne veröffentlichte Regel ist noch nichts einzutragen."
+		},
+		"needsConfirmation_one": "{{count}} Angabe muss bestätigt werden",
+		"needsConfirmation_other": "{{count}} Angaben müssen bestätigt werden",
+		"countsAs": "Zählt bis zur Bestätigung als „{{status}}“.",
+		"ruleCycle": "Regel {{cycle}}",
+		"nextStepOverdue": {
+			"open": "Heben Sie die Ziel-API an und veröffentlichen Sie jetzt ein Update, oder beantragen Sie in der Play Console eine Verlängerung, solange ihre Frist läuft, und tragen Sie sie hier ein.",
+			"closed": "Heben Sie die Ziel-API an und veröffentlichen Sie jetzt ein Update. Die Verlängerungsfrist für diese Regel ist am {{date}} abgelaufen.",
+			"helpOpen": "Heben Sie die Ziel-API an und veröffentlichen Sie jetzt ein Update. Bei einer Regel, deren Verlängerungsfrist noch läuft, können Sie außerdem in der Play Console eine Verlängerung beantragen und hier eintragen.",
+			"helpClosed": "Heben Sie die Ziel-API an und veröffentlichen Sie jetzt ein Update. Die letzte Verlängerungsfrist einer veröffentlichten Regel ist am {{date}} abgelaufen."
+		},
+		"nextStepUnverified": {
+			"target_unknown": "Tragen Sie die Ziel-API des letzten Produktions-Bundles ein.",
+			"no_target": "Fügen Sie einen Formfaktor mit der Ziel-API seines letzten Produktions-Bundles hinzu.",
+			"exemption_unconfirmed": "Bestätigen Sie die Ausnahme unter „Eintrag bearbeiten“ oder entfernen Sie sie, wenn die App nicht ausgenommen ist.",
+			"extension_unconfirmed": "Bestätigen Sie die genehmigte Verlängerung und tragen Sie ihr Enddatum ein, oder entfernen Sie sie.",
+			"extension_out_of_range": "Korrigieren Sie das Enddatum der Verlängerung, sodass es in Googles Frist liegt, oder entfernen Sie die Verlängerung.",
+			"no_rule": "Nichts einzutragen: Google hat für diesen Formfaktor noch keine Regel veröffentlicht."
+		}
+	},
+	"helpTopics": {
+		"statuses": "So funktionieren die Status",
+		"rules": "Regeln und Quellen",
+		"csv": "CSV-Spalten",
+		"ci": "Aus der CI senden",
+		"reminders": "So funktionieren Erinnerungen",
+		"extensions": "Verlängerungen",
+		"evidence": "Upgrade-Nachweise",
+		"exemptions": "Ausnahmen"
+	},
+	"sourceCode": "Quellcode"
+}

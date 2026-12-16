@@ -1,0 +1,264 @@
+{
+	"title": "Portfolio",
+	"archivedTitle": "Archived listings",
+	"description": "Every Google Play listing you track, with the target API deadline that applies to it.",
+	"resultCount_one": "{{count}} listing",
+	"resultCount_other": "{{count}} listings",
+	"actions": {
+		"add": "Add listing",
+		"import": "Import CSV",
+		"filters": "Filters",
+		"filtersActive": "Filters ({{count}})",
+		"clearFilters": "Clear filters",
+		"done": "Done",
+		"showArchived": "Archived ({{count}})",
+		"showActive": "Back to active listings",
+		"export": "Export register",
+		"more": "More actions"
+	},
+	"summary": {
+		"section": "Status and filters",
+		"label": "Filter by status",
+		"results_one": "Counts of the current results: showing {{matching}} of {{all}} listing",
+		"results_other": "Counts of the current results: showing {{matching}} of {{all}} listings"
+	},
+	"search": {
+		"label": "Search listings",
+		"placeholder": "Title, package, client or owner"
+	},
+	"filters": {
+		"all": "All",
+		"formFactor": "Form factor",
+		"client": "Client",
+		"owner": "Owner",
+		"account": "Developer account"
+	},
+	"sort": {
+		"label": "Sort by",
+		"updated": "Last updated",
+		"toAscending": "Sort in ascending order",
+		"toDescending": "Sort in descending order"
+	},
+	"table": {
+		"label": "Listings",
+		"listing": "Listing",
+		"client": "Client",
+		"formFactor": "Form factor",
+		"targetApi": "Target API",
+		"requiredApi": "Required API",
+		"date": "Deadline",
+		"status": "Status",
+		"owner": "Owner",
+		"select": "Select {{name}}",
+		"selectAll": "Select every listing on this page",
+		"moreFormFactors_one": "and {{count}} more form factor",
+		"moreFormFactors_other": "and {{count}} more form factors",
+		"noFormFactor": "No form factor yet",
+		"noDate": "No deadline",
+		"archivedBadge": "Archived",
+		"restoreListing": "Restore {{name}}",
+		"actions": "Actions"
+	},
+	"pagination": {
+		"label": "Pages",
+		"range": "{{from}}–{{to}} of {{total}}",
+		"previous": "Previous page",
+		"next": "Next page"
+	},
+	"states": {
+		"loading": "Loading listings",
+		"loadError": "The portfolio could not be loaded.",
+		"noMatchTitle": "No listings match these filters",
+		"noMatchBody": "Change or clear the filters to see more of your portfolio.",
+		"noActiveTitle": "No active listings",
+		"noActiveBody": "Every listing is archived. Restore one from the archived view, or add a new one.",
+		"noArchivedTitle": "No archived listings",
+		"noArchivedBody": "Listings you archive appear here. They keep their history and get no reminders."
+	},
+	"firstRun": {
+		"title": "Track your first listing",
+		"body": "For every Google Play listing you manage, SDKDue shows which target API level it needs and by which date, from Google's published rules. Add a listing or import a CSV file to start.",
+		"compact": "No listings yet. The steps above add the first one."
+	},
+	"bulk": {
+		"toolbar": "Selected listings",
+		"selected_one": "{{count}} listing selected",
+		"selected_other": "{{count}} listings selected",
+		"clear": "Clear selection",
+		"archive": "Archive",
+		"restore": "Restore",
+		"remove": "Remove",
+		"archiveTitle_one": "Archive {{count}} listing?",
+		"archiveTitle_other": "Archive {{count}} listings?",
+		"archiveBody": "Archived listings leave the portfolio and get no reminders. Their history is kept, and you can restore them from the archived view.",
+		"archived_one": "{{count}} listing archived",
+		"archived_other": "{{count}} listings archived",
+		"archivedPartial_one": "{{done}} of {{count}} listing archived. The others were already archived or no longer exist",
+		"archivedPartial_other": "{{done}} of {{count}} listings archived. The others were already archived or no longer exist",
+		"archiveError": "The listings could not be archived",
+		"restored_one": "{{count}} listing restored",
+		"restored_other": "{{count}} listings restored",
+		"restoredPartial_one": "{{done}} of {{count}} listing restored. The others could not be restored",
+		"restoredPartial_other": "{{done}} of {{count}} listings restored. The others could not be restored",
+		"restoreError": "The listings could not be restored",
+		"removeTitle_one": "Remove {{count}} listing?",
+		"removeTitle_other": "Remove {{count}} listings?",
+		"removeBody": "Removing deletes these listings with their form factors, extensions, evidence and history. This cannot be undone.",
+		"removeList": "Listings to remove ({{count}})",
+		"removeConfirm": "Type {{phrase}} to confirm",
+		"removeAction_one": "Remove {{count}} listing",
+		"removeAction_other": "Remove {{count}} listings",
+		"removed_one": "{{count}} listing removed",
+		"removed_other": "{{count}} listings removed",
+		"removedPartial_one": "{{done}} of {{count}} listing removed. The others no longer exist",
+		"removedPartial_other": "{{done}} of {{count}} listings removed. The others no longer exist",
+		"removeError": "The listings could not be removed"
+	},
+	"form": {
+		"addTitle": "Add listing",
+		"editTitle": "Edit listing",
+		"description": "A listing is one app on Google Play. Add each form factor it ships to, and SDKDue works out the deadline for each one.",
+		"sections": {
+			"listing": "Listing",
+			"people": "Client and owner",
+			"targets": "Form factors",
+			"exemption": "Exemption",
+			"more": "Play Console and notes"
+		},
+		"title": "Title",
+		"packageName": "Package name",
+		"packageNameHint": "The application ID on Google Play, such as com.example.app.",
+		"developerAccount": "Developer account",
+		"noAccount": "None",
+		"clientName": "Client",
+		"ownerName": "Owner",
+		"ownerEmail": "Owner email",
+		"ownerEmailHint": "Receives reminders only when your reminder plan emails each listing's owner.",
+		"targetsHint": "For each form factor, enter the target API that the last production bundle declares (targetSdkVersion). SDKDue compares it with Google Play's published rules.",
+		"noTargets": "No form factor yet. Add each one this app ships to.",
+		"addFormFactor": "Add a form factor",
+		"addNamedFormFactor": "Add {{formFactor}}",
+		"removeFormFactor": "Remove {{formFactor}}",
+		"targetSdk": "Target API",
+		"targetSdkHint": "As declared by the last production bundle, from {{min}} to {{max}}. Leave empty and the listing shows as Unverified.",
+		"versionCode": "Version code",
+		"versionName": "Version name",
+		"bundleDate": "Bundle date",
+		"bundleDateHint": "The day that bundle reached production.",
+		"exemptionHint": "Some apps are exempt from the target API rules, for example a private app distributed within one organisation only.",
+		"exempt": "Claim an exemption for this app",
+		"exemptHint": "Turn this on only if Google Play's target API rules do not apply to this app.",
+		"exemptReason": "Why the rules do not apply",
+		"exemptConfirmed": "I confirm this app is exempt",
+		"exemptConfirmedHint": "SDKDue relies on your confirmation and records who gave it and when. Without it, the listing shows as {{status}}.",
+		"policyWarning": "Target API warning in Play Console",
+		"policyWarningHint": "Whether Play Console shows the target API warning for this app; extensions are requested from that warning. This relies on your confirmation.",
+		"policyWarningOptions": {
+			"unanswered": "Not answered",
+			"yes": "Shown in Play Console",
+			"no": "Not shown"
+		},
+		"note": "Note",
+		"add": "Add listing",
+		"save": "Save changes",
+		"errors": {
+			"packageName": "Enter an application ID such as com.example.app: two or more parts separated by dots, each starting with a letter.",
+			"exemptReason": "Say why the target API rules do not apply to this app."
+		},
+		"toast": {
+			"created": "Listing added",
+			"saved": "Listing saved",
+			"createError": "The listing could not be added.",
+			"saveError": "The listing could not be saved."
+		},
+		"removedFormFactor": "{{formFactor}} removed. Its values are kept until you close this window; nothing is saved before Save.",
+		"undoRemoveFormFactor": "Undo: bring back {{formFactor}}"
+	},
+	"reminderFilter": {
+		"label": "Listings from a reminder: {{listings}}",
+		"clear": "Show all listings"
+	},
+	"register": {
+		"title": "Export the exception register",
+		"description": "A client-ready list of every target that is not compliant: why, by when, who owns the fix and the latest evidence, with the rule set it was checked against.",
+		"format": {
+			"label": "Format",
+			"csv": "CSV spreadsheet",
+			"csvHelp": "Opens in Excel, Numbers or Google Sheets.",
+			"pdf": "PDF document",
+			"pdfHelp": "A printable report with your header, page numbers and the notices."
+		},
+		"preparedFor": "Prepared for",
+		"preparedForPlaceholder": "Client or team name",
+		"preparedForHelp": "Printed in the header. Left empty, your account name is used.",
+		"filtersLabel": "Filters from the current view",
+		"filterClient": "Client: {{value}}",
+		"filterAccount": "Developer account: {{value}}",
+		"filterFormFactor": "Form factor: {{value}}",
+		"filterStatus": "Status: {{value}}",
+		"noFilters": "None: every listing that is not compliant.",
+		"ignored": "Search, owner and archived view do not narrow the register.",
+		"export": {
+			"csv": "Download CSV",
+			"pdf": "Download PDF"
+		},
+		"exporting": "Preparing…",
+		"done": "Register downloaded. Rows: {{rows}}",
+		"error": "The register could not be exported. Try again",
+		"blocked": "Add or restore a listing first: with no active listing, the register would be empty.",
+		"noRows": "Every listing in this view is compliant, so the file will hold no rows, only the header and the compliant count."
+	},
+	"deadlineCheckImport": {
+		"created_one": "{{count}} app from your deadline check was added to your portfolio.",
+		"created_other": "{{count}} apps from your deadline check were added to your portfolio.",
+		"noneCreated": "No app from your deadline check was added to your portfolio.",
+		"skipped": "Skipped: {{reasons}}.",
+		"reason": {
+			"duplicate_one": "{{count}} already in your portfolio",
+			"duplicate_other": "{{count}} already in your portfolio",
+			"limit_one": "{{count}} over the account's listing limit",
+			"limit_other": "{{count}} over the account's listing limit",
+			"failed_one": "{{count}} could not be saved",
+			"failed_other": "{{count}} could not be saved"
+		}
+	},
+	"setup": {
+		"title": "Get set up",
+		"requiredProgress_one": "{{done}} of {{total}} required step done",
+		"requiredProgress_other": "{{done}} of {{total}} required steps done",
+		"loading": "Loading your setup steps",
+		"dismiss": "Hide the setup checklist",
+		"close": "Close",
+		"showMe": "Show me",
+		"showMeLabel": "Show me how: {{title}}",
+		"status": {
+			"done": "Done",
+			"todo": "To do"
+		},
+		"doneTitle": "You are set up",
+		"doneBody": "Your listings are tracked, reminders are ready and you have exported the exception register.",
+		"steps": {
+			"listing": {
+				"title": "Add your first listing",
+				"body": "Enter one Google Play listing with its target API level."
+			},
+			"portfolio": {
+				"title": "Add three listings or import a CSV file",
+				"body": "Your portfolio holds three listings or more.",
+				"count": "Listings so far: {{listings}} of {{goal}}.",
+				"action": "Import a CSV file"
+			},
+			"reminders": {
+				"title": "Set up your reminders",
+				"body": "Done when you save your reminder stages, add a channel or send yourself a sample reminder.",
+				"action": "Open reminders"
+			},
+			"export": {
+				"title": "Export the exception register",
+				"body": "Download the register as a CSV or PDF file for your records.",
+				"action": "Export the register"
+			}
+		}
+	},
+	"archivedDescription": "Archived listings are kept with their history. They get no reminders. Restore one to track it again."
+}

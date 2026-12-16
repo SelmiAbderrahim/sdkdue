@@ -1,0 +1,264 @@
+{
+	"title": "Portfolio",
+	"archivedTitle": "Archivierte Einträge",
+	"description": "Jeder Google-Play-Eintrag, den Sie verfolgen, mit der Ziel-API-Frist, die für ihn gilt.",
+	"resultCount_one": "{{count}} Eintrag",
+	"resultCount_other": "{{count}} Einträge",
+	"actions": {
+		"add": "Eintrag hinzufügen",
+		"import": "CSV importieren",
+		"filters": "Filter",
+		"filtersActive": "Filter ({{count}})",
+		"clearFilters": "Filter zurücksetzen",
+		"done": "Fertig",
+		"showArchived": "Archiviert ({{count}})",
+		"showActive": "Zurück zu den aktiven Einträgen",
+		"export": "Register exportieren",
+		"more": "Weitere Aktionen"
+	},
+	"summary": {
+		"section": "Status und Filter",
+		"label": "Nach Status filtern",
+		"results_one": "Zählung der aktuellen Ergebnisse: {{matching}} von {{all}} Eintrag",
+		"results_other": "Zählung der aktuellen Ergebnisse: {{matching}} von {{all}} Einträgen"
+	},
+	"search": {
+		"label": "Einträge durchsuchen",
+		"placeholder": "Titel, Paket, Kunde oder verantwortliche Person"
+	},
+	"filters": {
+		"all": "Alle",
+		"formFactor": "Formfaktor",
+		"client": "Kunde",
+		"owner": "Verantwortlich",
+		"account": "Entwicklerkonto"
+	},
+	"sort": {
+		"label": "Sortieren nach",
+		"updated": "Zuletzt geändert",
+		"toAscending": "Aufsteigend sortieren",
+		"toDescending": "Absteigend sortieren"
+	},
+	"table": {
+		"label": "Einträge",
+		"listing": "Eintrag",
+		"client": "Kunde",
+		"formFactor": "Formfaktor",
+		"targetApi": "Ziel-API",
+		"requiredApi": "Erforderliche API",
+		"date": "Frist",
+		"status": "Status",
+		"owner": "Verantwortlich",
+		"select": "{{name}} auswählen",
+		"selectAll": "Alle Einträge dieser Seite auswählen",
+		"moreFormFactors_one": "und {{count}} weiterer Formfaktor",
+		"moreFormFactors_other": "und {{count}} weitere Formfaktoren",
+		"noFormFactor": "Noch kein Formfaktor",
+		"noDate": "Keine Frist",
+		"archivedBadge": "Archiviert",
+		"restoreListing": "{{name}} wiederherstellen",
+		"actions": "Aktionen"
+	},
+	"pagination": {
+		"label": "Seiten",
+		"range": "{{from}}–{{to}} von {{total}}",
+		"previous": "Vorherige Seite",
+		"next": "Nächste Seite"
+	},
+	"states": {
+		"loading": "Einträge werden geladen",
+		"loadError": "Das Portfolio konnte nicht geladen werden.",
+		"noMatchTitle": "Keine Einträge passen zu diesen Filtern",
+		"noMatchBody": "Ändern Sie die Filter oder setzen Sie sie zurück, um mehr von Ihrem Portfolio zu sehen.",
+		"noActiveTitle": "Keine aktiven Einträge",
+		"noActiveBody": "Alle Einträge sind archiviert. Stellen Sie einen in der Archivansicht wieder her oder fügen Sie einen neuen hinzu.",
+		"noArchivedTitle": "Keine archivierten Einträge",
+		"noArchivedBody": "Einträge, die Sie archivieren, erscheinen hier. Sie behalten ihren Verlauf und erhalten keine Erinnerungen."
+	},
+	"firstRun": {
+		"title": "Verfolgen Sie Ihren ersten Eintrag",
+		"body": "Für jeden Google-Play-Eintrag, den Sie betreuen, zeigt SDKDue anhand der von Google veröffentlichten Regeln, welches Ziel-API-Level er braucht und bis wann. Fügen Sie einen Eintrag hinzu oder importieren Sie eine CSV-Datei, um zu beginnen.",
+		"compact": "Noch keine Einträge. Die Schritte oben fügen den ersten hinzu."
+	},
+	"bulk": {
+		"toolbar": "Ausgewählte Einträge",
+		"selected_one": "{{count}} Eintrag ausgewählt",
+		"selected_other": "{{count}} Einträge ausgewählt",
+		"clear": "Auswahl aufheben",
+		"archive": "Archivieren",
+		"restore": "Wiederherstellen",
+		"remove": "Entfernen",
+		"archiveTitle_one": "{{count}} Eintrag archivieren?",
+		"archiveTitle_other": "{{count}} Einträge archivieren?",
+		"archiveBody": "Archivierte Einträge verlassen das Portfolio und erhalten keine Erinnerungen. Ihr Verlauf bleibt erhalten, und Sie können sie in der Archivansicht wiederherstellen.",
+		"archived_one": "{{count}} Eintrag archiviert",
+		"archived_other": "{{count}} Einträge archiviert",
+		"archivedPartial_one": "{{done}} von {{count}} Eintrag archiviert. Die übrigen waren bereits archiviert oder existieren nicht mehr",
+		"archivedPartial_other": "{{done}} von {{count}} Einträgen archiviert. Die übrigen waren bereits archiviert oder existieren nicht mehr",
+		"archiveError": "Die Einträge konnten nicht archiviert werden",
+		"restored_one": "{{count}} Eintrag wiederhergestellt",
+		"restored_other": "{{count}} Einträge wiederhergestellt",
+		"restoredPartial_one": "{{done}} von {{count}} Eintrag wiederhergestellt. Die übrigen konnten nicht wiederhergestellt werden",
+		"restoredPartial_other": "{{done}} von {{count}} Einträgen wiederhergestellt. Die übrigen konnten nicht wiederhergestellt werden",
+		"restoreError": "Die Einträge konnten nicht wiederhergestellt werden",
+		"removeTitle_one": "{{count}} Eintrag entfernen?",
+		"removeTitle_other": "{{count}} Einträge entfernen?",
+		"removeBody": "Beim Entfernen werden diese Einträge mit ihren Formfaktoren, Verlängerungen, Nachweisen und ihrem Verlauf gelöscht. Das lässt sich nicht rückgängig machen.",
+		"removeList": "Zu entfernende Einträge ({{count}})",
+		"removeConfirm": "Geben Sie zur Bestätigung {{phrase}} ein",
+		"removeAction_one": "{{count}} Eintrag entfernen",
+		"removeAction_other": "{{count}} Einträge entfernen",
+		"removed_one": "{{count}} Eintrag entfernt",
+		"removed_other": "{{count}} Einträge entfernt",
+		"removedPartial_one": "{{done}} von {{count}} Eintrag entfernt. Die übrigen existieren nicht mehr",
+		"removedPartial_other": "{{done}} von {{count}} Einträgen entfernt. Die übrigen existieren nicht mehr",
+		"removeError": "Die Einträge konnten nicht entfernt werden"
+	},
+	"form": {
+		"addTitle": "Eintrag hinzufügen",
+		"editTitle": "Eintrag bearbeiten",
+		"description": "Ein Eintrag ist eine App bei Google Play. Fügen Sie jeden Formfaktor hinzu, für den sie veröffentlicht wird; SDKDue ermittelt für jeden die Frist.",
+		"sections": {
+			"listing": "Eintrag",
+			"people": "Kunde und Verantwortliche",
+			"targets": "Formfaktoren",
+			"exemption": "Ausnahme",
+			"more": "Play Console und Notizen"
+		},
+		"title": "Titel",
+		"packageName": "Paketname",
+		"packageNameHint": "Die Anwendungs-ID bei Google Play, zum Beispiel com.example.app.",
+		"developerAccount": "Entwicklerkonto",
+		"noAccount": "Keines",
+		"clientName": "Kunde",
+		"ownerName": "Verantwortliche Person",
+		"ownerEmail": "E-Mail der verantwortlichen Person",
+		"ownerEmailHint": "Erhält Erinnerungen nur, wenn Ihr Erinnerungsplan die verantwortliche Person jedes Eintrags anschreibt.",
+		"targetsHint": "Geben Sie für jeden Formfaktor die Ziel-API ein, die das letzte Produktions-Bundle angibt (targetSdkVersion). SDKDue vergleicht sie mit den veröffentlichten Regeln von Google Play.",
+		"noTargets": "Noch kein Formfaktor. Fügen Sie jeden hinzu, für den diese App veröffentlicht wird.",
+		"addFormFactor": "Formfaktor hinzufügen",
+		"addNamedFormFactor": "{{formFactor}} hinzufügen",
+		"removeFormFactor": "{{formFactor}} entfernen",
+		"targetSdk": "Ziel-API",
+		"targetSdkHint": "Wie im letzten Produktions-Bundle angegeben, von {{min}} bis {{max}}. Leer lassen, dann wird der Eintrag als Unbestätigt angezeigt.",
+		"versionCode": "Versionscode",
+		"versionName": "Versionsname",
+		"bundleDate": "Bundle-Datum",
+		"bundleDateHint": "Der Tag, an dem dieses Bundle in Produktion ging.",
+		"exemptionHint": "Manche Apps sind von den Ziel-API-Regeln ausgenommen, zum Beispiel eine private App, die nur innerhalb einer Organisation verteilt wird.",
+		"exempt": "Ausnahme für diese App geltend machen",
+		"exemptHint": "Nur einschalten, wenn die Ziel-API-Regeln von Google Play für diese App nicht gelten.",
+		"exemptReason": "Warum die Regeln nicht gelten",
+		"exemptConfirmed": "Ich bestätige, dass diese App ausgenommen ist",
+		"exemptConfirmedHint": "SDKDue verlässt sich auf Ihre Bestätigung und hält fest, wer sie wann gegeben hat. Ohne sie wird der Eintrag als {{status}} angezeigt.",
+		"policyWarning": "Ziel-API-Warnung in der Play Console",
+		"policyWarningHint": "Ob die Play Console für diese App die Ziel-API-Warnung anzeigt; über diese Warnung wird eine Verlängerung beantragt. Diese Angabe beruht auf Ihrer Bestätigung.",
+		"policyWarningOptions": {
+			"unanswered": "Nicht beantwortet",
+			"yes": "In der Play Console angezeigt",
+			"no": "Nicht angezeigt"
+		},
+		"note": "Notiz",
+		"add": "Eintrag hinzufügen",
+		"save": "Änderungen speichern",
+		"errors": {
+			"packageName": "Geben Sie eine Anwendungs-ID wie com.example.app ein: mindestens zwei durch Punkte getrennte Teile, die jeweils mit einem Buchstaben beginnen.",
+			"exemptReason": "Geben Sie an, warum die Ziel-API-Regeln für diese App nicht gelten."
+		},
+		"toast": {
+			"created": "Eintrag hinzugefügt",
+			"saved": "Eintrag gespeichert",
+			"createError": "Der Eintrag konnte nicht hinzugefügt werden.",
+			"saveError": "Der Eintrag konnte nicht gespeichert werden."
+		},
+		"removedFormFactor": "{{formFactor}} entfernt. Die Werte bleiben erhalten, bis Sie dieses Fenster schließen; vor Speichern wird nichts gespeichert.",
+		"undoRemoveFormFactor": "Rückgängig: {{formFactor}} zurückholen"
+	},
+	"reminderFilter": {
+		"label": "Einträge aus einer Erinnerung: {{listings}}",
+		"clear": "Alle Einträge zeigen"
+	},
+	"register": {
+		"title": "Ausnahmeregister exportieren",
+		"description": "Eine kundenfertige Liste aller nicht konformen Ziele: warum, bis wann, wer es behebt und der letzte Nachweis, mit dem geprüften Regelwerk.",
+		"format": {
+			"label": "Format",
+			"csv": "CSV-Tabelle",
+			"csvHelp": "Öffnet in Excel, Numbers oder Google Sheets.",
+			"pdf": "PDF-Dokument",
+			"pdfHelp": "Ein druckbarer Bericht mit Kopfzeile, Seitenzahlen und Hinweisen."
+		},
+		"preparedFor": "Erstellt für",
+		"preparedForPlaceholder": "Name des Kunden oder Teams",
+		"preparedForHelp": "Steht in der Kopfzeile. Leer bleibt der Name Ihres Kontos.",
+		"filtersLabel": "Filter der aktuellen Ansicht",
+		"filterClient": "Kunde: {{value}}",
+		"filterAccount": "Entwicklerkonto: {{value}}",
+		"filterFormFactor": "Formfaktor: {{value}}",
+		"filterStatus": "Status: {{value}}",
+		"noFilters": "Keine: alle nicht konformen Einträge.",
+		"ignored": "Suche, verantwortliche Person und Archivansicht schränken das Register nicht ein.",
+		"export": {
+			"csv": "CSV herunterladen",
+			"pdf": "PDF herunterladen"
+		},
+		"exporting": "Wird vorbereitet …",
+		"done": "Register heruntergeladen. Zeilen: {{rows}}",
+		"error": "Das Register konnte nicht exportiert werden. Versuchen Sie es erneut",
+		"blocked": "Legen Sie zuerst einen Eintrag an oder stellen Sie einen wieder her: Ohne aktiven Eintrag wäre das Register leer.",
+		"noRows": "Alle Einträge dieser Ansicht sind konform. Die Datei enthält daher keine Zeilen, nur den Kopf und die Zahl der konformen Einträge."
+	},
+	"deadlineCheckImport": {
+		"created_one": "{{count}} App aus Ihrer Fristprüfung wurde Ihrem Portfolio hinzugefügt.",
+		"created_other": "{{count}} Apps aus Ihrer Fristprüfung wurden Ihrem Portfolio hinzugefügt.",
+		"noneCreated": "Keine App aus Ihrer Fristprüfung wurde Ihrem Portfolio hinzugefügt.",
+		"skipped": "Übersprungen: {{reasons}}.",
+		"reason": {
+			"duplicate_one": "{{count}} bereits in Ihrem Portfolio",
+			"duplicate_other": "{{count}} bereits in Ihrem Portfolio",
+			"limit_one": "{{count}} über dem Eintragslimit des Kontos",
+			"limit_other": "{{count}} über dem Eintragslimit des Kontos",
+			"failed_one": "{{count}} konnte nicht gespeichert werden",
+			"failed_other": "{{count}} konnten nicht gespeichert werden"
+		}
+	},
+	"setup": {
+		"title": "Einrichtung",
+		"requiredProgress_one": "{{done}} von {{total}} Pflichtschritt erledigt",
+		"requiredProgress_other": "{{done}} von {{total}} Pflichtschritten erledigt",
+		"loading": "Ihre Einrichtungsschritte werden geladen",
+		"dismiss": "Einrichtungsliste ausblenden",
+		"close": "Schließen",
+		"showMe": "Zeig es mir",
+		"showMeLabel": "Zeig mir, wie: {{title}}",
+		"status": {
+			"done": "Erledigt",
+			"todo": "Offen"
+		},
+		"doneTitle": "Alles eingerichtet",
+		"doneBody": "Ihre Einträge werden verfolgt, Erinnerungen sind bereit und Sie haben das Ausnahmeregister exportiert.",
+		"steps": {
+			"listing": {
+				"title": "Ersten Eintrag hinzufügen",
+				"body": "Erfassen Sie einen Google-Play-Eintrag mit seinem Ziel-API-Level."
+			},
+			"portfolio": {
+				"title": "Drei Einträge hinzufügen oder eine CSV-Datei importieren",
+				"body": "Ihr Portfolio enthält drei oder mehr Einträge.",
+				"count": "Bisherige Einträge: {{listings}} von {{goal}}.",
+				"action": "CSV-Datei importieren"
+			},
+			"reminders": {
+				"title": "Erinnerungen einrichten",
+				"body": "Erledigt, sobald Sie Ihre Erinnerungsstufen speichern, einen Kanal hinzufügen oder sich eine Beispielerinnerung senden.",
+				"action": "Erinnerungen öffnen"
+			},
+			"export": {
+				"title": "Ausnahmeregister exportieren",
+				"body": "Laden Sie das Register als CSV- oder PDF-Datei für Ihre Unterlagen herunter.",
+				"action": "Register exportieren"
+			}
+		}
+	},
+	"archivedDescription": "Archivierte Einträge bleiben mit ihrem Verlauf erhalten. Sie erhalten keine Erinnerungen. Stellen Sie einen wieder her, um ihn erneut zu verfolgen."
+}

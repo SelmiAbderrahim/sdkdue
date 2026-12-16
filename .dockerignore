@@ -1,0 +1,133 @@
+# Shared repo-root context for the web, server, and tooling Dockerfiles.
+# Keep lockfiles, source tests/fixtures, migrations, scripts, and public assets.
+# Everything listed here is neither sent to the builder nor able to invalidate
+# the `COPY . .` layers, so keep this list tight: a stray edit to an excluded
+# file must never force a full web rebuild + test run.
+
+# Database dumps and restore archives (hundreds of MB each). Never build inputs.
+# Drizzle's tracked *.sql migrations stay in the context.
+*.zip
+**/*.dump
+**/*.sql.gz
+**/*.tar
+**/*.tar.gz
+**/*.tgz
+
+# Build-tooling files: BuildKit reads the Dockerfile outside the context, so
+# editing these must not bust COPY . . (entrypoint, nginx conf and the assets
+# hook in docker/ are still sent; web tests read docker/web.nginx.conf).
+docker/Dockerfile*
+docker/docker-compose*.yml
+.dockerignore
+Makefile
+
+# Dependencies and generated build output (at every workspace depth)
+**/node_modules
+**/.pnpm-store
+**/.npm
+**/dist
+**/dist-ssr
+**/build
+**/.turbo
+**/.vite
+**/.vite-temp
+**/.tsr
+**/.cache
+**/.eslintcache
+**/.pnpm-debug.log*
+**/*.tsbuildinfo
+
+# Generated test output; source tests are required by Docker build/make test
+**/coverage
+**/.nyc_output
+**/test-results
+**/test-reports
+**/playwright-report
+**/playwright/.cache
+**/playwright/.auth
+**/blob-report
+**/.vitest
+**/.coverage
+**/.coverage.*
+**/coverage.xml
+**/htmlcov
+
+# Python tooling caches and virtual environments
+**/__pycache__
+**/*.py[cod]
+**/.pytest_cache
+**/.mypy_cache
+**/.ruff_cache
+**/.venv
+**/venv
+
+# Repository metadata and local tooling
+**/.git
+.github
+.worktrees
+worktrees
+graphify-out
+.code-review-graph
+**/AGENTS.md
+**/CLAUDE.md
+**/.idea
+**/.vscode
+**/.history
+**/.DS_Store
+**/._*
+**/Thumbs.db
+**/Desktop.ini
+**/*.swp
+**/*.swo
+**/*~
+
+# Authoring/evidence files are not application inputs. Keep docs/api (the web
+# image ships openapi.yaml) and docs/i18n/i18n-pending.json (check-translations.mjs
+# reads the pending ledger in the web build stage).
+docs/*.md
+docs/assets
+docs/operations
+ops
+/*.md
+
+# Logs, local configuration, and scratch output
+**/logs
+**/*.log
+**/*.log.*
+**/*.pid
+**/*.pid.lock
+# Compose supplies runtime env; Vite gets build args. Templates stay in Git only.
+**/.env
+**/.env.*
+**/.envrc
+**/.direnv
+**/*.key
+**/*.pem
+**/*.p12
+**/*.pfx
+secrets
+.secrets
+credentials
+certs
+backups
+dumps
+tmp
+temp
+packages/db/drizzle/meta/*.bak
+
+# Output of the checks and of a deploy
+artifacts
+.runtime
+
+# Private notes and tools of a maintainer (.gitignore lists the same)
+**/CLAUDE.local.md
+.claude
+.opencode
+.agents
+.codex
+.cursor
+.gemini
+.mcp.json
+docs/internal
+prompts
+prompt-executor

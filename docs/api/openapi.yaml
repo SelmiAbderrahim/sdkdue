@@ -1,0 +1,547 @@
+openapi: 3.1.0
+info:
+  title: SDKDue Public REST API
+  version: "1.0.0"
+  description: |
+    SDKDue's REST API reads a portfolio of Google Play listings and lets a CI
+    job record the target API level of each release.
+
+    **Authentication.** Every request carries a Bearer API key:
+    `Authorization: Bearer sdk_…`. Create and revoke keys in the dashboard
+    (API keys). The plaintext key is shown once at creation; SDKDue stores only
+    its SHA-256 hash. Keys authenticate the REST API only, never the session
+    cookie.
+
+    **Access.** A Read-only key may use every `GET`; a Full access key may
+    also `PUT`. A key sees only the listings of the account that created it.
+
+    **Errors.** All errors return `{ "error": { "code", "message" } }`. A
+    `validation_error` may add `details`, one `{ field, message }` per refused
+    input. Messages are localized from the request's `Accept-Language` header
+    (en, ar, fr, de, es); `code` never is. A request without a key answers 401
+    with a message that says how to send one; a wrong key answers the same 401
+    and code with its own message. An address that does not exist answers 404
+    `not_found`.
+
+    **Statuses.** Each target has one deadline status, computed for the current
+    day in the account's time zone: `exempt`, `unverified`, `overdue`,
+    `extended`, `update_blocked`, `due` or `compliant`, the first that
+    applies in that order. An `unverified` target whose level is known and that
+    is unverified only because of an unconfirmed or invalid claim also has
+    `countsAs`: the status it has with those claims set aside. A listing's
+    status is its worst target in the listing order `exempt`, `overdue`,
+    `extended`, `update_blocked`, `unverified`, `due`, `compliant`, each target
+    counted by `countsAs` when that is worse, so unconfirmed data never makes a
+    listing look calmer; `needsConfirmation` counts its `unverified` targets.
+    `rule` names the policy rule version a status was computed from.
+
+    **Rate limiting.** Requests are limited per key in a fixed window
+    (`API_RATE_LIMIT_PER_MIN`, default 60/min). Every response to an
+    authenticated request includes `X-RateLimit-Limit`,
+    `X-RateLimit-Remaining` and `X-RateLimit-Reset`; a 429 also includes
+    `Retry-After`. The limiter is in memory and therefore per server process.
+    Refused authentications are limited per client address (30 a minute,
+    IPv6 grouped by /64): past that, `/api/v1` answers 429 with `Retry-After`
+    before any key lookup.
+  license:
+    name: AGPL-3.0-or-later
+    identifier: AGPL-3.0-or-later
+servers:
+  - url: "{baseUrl}/api/v1"
+    description: The public URL of your SDKDue installation
+    variables:
+      baseUrl:
+        default: http://localhost:3620
+security:
+  - bearerAuth: []
+paths:
+  /ping:
+    get:
+      summary: Check that an API key is accepted
+      operationId: ping
+      responses:
+        "200":
+          description: The key is valid and the account has API access.
+          headers:
+            X-RateLimit-Limit:
+              schema: { type: integer }
+            X-RateLimit-Remaining:
+              schema: { type: integer }
+            X-RateLimit-Reset:
+              schema: { type: integer }
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: object
+                    required: [ok]
+                    properties:
+                      ok: { type: boolean, const: true }
+        "401":
+          description: Missing, malformed, invalid, expired or revoked key.
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "429":
+          description: Per-key window exceeded.
+          headers:
+            Retry-After:
+              schema: { type: integer }
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+  /listings:
+    get:
+      summary: List the active listings with their deadline statuses
+      operationId: listListings
+      parameters:
+        - name: status
+          in: query
+          schema: { $ref: "#/components/schemas/DeadlineStatus" }
+        - name: formFactor
+          in: query
+          schema: { $ref: "#/components/schemas/FormFactor" }
+        - name: client
+          in: query
+          description: Client name, compared without case.
+          schema: { type: string, maxLength: 120 }
+        - name: developerAccountId
+          in: query
+          schema: { type: string, maxLength: 64 }
+        - name: limit
+          in: query
+          schema: { type: integer, minimum: 1, maximum: 100, default: 50 }
+        - name: offset
+          in: query
+          schema: { type: integer, minimum: 0, maximum: 100000, default: 0 }
+      responses:
+        "200":
+          description: One page of listings, oldest first. Archived listings are left out.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: object
+                    required: [date, total, limit, offset, items]
+                    properties:
+                      date: { type: string, format: date, description: The day the statuses were computed for. }
+                      total: { type: integer }
+                      limit: { type: integer }
+                      offset: { type: integer }
+                      items:
+                        type: array
+                        items: { $ref: "#/components/schemas/Listing" }
+        "401":
+          description: Missing, malformed, invalid, expired or revoked key.
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "422":
+          description: An unknown, missing or malformed path, query or body value.
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "429":
+          description: Per-key window exceeded.
+          headers:
+            Retry-After:
+              schema: { type: integer }
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+  /listings/{packageName}:
+    get:
+      summary: Read one listing
+      operationId: getListing
+      parameters:
+        - $ref: "#/components/parameters/PackageName"
+      responses:
+        "200":
+          description: The listing, archived or not.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    $ref: "#/components/schemas/Listing"
+        "401":
+          description: Missing, malformed, invalid, expired or revoked key.
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "404":
+          description: No such listing in this account.
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "422":
+          description: An unknown, missing or malformed path, query or body value.
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "429":
+          description: Per-key window exceeded.
+          headers:
+            Retry-After:
+              schema: { type: integer }
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+  /listings/{packageName}/targets/{formFactor}:
+    put:
+      summary: Record the latest production release of one form factor
+      description: |
+        Idempotent: sending the same body again changes nothing and adds nothing
+        to the listing's history. A field left out keeps its stored value; `null`
+        clears it. When the package is not in the portfolio yet, a `title` creates
+        the listing, up to the account's listing limit; on an existing listing `title` is
+        ignored.
+      operationId: putListingTarget
+      parameters:
+        - $ref: "#/components/parameters/PackageName"
+        - name: formFactor
+          in: path
+          required: true
+          schema: { $ref: "#/components/schemas/FormFactor" }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [targetSdk]
+              properties:
+                targetSdk: { type: integer, minimum: 1, maximum: 99 }
+                versionCode: { type: [integer, "null"], minimum: 1, maximum: 2100000000 }
+                versionName: { type: [string, "null"], maxLength: 120 }
+                bundleDate:
+                  type: [string, "null"]
+                  format: date
+                  description: >-
+                    The day the bundle went to production. A day that has not begun anywhere yet (later than the
+                    current date at UTC+14) is refused with `validation_error` naming `bundleDate`, so a CI job in
+                    any time zone can send its own today.
+                title: { type: string, minLength: 1, maxLength: 200 }
+            example: { targetSdk: 36, versionCode: 120, versionName: 1.2.0, bundleDate: "2026-12-01" }
+      responses:
+        "200":
+          description: Stored, or already up to date.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    $ref: "#/components/schemas/PushResult"
+        "201":
+          description: The listing was created.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    $ref: "#/components/schemas/PushResult"
+        "400":
+          description: "`validation_error`: the body is not valid JSON."
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "401":
+          description: Missing, malformed, invalid, expired or revoked key.
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "403":
+          description: The key is Read-only.
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "404":
+          description: No such listing, and the body has no `title`.
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "409":
+          description: "`limit_reached`: the account holds the most listings it may have, archived ones included."
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "413":
+          description: "`validation_error`: the body is too large."
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "415":
+          description: "`validation_error`: the body's encoding or character set is not supported."
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "422":
+          description: An unknown, missing or malformed path, query or body value.
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "429":
+          description: Per-key window exceeded.
+          headers:
+            Retry-After:
+              schema: { type: integer }
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+  /policy-rules:
+    get:
+      summary: The current target-API rules, published and provisional
+      operationId: listPolicyRules
+      responses:
+        "200":
+          description: All current rules, newest cycle first.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: array
+                    items: { $ref: "#/components/schemas/PolicyRule" }
+        "401":
+          description: Missing, malformed, invalid, expired or revoked key.
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "422":
+          description: An unknown, missing or malformed path, query or body value.
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "429":
+          description: Per-key window exceeded.
+          headers:
+            Retry-After:
+              schema: { type: integer }
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+  /register:
+    get:
+      summary: The exception register
+      description: |
+        Every target of an active listing that is not `compliant`, and the number
+        of targets that are.
+      operationId: getRegister
+      parameters:
+        - name: status
+          in: query
+          schema: { $ref: "#/components/schemas/DeadlineStatus" }
+        - name: formFactor
+          in: query
+          schema: { $ref: "#/components/schemas/FormFactor" }
+        - name: client
+          in: query
+          description: Client name, compared without case.
+          schema: { type: string, maxLength: 120 }
+        - name: developerAccountId
+          in: query
+          schema: { type: string, maxLength: 64 }
+      responses:
+        "200":
+          description: The register for the current day.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    $ref: "#/components/schemas/Register"
+        "401":
+          description: Missing, malformed, invalid, expired or revoked key.
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "422":
+          description: An unknown, missing or malformed path, query or body value.
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+        "429":
+          description: Per-key window exceeded.
+          headers:
+            Retry-After:
+              schema: { type: integer }
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+components:
+  parameters:
+    PackageName:
+      name: packageName
+      in: path
+      required: true
+      description: Android application id.
+      schema: { type: string, maxLength: 150, example: com.example.app }
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+  schemas:
+    Error:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: object
+          required: [code, message]
+          properties:
+            code: { type: string, enum: [unauthorized, forbidden, not_found, validation_error, limit_reached, rate_limited, internal] }
+            message: { type: string }
+            details:
+              type: array
+              items:
+                type: object
+                required: [field, message]
+                properties:
+                  field: { type: string }
+                  message: { type: string }
+    FormFactor:
+      type: string
+      enum: [phone_tablet, wear_os, android_tv, automotive, xr]
+    DeadlineStatus:
+      type: string
+      enum: [exempt, unverified, overdue, extended, update_blocked, due, compliant]
+    RuleReference:
+      description: The rule version a status was computed from; null when no rule is published for the form factor.
+      type: [object, "null"]
+      required: [cycle, version]
+      properties:
+        cycle: { type: string, example: "2026" }
+        version: { type: integer }
+    Target:
+      type: object
+      required: [formFactor, targetSdk, versionCode, versionName, bundleDate, source, updatedAt, status, reason, countsAs, requiredSdk, existingMinSdk, governingDate, days, rule]
+      properties:
+        formFactor: { $ref: "#/components/schemas/FormFactor" }
+        targetSdk: { type: [integer, "null"] }
+        versionCode: { type: [integer, "null"] }
+        versionName: { type: [string, "null"] }
+        bundleDate: { type: [string, "null"], format: date }
+        source: { type: string, enum: [manual, csv, api] }
+        updatedAt: { type: [string, "null"], format: date-time }
+        status: { $ref: "#/components/schemas/DeadlineStatus" }
+        reason: { type: string, description: A stable code that explains the status. }
+        countsAs:
+          description: For an `unverified` target with a known level, the status it has with its unconfirmed or invalid claims set aside; otherwise null.
+          oneOf: [{ $ref: "#/components/schemas/DeadlineStatus" }, { type: "null" }]
+        requiredSdk: { type: [integer, "null"], description: What the next upload must target. }
+        existingMinSdk: { type: [integer, "null"], description: What keeps the current release visible to new users. }
+        governingDate: { type: [string, "null"], format: date }
+        days: { type: [integer, "null"], description: Days until the governing date; zero or negative once it has come. }
+        rule: { $ref: "#/components/schemas/RuleReference" }
+    Listing:
+      type: object
+      required: [packageName, title, client, owner, developerAccount, archived, status, needsConfirmation, targets]
+      properties:
+        packageName: { type: string }
+        title: { type: string }
+        client: { type: [string, "null"] }
+        owner: { type: [string, "null"] }
+        developerAccount: { type: [string, "null"] }
+        archived: { type: boolean }
+        status: { $ref: "#/components/schemas/DeadlineStatus" }
+        needsConfirmation: { type: integer, minimum: 0, description: Targets of the listing that are `unverified`. }
+        targets:
+          type: array
+          items: { $ref: "#/components/schemas/Target" }
+    PushResult:
+      type: object
+      required: [created, changed, listing]
+      properties:
+        created: { type: boolean, description: The request created the listing. }
+        changed: { type: boolean, description: The request changed anything at all. }
+        listing: { $ref: "#/components/schemas/Listing" }
+    PolicyRule:
+      type: object
+      required: [version, cycle, formFactor, newUpdateMinApi, existingMinApi, effectiveDate, extensionUntil, state, sourceUrl, checkedAt, note]
+      properties:
+        version: { type: integer }
+        cycle: { type: string }
+        formFactor: { $ref: "#/components/schemas/FormFactor" }
+        newUpdateMinApi: { type: [integer, "null"] }
+        existingMinApi: { type: [integer, "null"] }
+        effectiveDate: { type: [string, "null"], format: date }
+        extensionUntil: { type: [string, "null"], format: date }
+        state: { type: string, enum: [published, provisional] }
+        sourceUrl: { type: string, format: uri }
+        checkedAt: { type: string, format: date }
+        note: { type: [string, "null"] }
+    Register:
+      type: object
+      required: [date, ruleSet, compliantCount, rows]
+      properties:
+        date: { type: string, format: date }
+        ruleSet:
+          type: array
+          items:
+            type: object
+            required: [cycle, formFactor, version, checkedAt, sourceUrl]
+            properties:
+              cycle: { type: string }
+              formFactor: { $ref: "#/components/schemas/FormFactor" }
+              version: { type: integer }
+              checkedAt: { type: string, format: date }
+              sourceUrl: { type: string, format: uri }
+        compliantCount: { type: integer }
+        rows:
+          type: array
+          items:
+            type: object
+            required: [title, packageName, client, owner, formFactor, targetSdk, requiredSdk, existingMinSdk, status, reason, countsAs, governingDate, days, rule, extension, evidence, note]
+            properties:
+              title: { type: string }
+              packageName: { type: string }
+              client: { type: [string, "null"] }
+              owner: { type: [string, "null"] }
+              formFactor:
+                description: Null for a listing without any form factor yet.
+                oneOf: [{ $ref: "#/components/schemas/FormFactor" }, { type: "null" }]
+              targetSdk: { type: [integer, "null"] }
+              requiredSdk: { type: [integer, "null"] }
+              existingMinSdk: { type: [integer, "null"] }
+              status: { $ref: "#/components/schemas/DeadlineStatus" }
+              reason: { type: string }
+              countsAs:
+                description: As on a target; the row's date and days are then those of this status.
+                oneOf: [{ $ref: "#/components/schemas/DeadlineStatus" }, { type: "null" }]
+              governingDate: { type: [string, "null"], format: date }
+              days: { type: [integer, "null"] }
+              rule: { $ref: "#/components/schemas/RuleReference" }
+              extension:
+                type: [object, "null"]
+                required: [state, approvedUntil, confirmed]
+                properties:
+                  state: { type: string, enum: [requested, approved, denied] }
+                  approvedUntil: { type: [string, "null"], format: date }
+                  confirmed: { type: boolean }
+              evidence:
+                description: The latest evidence of the listing.
+                type: [object, "null"]
+                required: [kind, url, note, recordedAt]
+                properties:
+                  kind: { type: string, enum: [pull_request, release_note, build, play_console, other] }
+                  url: { type: [string, "null"], format: uri }
+                  note: { type: [string, "null"] }
+                  recordedAt: { type: string, format: date-time }
+              note: { type: [string, "null"] }

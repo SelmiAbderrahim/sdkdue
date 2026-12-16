@@ -1,0 +1,8 @@
+{
+  "$comment": "First-load gzip ceilings in bytes, enforced after every web build by scripts/check-bundle-budget.mjs (the web image's assets stage). Measured 2026-12-16, after payments, analytics and the operator area were removed: entry JS 182,473 B, first-load CSS 13,372 B. Lower these when the bundle shrinks; raise them only for a measured reason, written here.",
+  "ceilings": {
+    "entryJsGzip": 183500,
+    "firstLoadJsGzip": 183500,
+    "firstLoadCssGzip": 13500
+  }
+}

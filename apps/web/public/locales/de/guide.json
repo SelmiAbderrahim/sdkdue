@@ -1,0 +1,203 @@
+{
+	"live": {
+		"stepCount": "Schritt {{n}} von {{total}}",
+		"announce": "Schritt {{n}} von {{total}}. {{title}}",
+		"readFull": "Ganze Anleitung lesen",
+		"newTab": "(öffnet in einem neuen Tab)",
+		"stop": "Anleitung beenden",
+		"alreadyDone_one": "{{count}} Schritt war schon erledigt.",
+		"alreadyDone_other": "{{count}} Schritte waren schon erledigt.",
+		"commitWait": "Diesen Schritt können nur Sie ausführen. Die Anleitung geht weiter, sobald er erledigt ist.",
+		"back": "Zurück",
+		"skip": "Schritt überspringen",
+		"later": "Mache ich später",
+		"doIt": "Für mich erledigen",
+		"next": "Weiter",
+		"finish": "Fertig",
+		"via": "Öffnen Sie {{opener}}, dann {{control}}.",
+		"awayText": "Dieser Schritt ist auf einer anderen Seite.",
+		"awayMissing": "Was dieser Schritt braucht, ist auf dieser Seite nicht erschienen.",
+		"takeMe": "Dorthin gehen",
+		"backToStep": "Zurück zu Schritt {{m}}",
+		"doneTitle": "Erledigt",
+		"doneLabel": "Anleitung abgeschlossen: {{title}}",
+		"close": "Schließen",
+		"stoppedToast": "Anleitung beendet: {{title}}",
+		"continueFrom": "Ab Schritt {{n}} fortsetzen",
+		"paused": "Die Anleitung pausiert, solange dieses Fenster offen ist. Sie kommt zurück, wenn es sich schließt.",
+		"viaOnly": "Öffnen Sie {{opener}}.",
+		"awayLoop": "Die Anleitung ist zwischen zwei Schritten hin und her gesprungen. Gehen Sie zum früheren Schritt zurück oder beenden Sie die Anleitung.",
+		"awayMissingPart": "{{part}} ist auf dieser Seite nicht erschienen.",
+		"awayScreen": "Dieser Schritt ist auf einer anderen Seite: {{screen}}.",
+		"reviewPast": "Diese Schritte zeigen",
+		"opened": "Geöffnet:",
+		"pausedLabel": "Anleitung pausiert: {{title}}",
+		"pausedTitle": "Noch nicht fertig",
+		"pausedCount": "Erledigte Schritte: {{done}} von {{total}}.",
+		"pausedRest": "Was Sie gespeichert haben, bleibt gespeichert. Die übrigen Schritte sind noch offen.",
+		"pausedNothing": "Nichts wurde gesendet oder gespeichert. Die übrigen Schritte sind noch offen.",
+		"doneNextShort": "Nächste Anleitung",
+		"navIcon": "In der eingeklappten Navigation ist es das hervorgehobene Symbol."
+	},
+	"picker": {
+		"title": "Was möchten Sie tun?",
+		"description": "Wählen Sie eine Aufgabe, und die Anleitung zeigt Ihnen jeden Schritt auf der Seite.",
+		"search": "Anleitungen durchsuchen",
+		"suggested": "Jetzt für Sie vorgeschlagen",
+		"all": "Alle Anleitungen",
+		"results": "Passende Anleitungen",
+		"empty": "Keine Anleitung passt zu „{{q}}“.",
+		"readAll": "Alle Anleitungen lesen",
+		"steps_one": "{{count}} Schritt",
+		"steps_other": "{{count}} Schritte",
+		"inProgress": "In Arbeit · Ab Schritt {{n}} fortsetzen",
+		"doneSteps_one": "{{count}} Schritt · Erledigt",
+		"doneSteps_other": "{{count}} Schritte · Erledigt",
+		"restart": "Neu beginnen",
+		"stoppedAt": "Begonnen · bei Schritt {{n}} angehalten",
+		"startAgain": "Von vorn beginnen"
+	},
+	"groups": {
+		"start": "Erste Schritte",
+		"portfolio": "Ihr Portfolio",
+		"reminders": "Erinnerungen",
+		"developers": "Entwickler"
+	},
+	"keywords": {
+		"listing": "Eintrag",
+		"first": "erster",
+		"package": "Paketname",
+		"create": "anlegen",
+		"csv": "CSV",
+		"import": "importieren",
+		"bulk": "Massenimport",
+		"spreadsheet": "Tabelle",
+		"status": "Status",
+		"deadline": "Frist",
+		"overdue": "überfällig",
+		"target-api": "Ziel-API",
+		"extension": "Verlängerung",
+		"play-console": "Play Console",
+		"approved": "genehmigt",
+		"evidence": "Nachweis",
+		"pull-request": "Pull-Request",
+		"audit": "Prüfung",
+		"reminder": "Erinnerung",
+		"email": "E-Mail",
+		"slack": "Slack",
+		"channel": "Kanal",
+		"api-key": "API-Schlüssel",
+		"ci": "CI",
+		"pipeline": "Build-Pipeline",
+		"token": "Token",
+		"register": "Ausnahmeregister",
+		"export": "exportieren",
+		"pdf": "PDF",
+		"client": "Kunde"
+	},
+	"topics": {
+		"add-your-first-listing": {
+			"title": "Ersten Eintrag hinzufügen",
+			"summary": "Fügen Sie eine App mit Paketname und der Ziel-API jedes Formfaktors hinzu und lesen Sie ihren ersten Status.",
+			"keywords": "hinzufügen, neu, App, anlegen, Paketname, Formfaktor, Geräteformat, Ziel-SDK, Ziel-API, targetSdkVersion"
+		},
+		"import-a-portfolio-from-csv": {
+			"title": "Portfolio aus CSV importieren",
+			"summary": "Fügen Sie viele Einträge aus einer CSV-Datei hinzu oder aktualisieren Sie sie, mit einer Vorschau, die erst beim Übernehmen etwas speichert.",
+			"keywords": "CSV, importieren, Import, hochladen, Vorlage, Massenimport, viele Apps, Tabelle, Excel"
+		},
+		"read-a-deadline-status": {
+			"title": "Fristenstatus lesen",
+			"summary": "Was Überfällig, Fällig, Update blockiert, Verlängert, Unbestätigt, Konform und Ausgenommen bedeuten und woher jedes Datum stammt.",
+			"keywords": "Status, überfällig, fällig, konform, ausgenommen, unbestätigt, verlängert, maßgebliches Datum, Regel, Frist"
+		},
+		"record-an-extension": {
+			"title": "Verlängerung erfassen",
+			"summary": "Erfassen Sie eine in der Play Console beantragte Verlängerung, bestätigen Sie sie und lassen Sie das maßgebliche Datum auf ihr Ende rücken.",
+			"keywords": "Verlängerung, mehr Zeit, Fristverlängerung, Play Console, genehmigt, beantragt, abgelehnt"
+		},
+		"add-upgrade-evidence": {
+			"title": "Upgrade-Nachweis hinzufügen",
+			"summary": "Bewahren Sie einen Link oder eine Notiz auf, die belegt, dass eine Ziel-API angehoben wurde, für das Register und für eine Prüfung.",
+			"keywords": "Nachweis, Beleg, Pull-Request, Release-Notes, Build, Link, Audit"
+		},
+		"set-reminder-stages-and-a-channel": {
+			"title": "Erinnerungsstufen und Kanal festlegen",
+			"summary": "Legen Sie fest, wie viele Tage vor jeder Frist Sie erinnert werden, und senden Sie Erinnerungen per E-Mail, Slack oder über einen anderen Kanal.",
+			"keywords": "Erinnerung, Benachrichtigung, Warnung, Alarm, Tage vorher, E-Mail, Slack, Discord, Telegram, Webhook"
+		},
+		"push-from-ci-with-an-api-key": {
+			"title": "Aus der CI mit API-Schlüssel melden",
+			"summary": "Erstellen Sie einen API-Schlüssel mit Vollzugriff und melden Sie die Ziel-API jedes Releases aus Ihrer Build-Pipeline.",
+			"keywords": "API-Schlüssel, API-Key, CI, Pipeline, Build, GitHub Actions, curl, Automatisierung"
+		},
+		"export-the-exception-register": {
+			"title": "Ausnahmeregister exportieren",
+			"summary": "Laden Sie das Register der nicht konformen Ziele als CSV oder PDF herunter, für einen Kunden oder eine Prüfung.",
+			"keywords": "Register, Ausnahmeregister, exportieren, Bericht, PDF, CSV, herunterladen, Kunde, Prüfer, Audit"
+		}
+	},
+	"search": {
+		"unsupported": {
+			"playconsole": {
+				"terms": "play console synchronisieren, play console verbinden, mit play console verbinden, play console sync, google play api, play developer api",
+				"text": "SDKDue kann die Play Console nicht lesen: Keine Google-API meldet Verlängerungen oder Ziel-API-Warnungen. Erfassen Sie eine Verlängerung selbst, oder melden Sie jedes Release aus Ihrer Build-Pipeline."
+			},
+			"google": {
+				"terms": "mit google anmelden, google anmeldung, google login, google konto, google-konto, sso, oauth",
+				"text": "SDKDue bietet keine Anmeldung mit Google: Konten melden sich mit E-Mail-Adresse und Passwort an."
+			},
+			"team": {
+				"terms": "team, teams, teammitglied, kollege, kollegin, mitarbeiter, benutzer, nutzer, rolle, rollen, berechtigungen für benutzer",
+				"text": "Ein SDKDue-Konto hat einen einzigen Benutzer: Es gibt keine Teams oder Rollen. Um einem Kunden oder einer Kollegin den Stand zu zeigen, exportieren Sie das Ausnahmeregister."
+			},
+			"sms": {
+				"terms": "sms, textnachricht, kurznachricht, anruf, anrufen, ruf mich an, whatsapp",
+				"text": "SDKDue sendet keine SMS und ruft nicht an. Erinnerungen gehen per E-Mail, Slack, Discord, Telegram oder Webhook hinaus."
+			},
+			"twofactor": {
+				"terms": "2fa, zwei faktor, zwei-faktor, zweifaktor, zwei-faktor-authentifizierung, mfa, authenticator, otp",
+				"text": "SDKDue hat keine Zwei-Faktor-Einstellung: Konten melden sich mit E-Mail-Adresse und Passwort an."
+			}
+		},
+		"ignore": "wie, kann, ich, ein, eine, einen, einem, der, die, das, den, dem, mein, meine, meinen, für, in, auf, zu, ist, was, wo, möchte, will, bitte, man",
+		"closest": "Ähnlichste Anleitungen",
+		"nearest": "Öffnen: {{title}}",
+		"emptyHint": "Versuchen Sie weniger Wörter oder ein anderes Wort für dasselbe."
+	},
+	"page": {
+		"home": "Startseite",
+		"breadcrumbLabel": "Brotkrumennavigation",
+		"breadcrumb": "Anleitungen",
+		"index": {
+			"metaTitle": "Anleitungen: SDKDue-Aufgaben Schritt für Schritt | SDKDue",
+			"metaDescription": "Anleitungen für SDKDue: Einträge anlegen, ein Portfolio importieren, Fristenstatus lesen, Verlängerungen erfassen, Erinnerungen und Registerexport.",
+			"eyebrow": "Anleitungen",
+			"h1": "Jede Aufgabe in SDKDue, Schritt für Schritt",
+			"intro": "Kurze Anleitungen für die Arbeit, die Sie mit SDKDue erledigen. Jede nennt die Schritte, was Sie auf dem Bildschirm sehen und was zu tun ist, wenn etwas nicht funktioniert. In der App führt Sie „Führ mich“ durch dieselben Schritte.",
+			"filter": "Anleitung finden",
+			"filterHint": "Geben Sie ein Wort ein, etwa Eintrag, Verlängerung, Erinnerung oder API-Schlüssel.",
+			"groups": "Gruppen der Anleitungen",
+			"noMatch": "Keine Anleitung passt zu „{{query}}“.",
+			"browse": "Gruppen durchsuchen"
+		},
+		"topic": {
+			"before": "Bevor Sie beginnen",
+			"steps": "Schritte",
+			"next": "Wie es weitergeht",
+			"readNext": "Als Nächstes lesen: {{title}}",
+			"trouble": "Wenn etwas nicht funktioniert",
+			"related": "Verwandte Anleitungen",
+			"actions": "In der App",
+			"showMe": "In der App zeigen",
+			"openPage": "{{page}} in der App öffnen",
+			"openApp": "SDKDue öffnen",
+			"noAccount": "Noch kein Konto?",
+			"createOne": "Jetzt erstellen",
+			"updated": "Aktualisiert am {{date}}",
+			"shotCaption": "Schritt {{step}}: {{title}}.",
+			"fullSize": "Bild in voller Größe öffnen",
+			"shotAlt": "SDKDue bei Schritt {{step}}, „{{title}}“, mit hervorgehobenem Bedienelement."
+		}
+	}
+}

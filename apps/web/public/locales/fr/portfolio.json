@@ -1,0 +1,282 @@
+{
+	"title": "Portefeuille",
+	"archivedTitle": "Fiches archivées",
+	"description": "Chaque fiche Google Play que vous suivez, avec l'échéance d'API cible qui s'y applique.",
+	"resultCount_one": "{{count}} fiche",
+	"resultCount_many": "{{count}} fiches",
+	"resultCount_other": "{{count}} fiches",
+	"actions": {
+		"add": "Ajouter une fiche",
+		"import": "Importer un CSV",
+		"filters": "Filtres",
+		"filtersActive": "Filtres ({{count}})",
+		"clearFilters": "Effacer les filtres",
+		"done": "Terminé",
+		"showArchived": "Archivées ({{count}})",
+		"showActive": "Revenir aux fiches actives",
+		"export": "Exporter le registre",
+		"more": "Autres actions"
+	},
+	"summary": {
+		"section": "Statuts et filtres",
+		"label": "Filtrer par statut",
+		"results_one": "Décompte des résultats actuels : {{matching}} sur {{all}} fiche",
+		"results_many": "Décompte des résultats actuels : {{matching}} sur {{all}} fiches",
+		"results_other": "Décompte des résultats actuels : {{matching}} sur {{all}} fiches"
+	},
+	"search": {
+		"label": "Rechercher des fiches",
+		"placeholder": "Titre, package, client ou responsable"
+	},
+	"filters": {
+		"all": "Tous",
+		"formFactor": "Format d'appareil",
+		"client": "Nom du client",
+		"owner": "Responsable",
+		"account": "Compte développeur"
+	},
+	"sort": {
+		"label": "Trier par",
+		"updated": "Dernière modification",
+		"toAscending": "Trier par ordre croissant",
+		"toDescending": "Trier par ordre décroissant"
+	},
+	"table": {
+		"label": "Fiches",
+		"listing": "Fiche",
+		"client": "Nom du client",
+		"formFactor": "Format d'appareil",
+		"targetApi": "API cible",
+		"requiredApi": "API requise",
+		"date": "Échéance",
+		"status": "Statut",
+		"owner": "Responsable",
+		"select": "Sélectionner {{name}}",
+		"selectAll": "Sélectionner toutes les fiches de cette page",
+		"moreFormFactors_one": "et {{count}} autre format d’appareil",
+		"moreFormFactors_many": "et {{count}} autres formats d’appareil",
+		"moreFormFactors_other": "et {{count}} autres formats d’appareil",
+		"noFormFactor": "Aucun format d'appareil pour l'instant",
+		"noDate": "Aucune échéance",
+		"archivedBadge": "Archivée",
+		"restoreListing": "Restaurer {{name}}",
+		"actions": "Actions"
+	},
+	"pagination": {
+		"label": "Pages de résultats",
+		"range": "{{from}}–{{to}} sur {{total}}",
+		"previous": "Page précédente",
+		"next": "Page suivante"
+	},
+	"states": {
+		"loading": "Chargement des fiches",
+		"loadError": "Le portfolio n'a pas pu être chargé.",
+		"noMatchTitle": "Aucune fiche ne correspond à ces filtres",
+		"noMatchBody": "Modifiez ou effacez les filtres pour voir davantage de votre portfolio.",
+		"noActiveTitle": "Aucune fiche active",
+		"noActiveBody": "Toutes les fiches sont archivées. Restaurez-en une depuis la vue des archives ou ajoutez-en une nouvelle.",
+		"noArchivedTitle": "Aucune fiche archivée",
+		"noArchivedBody": "Les fiches que vous archivez apparaissent ici. Elles conservent leur historique et ne reçoivent aucun rappel."
+	},
+	"firstRun": {
+		"title": "Suivez votre première fiche",
+		"body": "Pour chaque fiche Google Play que vous gérez, SDKDue indique le niveau d'API cible requis et la date limite, d'après les règles publiées par Google. Ajoutez une fiche ou importez un fichier CSV pour commencer.",
+		"compact": "Aucune fiche pour l’instant. Les étapes ci-dessus ajoutent la première."
+	},
+	"bulk": {
+		"toolbar": "Fiches sélectionnées",
+		"selected_one": "{{count}} fiche sélectionnée",
+		"selected_many": "{{count}} fiches sélectionnées",
+		"selected_other": "{{count}} fiches sélectionnées",
+		"clear": "Effacer la sélection",
+		"archive": "Archiver",
+		"restore": "Restaurer",
+		"remove": "Supprimer",
+		"archiveTitle_one": "Archiver {{count}} fiche ?",
+		"archiveTitle_many": "Archiver {{count}} fiches ?",
+		"archiveTitle_other": "Archiver {{count}} fiches ?",
+		"archiveBody": "Les fiches archivées quittent le portfolio et ne reçoivent aucun rappel. Leur historique est conservé et vous pouvez les restaurer depuis la vue des archives.",
+		"archived_one": "{{count}} fiche archivée",
+		"archived_many": "{{count}} fiches archivées",
+		"archived_other": "{{count}} fiches archivées",
+		"archivedPartial_one": "{{done}} fiche sur {{count}} archivée. Les autres étaient déjà archivées ou n'existent plus",
+		"archivedPartial_many": "{{done}} fiches sur {{count}} archivées. Les autres étaient déjà archivées ou n'existent plus",
+		"archivedPartial_other": "{{done}} fiches sur {{count}} archivées. Les autres étaient déjà archivées ou n'existent plus",
+		"archiveError": "Les fiches n'ont pas pu être archivées",
+		"restored_one": "{{count}} fiche restaurée",
+		"restored_many": "{{count}} fiches restaurées",
+		"restored_other": "{{count}} fiches restaurées",
+		"restoredPartial_one": "{{done}} fiche sur {{count}} restaurée. Les autres n'ont pas pu être restaurées",
+		"restoredPartial_many": "{{done}} fiches sur {{count}} restaurées. Les autres n'ont pas pu être restaurées",
+		"restoredPartial_other": "{{done}} fiches sur {{count}} restaurées. Les autres n'ont pas pu être restaurées",
+		"restoreError": "Les fiches n'ont pas pu être restaurées",
+		"removeTitle_one": "Supprimer {{count}} fiche ?",
+		"removeTitle_many": "Supprimer {{count}} fiches ?",
+		"removeTitle_other": "Supprimer {{count}} fiches ?",
+		"removeBody": "La suppression efface ces fiches avec leurs formats d’appareil, prolongations, preuves et historique. Cette action est irréversible.",
+		"removeList": "Fiches à supprimer ({{count}})",
+		"removeConfirm": "Saisissez {{phrase}} pour confirmer",
+		"removeAction_one": "Supprimer {{count}} fiche",
+		"removeAction_many": "Supprimer {{count}} fiches",
+		"removeAction_other": "Supprimer {{count}} fiches",
+		"removed_one": "{{count}} fiche supprimée",
+		"removed_many": "{{count}} fiches supprimées",
+		"removed_other": "{{count}} fiches supprimées",
+		"removedPartial_one": "{{done}} fiche sur {{count}} supprimée. Les autres n'existent plus",
+		"removedPartial_many": "{{done}} fiches sur {{count}} supprimées. Les autres n'existent plus",
+		"removedPartial_other": "{{done}} fiches sur {{count}} supprimées. Les autres n'existent plus",
+		"removeError": "Les fiches n'ont pas pu être supprimées"
+	},
+	"form": {
+		"addTitle": "Ajouter une fiche",
+		"editTitle": "Modifier la fiche",
+		"description": "Une fiche correspond à une application sur Google Play. Ajoutez chaque format d'appareil sur lequel elle est distribuée : SDKDue calcule l'échéance de chacun.",
+		"sections": {
+			"listing": "Fiche",
+			"people": "Client et responsable",
+			"targets": "Formats d'appareil",
+			"exemption": "Exemption des règles",
+			"more": "Play Console et remarques"
+		},
+		"title": "Titre",
+		"packageName": "Nom du package",
+		"packageNameHint": "L'identifiant de l'application sur Google Play, par exemple com.example.app.",
+		"developerAccount": "Compte développeur",
+		"noAccount": "Aucun",
+		"clientName": "Nom du client",
+		"ownerName": "Responsable",
+		"ownerEmail": "E-mail du responsable",
+		"ownerEmailHint": "Reçoit des rappels uniquement si votre plan de rappels écrit au responsable de chaque fiche.",
+		"targetsHint": "Pour chaque format d'appareil, saisissez l'API cible déclarée par le dernier bundle de production (targetSdkVersion). SDKDue la compare aux règles publiées par Google Play.",
+		"noTargets": "Aucun format d'appareil pour l'instant. Ajoutez chacun de ceux sur lesquels l'application est distribuée.",
+		"addFormFactor": "Ajouter un format d'appareil",
+		"addNamedFormFactor": "Ajouter {{formFactor}}",
+		"removeFormFactor": "Retirer {{formFactor}}",
+		"targetSdk": "API cible",
+		"targetSdkHint": "Telle que déclarée par le dernier bundle de production, de {{min}} à {{max}}. Laissez vide et la fiche apparaît avec le statut Non vérifié.",
+		"versionCode": "Code de version",
+		"versionName": "Nom de version",
+		"bundleDate": "Date du bundle",
+		"bundleDateHint": "Le jour où ce bundle est passé en production.",
+		"exemptionHint": "Certaines applications sont exemptées des règles d'API cible, par exemple une application privée distribuée au sein d'une seule organisation.",
+		"exempt": "Déclarer une exemption pour cette application",
+		"exemptHint": "Activez cette option uniquement si les règles d'API cible de Google Play ne s'appliquent pas à cette application.",
+		"exemptReason": "Pourquoi les règles ne s'appliquent pas",
+		"exemptConfirmed": "Je confirme que cette application est exemptée",
+		"exemptConfirmedHint": "SDKDue s'appuie sur votre confirmation et enregistre qui l'a donnée et quand. Sans elle, la fiche apparaît comme {{status}}.",
+		"policyWarning": "Avertissement d'API cible dans la Play Console",
+		"policyWarningHint": "Indique si la Play Console affiche l'avertissement d'API cible pour cette application ; c'est depuis cet avertissement qu'une prolongation se demande. Cette information repose sur votre confirmation.",
+		"policyWarningOptions": {
+			"unanswered": "Sans réponse",
+			"yes": "Affiché dans la Play Console",
+			"no": "Non affiché"
+		},
+		"note": "Remarque",
+		"add": "Ajouter la fiche",
+		"save": "Enregistrer les modifications",
+		"errors": {
+			"packageName": "Saisissez un identifiant d'application comme com.example.app : au moins deux parties séparées par des points, chacune commençant par une lettre.",
+			"exemptReason": "Indiquez pourquoi les règles d'API cible ne s'appliquent pas à cette application."
+		},
+		"toast": {
+			"created": "Fiche ajoutée",
+			"saved": "Fiche enregistrée",
+			"createError": "La fiche n'a pas pu être ajoutée.",
+			"saveError": "La fiche n'a pas pu être enregistrée."
+		},
+		"removedFormFactor": "{{formFactor}} retiré. Ses valeurs sont conservées jusqu’à la fermeture de cette fenêtre ; rien n’est enregistré avant Enregistrer.",
+		"undoRemoveFormFactor": "Annuler : rétablir {{formFactor}}"
+	},
+	"reminderFilter": {
+		"label": "Fiches d’un rappel : {{listings}}",
+		"clear": "Afficher toutes les fiches"
+	},
+	"register": {
+		"title": "Exporter le registre des exceptions",
+		"description": "Une liste prête pour le client de chaque cible non conforme : pourquoi, pour quand, qui corrige et la dernière preuve, avec le jeu de règles utilisé.",
+		"format": {
+			"label": "Format",
+			"csv": "Tableur CSV",
+			"csvHelp": "S’ouvre dans Excel, Numbers ou Google Sheets.",
+			"pdf": "Document PDF",
+			"pdfHelp": "Un rapport imprimable avec en-tête, numéros de page et mentions."
+		},
+		"preparedFor": "Préparé pour",
+		"preparedForPlaceholder": "Nom du client ou de l’équipe",
+		"preparedForHelp": "Imprimé dans l’en-tête. Laissé vide, le nom de votre compte est utilisé.",
+		"filtersLabel": "Filtres de la vue actuelle",
+		"filterClient": "Client : {{value}}",
+		"filterAccount": "Compte développeur : {{value}}",
+		"filterFormFactor": "Format d’appareil : {{value}}",
+		"filterStatus": "Statut : {{value}}",
+		"noFilters": "Aucun : toutes les fiches non conformes.",
+		"ignored": "La recherche, le responsable et la vue archivée ne filtrent pas le registre.",
+		"export": {
+			"csv": "Télécharger le CSV",
+			"pdf": "Télécharger le PDF"
+		},
+		"exporting": "Préparation…",
+		"done": "Registre téléchargé. Lignes : {{rows}}",
+		"error": "Le registre n’a pas pu être exporté. Réessayez",
+		"blocked": "Ajoutez ou restaurez d’abord une fiche : sans fiche active, le registre serait vide.",
+		"noRows": "Toutes les fiches de cette vue sont conformes : le fichier ne contiendra aucune ligne, seulement l’en-tête et le nombre de fiches conformes."
+	},
+	"deadlineCheckImport": {
+		"created_one": "{{count}} appli de votre vérification d'échéance a été ajoutée à votre portefeuille.",
+		"created_many": "{{count}} applis de votre vérification d'échéance ont été ajoutées à votre portefeuille.",
+		"created_other": "{{count}} applis de votre vérification d'échéance ont été ajoutées à votre portefeuille.",
+		"noneCreated": "Aucune appli de votre vérification d'échéance n'a été ajoutée à votre portefeuille.",
+		"skipped": "Ignorées : {{reasons}}.",
+		"reason": {
+			"duplicate_one": "{{count}} déjà dans votre portefeuille",
+			"duplicate_many": "{{count}} déjà dans votre portefeuille",
+			"duplicate_other": "{{count}} déjà dans votre portefeuille",
+			"limit_one": "{{count}} au-delà de la limite de fiches du compte",
+			"limit_many": "{{count}} au-delà de la limite de fiches du compte",
+			"limit_other": "{{count}} au-delà de la limite de fiches du compte",
+			"failed_one": "{{count}} n'a pas pu être enregistrée",
+			"failed_many": "{{count}} n'ont pas pu être enregistrées",
+			"failed_other": "{{count}} n'ont pas pu être enregistrées"
+		}
+	},
+	"setup": {
+		"title": "Bien démarrer",
+		"requiredProgress_one": "{{done}} étape obligatoire sur {{total}} terminée",
+		"requiredProgress_many": "{{done}} étapes obligatoires sur {{total}} terminées",
+		"requiredProgress_other": "{{done}} étapes obligatoires sur {{total}} terminées",
+		"loading": "Chargement de vos étapes de démarrage",
+		"dismiss": "Masquer la liste de démarrage",
+		"close": "Fermer",
+		"showMe": "Montrez-moi",
+		"showMeLabel": "Montrez-moi comment : {{title}}",
+		"status": {
+			"done": "Terminé",
+			"todo": "À faire"
+		},
+		"doneTitle": "Vous êtes prêt",
+		"doneBody": "Vos fiches sont suivies, les rappels sont prêts et vous avez exporté le registre des exceptions.",
+		"steps": {
+			"listing": {
+				"title": "Ajoutez votre première fiche",
+				"body": "Saisissez une fiche Google Play avec son niveau d’API cible."
+			},
+			"portfolio": {
+				"title": "Ajoutez trois fiches ou importez un fichier CSV",
+				"body": "Votre portefeuille compte au moins trois fiches.",
+				"count": "Fiches pour l’instant : {{listings}} sur {{goal}}.",
+				"action": "Importer un fichier CSV"
+			},
+			"reminders": {
+				"title": "Configurez vos rappels",
+				"body": "Terminée dès que vous enregistrez vos étapes de rappel, ajoutez un canal ou vous envoyez un rappel d’exemple.",
+				"action": "Ouvrir les rappels"
+			},
+			"export": {
+				"title": "Exportez le registre des exceptions",
+				"body": "Téléchargez le registre en fichier CSV ou PDF pour vos archives.",
+				"action": "Exporter le registre"
+			}
+		}
+	},
+	"archivedDescription": "Les fiches archivées sont conservées avec leur historique. Elles ne reçoivent aucun rappel. Restaurez-en une pour la suivre à nouveau."
+}
