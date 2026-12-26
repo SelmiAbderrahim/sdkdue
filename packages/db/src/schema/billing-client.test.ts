@@ -19,6 +19,9 @@ import {
 //   * Relations + default-value functions (nanoid, ISO timestamps).
 // ---------------------------------------------------------------------------
 
+/** Drizzle reports the failed query; the message of PostgreSQL is in its `cause`. */
+const refusedBy = (constraint: string) => ({ cause: { message: expect.stringMatching(new RegExp(`${constraint}|duplicate key`)) } });
+
 async function makeUser(suffix: string) {
 	const id = `billing_${suffix}`;
 	await db
@@ -49,9 +52,7 @@ describe("billing schema (DB-level)", () => {
 		expect(first?.webhookEventId).toMatch(/.+/);
 		expect(first?.status).toBe("pending");
 
-		await expect(db.insert(webhookEvent).values(base)).rejects.toThrow(
-			/webhook_event_provider_event_uq|duplicate key/,
-		);
+		await expect(db.insert(webhookEvent).values(base)).rejects.toMatchObject(refusedBy("webhook_event_provider_event_uq"));
 	});
 
 	it("allows the same eventId across different providers", async () => {
@@ -84,7 +85,7 @@ describe("billing schema (DB-level)", () => {
 
 		await expect(
 			db.insert(subscription).values({ ...row, plan: "portfolio_yearly", status: "trialing", providerSubscriptionId: "sub_2" }),
-		).rejects.toThrow(/subscription_one_active_per_user_uq|duplicate key/);
+		).rejects.toMatchObject(refusedBy("subscription_one_active_per_user_uq"));
 
 		// A canceled sub for the same user is allowed (status not in the partial).
 		await expect(
@@ -103,7 +104,7 @@ describe("billing schema (DB-level)", () => {
 		expect(recipient?.confirmedAt).toBeNull();
 		await expect(
 			db.insert(channelEmailRecipient).values({ userId, channelId: channel!.channelId, email: "a@example.com" }),
-		).rejects.toThrow(/channel_email_recipient_channel_email_uq|duplicate key/);
+		).rejects.toMatchObject(refusedBy("channel_email_recipient_channel_email_uq"));
 
 		const loaded = await db.query.notificationChannel.findFirst({ with: { recipients: true, user: true } });
 		expect([loaded?.user?.id, loaded?.recipients.length]).toEqual([userId, 1]);
