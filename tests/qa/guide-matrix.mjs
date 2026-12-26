@@ -785,6 +785,9 @@ export async function guideMatrix({ browser, origin, dir }) {
     for (const mode of ['full', 'later']) {
       // The later run once per guide with a commit step: English at 1440 px.
       if (mode === 'later' && !LATER_RUN(run)) continue;
+      // The runs follow each other without a gap, so the window of the session limit (helpers.mjs) would never close and
+      // a page would open without its session. One pause per round of guides closes it.
+      if (runs.length) await new Promise((resolve) => setTimeout(resolve, 11_000));
       for (const guide of guides) {
         if (mode === 'later' && !guide.steps.some((step) => step.commit)) continue;
         const context = await browser.newContext({ viewport: { width: run.width, height: run.height }, reducedMotion: 'reduce', locale: run.lng, permissions: ['clipboard-read', 'clipboard-write'] });

@@ -174,6 +174,9 @@ export async function publicPages({ browser, origin, dir, userPage }) {
       }
     }
 
+    // The public pages above read the session as well. A pause closes the window of the session limit (helpers.mjs);
+    // past it the dashboard shows "Unable to verify your session" instead of the page.
+    await userPage.waitForTimeout(11_000);
     for (const path of ['/dashboard', '/dashboard/settings/channels', '/requirements']) {
       await userPage.goto(`${origin}${path}?lng=en`);
       await userPage.waitForSelector('main h1');
