@@ -60,7 +60,7 @@ A pull request needs all gates below. CI runs them for you.
 
 ## In CI
 
-`.github/workflows/ci.yml` runs the same targets on every pull request and on `main`, without any secret.
+`.github/workflows/ci.yml` runs the same targets on every pull request and on `master`, without any secret.
 
 | Job | Targets |
 |---|---|

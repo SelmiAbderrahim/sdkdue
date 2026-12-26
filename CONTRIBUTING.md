@@ -16,7 +16,7 @@ Read [AGENTS.md](AGENTS.md) for the rules of the code and the document of the ar
 
 ## Making a change
 
-1. Create a branch from `main`.
+1. Create a branch from `master`.
 2. Make the change with its tests and documents.
 3. Run the checks that [docs/TESTING.md](docs/TESTING.md) names for it. Before you open a pull request, run at least:
 
@@ -24,7 +24,7 @@ Read [AGENTS.md](AGENTS.md) for the rules of the code and the document of the ar
    make typecheck lint eslint-check translations-check docs-check test
    ```
 
-4. Open a pull request. Its title follows [Conventional Commits](https://www.conventionalcommits.org), because it becomes the commit on `main` and
+4. Open a pull request. Its title follows [Conventional Commits](https://www.conventionalcommits.org), because it becomes the commit on `master` and
    the line in the changelog: `fix(reminders): send the overdue reminder once`. Allowed types: `feat`, `fix`, `docs`, `refactor`, `perf`,
    `test`, `build`, `ci`, `chore`, `revert`. A `!` after the type marks a breaking change.
 
