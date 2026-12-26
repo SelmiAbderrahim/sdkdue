@@ -54,7 +54,9 @@
       "cross-spawn": "7.1.1",
       "protobufjs": "7.6.6",
       "semver@^7": "7.8.6",
-      "semver@^6": "6.3.2"
+      "semver@^6": "6.3.2",
+      "domutils": "4.1.2",
+      "parse5@^7": "8.1.1"
     },
     "patchedDependencies": {
       "drizzle-kit@0.31.11": "patches/drizzle-kit@0.31.11.patch"
