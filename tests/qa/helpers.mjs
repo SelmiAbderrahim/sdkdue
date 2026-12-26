@@ -47,6 +47,14 @@ export async function open(browser, { email, width = 1280, height = 800, theme, 
   return { context, page, close: () => context.close() };
 }
 
+/** Menus, dialogs and tabs move the focus in a task after the key press or the close, so this waits for it, but not for long. */
+export async function takesFocus(page, control, message) {
+  const has = () => control.evaluate(element => element === document.activeElement);
+  const until = Date.now() + 2_000;
+  while (!(await has()) && Date.now() < until) await page.waitForTimeout(25);
+  assert.equal(await has(), true, message);
+}
+
 export const heading = (page, name) => page.getByRole('heading', { level: 1, name, exact: true }).waitFor();
 export const shows = (page, text) => page.getByText(text).first().waitFor();
 export const overflow = page => page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);

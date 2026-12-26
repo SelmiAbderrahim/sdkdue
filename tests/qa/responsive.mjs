@@ -5,7 +5,7 @@
 // in colours only, which axe judges in both (a11y.mjs). Public pages are measured by the public-pages and translations suites.
 import assert from 'node:assert/strict';
 import { writeFileSync } from 'node:fs';
-import { ACCOUNTS, noOverflow, open, visit, words } from './helpers.mjs';
+import { ACCOUNTS, noOverflow, open, takesFocus, visit, words } from './helpers.mjs';
 import { APP_VIEWS, LISTING_TABS, LOCALES, selfTest, sweep } from './layout-rules.mjs';
 
 const focused = (page, locator) => locator.evaluate(element => element === document.activeElement);
@@ -92,13 +92,6 @@ async function layouts(page, dir, findings) {
   return views;
 }
 
-/** The focus comes back in a task after the closed layer has left the page, so this waits for it, but not for long. */
-async function focusReturns(page, control, message) {
-  const until = Date.now() + 2_000;
-  while (!(await focused(page, control)) && Date.now() < until) await page.waitForTimeout(25);
-  assert.equal(await focused(page, control), true, message);
-}
-
 async function keyboard(page) {
   const common = words('common');
   const channels = words('channels');
@@ -121,7 +114,7 @@ async function keyboard(page) {
   }
   await page.keyboard.press('Escape');
   await page.getByRole('dialog').waitFor({ state: 'hidden' });
-  await focusReturns(page, add, 'focus returns to the button that opened the dialog');
+  await takesFocus(page, add, 'focus returns to the button that opened the dialog');
 
   const account = page.locator('aside').getByRole('button', { name: common.preferences.accountMenu, exact: true });
   await account.focus();
@@ -130,7 +123,7 @@ async function keyboard(page) {
   await page.keyboard.press('Escape');
   // As for the dialogs above: the menu gives focus back when it has closed (its exit animation), not on the key press.
   await page.getByRole('menu').waitFor({ state: 'hidden' });
-  await focusReturns(page, account, 'focus returns to the account menu');
+  await takesFocus(page, account, 'focus returns to the account menu');
 
   await page.setViewportSize({ width: 375, height: 800 });
   const menu = page.getByRole('button', { name: common.nav.openMenu, exact: true });
@@ -140,7 +133,7 @@ async function keyboard(page) {
   assert.equal(await focusInDialog(page), true, 'focus moves into the drawer');
   await page.keyboard.press('Escape');
   await page.getByRole('dialog').waitFor({ state: 'hidden' });
-  await focusReturns(page, menu, 'focus returns to the menu button');
+  await takesFocus(page, menu, 'focus returns to the menu button');
   await noOverflow(page, 'drawer closed');
 }
 

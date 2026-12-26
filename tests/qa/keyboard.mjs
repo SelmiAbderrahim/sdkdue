@@ -5,7 +5,7 @@
 // en light at desktop width and ar dark at phone width, on the never-written viewer account.
 import assert from 'node:assert/strict';
 import { writeFileSync } from 'node:fs';
-import { ACCOUNTS, open, visit, words } from './helpers.mjs';
+import { ACCOUNTS, open, takesFocus, visit, words } from './helpers.mjs';
 
 /** Where focus is, whether the element is drawn, and whether its focus indicator is visible. */
 // The indicator must show within 500 ms of the key press (read in the same task as the press, a style that has not been
@@ -98,7 +98,7 @@ export async function keyboardSuite({ browser, errors, dir }) {
       const tabs = page.getByRole('tab');
       await tabs.first().focus();
       await page.keyboard.press(variant.locale === 'ar' ? 'ArrowLeft' : 'ArrowRight');
-      assert.equal(await tabs.nth(1).evaluate(element => element === document.activeElement), true, `${tag} listing: arrow key moves along the tabs`);
+      await takesFocus(page, tabs.nth(1), `${tag} listing: arrow key moves along the tabs`);
 
       await visit(page, `/dashboard/import?lng=${variant.locale}`);
       await page.locator('h1').first().waitFor();
@@ -115,7 +115,7 @@ export async function keyboardSuite({ browser, errors, dir }) {
       report.push({ page: `${tag} export dialog`, stops: await walk(page, `${tag} export dialog`, { stops: 12, withinDialog: true }) });
       await page.keyboard.press('Escape');
       await dialog.waitFor({ state: 'hidden' });
-      assert.equal(await page.evaluate(() => document.activeElement !== document.body), true, `${tag} export: focus returns to the page`);
+      await takesFocus(page, opener, `${tag} export: focus returns to the button that opened the dialog`);
     } finally { await session.close(); }
   }
   writeFileSync(`${dir}/keyboard.json`, JSON.stringify(report, null, 2));
