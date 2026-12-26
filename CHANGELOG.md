@@ -5,7 +5,7 @@ All notable changes are listed here. The format follows [Keep a Changelog](https
 
 ## 0.1.0
 
-The first public release.
+In development. No release is tagged yet, so this describes what is on `master`.
 
 ### Added
 

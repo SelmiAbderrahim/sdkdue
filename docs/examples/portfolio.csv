@@ -1,0 +1,21 @@
+package_name,title,client,owner,owner_email,form_factor,target_sdk,version_code,version_name,bundle_date,extension_state,note
+com.example.tidewatch,Tide Watch,Harbor Group,Sam Example,sam@example.com,phone_tablet,36,2100,2.1.0,2026-09-14,,
+com.example.tidewatch,Tide Watch,Harbor Group,Sam Example,sam@example.com,wear_os,34,2101,2.1.0,2026-09-14,,
+com.example.harborpass,Harbor Pass,Harbor Group,Sam Example,sam@example.com,phone_tablet,35,881,8.8.1,2026-03-02,,Raise the target before the next release
+com.example.dockcrew,Dock Crew,Harbor Group,Kim Example,kim@example.com,phone_tablet,34,412,4.1.2,2025-06-18,requested,
+com.example.ferrytimes,Ferry Times,Harbor Group,Kim Example,kim@example.com,phone_tablet,36,530,5.3.0,2026-10-05,,
+com.example.marinatv,Marina TV,Harbor Group,Kim Example,kim@example.com,android_tv,33,120,1.2.0,2025-02-11,,
+com.example.metrotickets,Metro Tickets,City Services,Alex Example,alex@example.com,phone_tablet,35,770,7.7.0,2026-01-20,,
+com.example.metrotickets,Metro Tickets,City Services,Alex Example,alex@example.com,wear_os,35,771,7.7.0,2026-01-20,,
+com.example.cityparking,City Parking,City Services,Alex Example,alex@example.com,phone_tablet,34,193,1.9.3,2025-04-30,,
+com.example.cityparking,City Parking,City Services,Alex Example,alex@example.com,automotive,33,194,1.9.3,2025-04-30,,
+com.example.librarycard,Library Card,City Services,Alex Example,alex@example.com,phone_tablet,36,340,3.4.0,2026-11-09,,
+com.example.museumtv,Museum TV,City Services,Robin Example,robin@example.com,android_tv,,,,,,Waiting for the build from the vendor
+com.example.museumxr,Museum XR,City Services,Robin Example,robin@example.com,xr,34,12,0.9.0,2026-08-03,,
+com.example.grocerygo,Grocery Go,Fresh Foods,Jo Example,jo@example.com,phone_tablet,36,1204,12.0.4,2026-10-21,,
+com.example.grocerydriver,Grocery Driver,Fresh Foods,Jo Example,jo@example.com,phone_tablet,35,655,6.5.5,2026-02-16,,
+com.example.grocerydriver,Grocery Driver,Fresh Foods,Jo Example,jo@example.com,automotive,35,656,6.5.5,2026-02-16,,
+com.example.recipebox,Recipe Box,Fresh Foods,Jo Example,jo@example.com,phone_tablet,,,,,,Built by a former agency
+com.example.storescan,Store Scan,Fresh Foods,Lee Example,lee@example.com,phone_tablet,36,280,2.8.0,2026-09-28,,
+com.example.loyaltywallet,Loyalty Wallet,Fresh Foods,Lee Example,lee@example.com,phone_tablet,36,915,9.1.5,2026-11-24,,
+com.example.loyaltywallet,Loyalty Wallet,Fresh Foods,Lee Example,lee@example.com,wear_os,35,916,9.1.5,2026-11-24,,

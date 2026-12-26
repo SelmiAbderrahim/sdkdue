@@ -12,7 +12,7 @@ keep you informed, agree with you on when to publish, and name you in the adviso
 
 ## Supported versions
 
-SDKDue is before 1.0. Fixes go into the latest release and `main`. Older versions get none.
+SDKDue is before 1.0. No release is tagged yet, so fixes go into `master`. Once there are releases, the latest one gets them too; older versions get none.
 
 ## Scope
 
